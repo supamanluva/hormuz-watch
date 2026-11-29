@@ -1,6 +1,161 @@
 {
- "asOf": "2026-11-29T03:03:25.931179+00:00",
+ "asOf": "2026-11-29T11:32:49.555906+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Pezeshkian: Iran pursues negotiations through logic, but will not bow to coercion",
+   "url": "https://en.irna.ir/news/86335715/Pezeshkian-Iran-pursues-negotiations-through-logic-but-will",
+   "published": "2026-11-29T11:31:20+00:00",
+   "summary": "Tehran, IRNA — President Masoud Pezeshkian says the Iranian government is pursuing diplomatic efforts and hopes they will yield results but stresses that the country will not submit to aggression, threats, or bullying.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+   "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+   "published": "2026-11-29T10:50:38+00:00",
+   "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia&#039;s city centre, says local governor.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+   "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+   "published": "2026-11-29T10:38:29+00:00",
+   "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying &#039;the most conspicuous courage&#039;.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+   "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+   "published": "2026-11-29T10:19:27+00:00",
+   "summary": "Announcement comes as Houthi media report Saudi attack on Yemen&#039;s Ras Isa port.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran navy renews allegiance to Imam Khomeini’s ideals",
+   "url": "https://en.irna.ir/photo/86335593/Iran-navy-renews-allegiance-to-Imam-Khomeini-s-ideals",
+   "published": "2026-11-29T09:51:24+00:00",
+   "summary": "Commanders and personnel of the Iranian Navy renewed their allegiance to the ideals of the late Imam Khomeini at a ceremony held at his mausoleum near Tehran on November 29, 2026, marking Navy Day. The ceremony was attended by Navy Commander Rear Admiral Shahram Irani.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+   "published": "2026-11-29T09:05:49+00:00",
+   "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "US blockade of Iranian ports constitutes war crime: Arab analyst",
+   "url": "https://en.irna.ir/news/86335512/US-blockade-of-Iranian-ports-constitutes-war-crime-Arab-analyst",
+   "published": "2026-11-29T09:02:10+00:00",
+   "summary": "Tehran, IRNA — An Arab analyst has described the US war-mongering, sanctions, and blockade of Iranian ports as war crimes, stressing that Iran’s efforts to break the blockade are part of its legitimate right to self-defense.",
+   "tags": [
+    "sanctions"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iranian Navy commanders renew allegiance to Imam Khomeini, martyrs",
+   "url": "https://en.irna.ir/news/86335460/Iranian-Navy-commanders-renew-allegiance-to-Imam-Khomeini-martyrs",
+   "published": "2026-11-29T08:35:23+00:00",
+   "summary": "Tehran, IRNA — Navy commanders and personnel have renewed their pledge of allegiance to the ideals of the late founder of the Islamic Republic, Imam Khomeini, and the martyrs at his mausoleum in southern Tehran.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+   "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+   "published": "2026-11-29T08:30:03+00:00",
+   "summary": "Speaking to Al Jazeera, Ukraine&#039;s president says recent attacks did not target Libya&#039;s people or ports.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+   "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+   "published": "2026-11-29T07:13:32+00:00",
+   "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "SNSC secretary urges Iran, Iraq to guard ties from foreign interference",
+   "url": "https://en.irna.ir/news/86335267/SNSC-secretary-urges-Iran-Iraq-to-guard-ties-from-foreign-interference",
+   "published": "2026-11-29T06:39:04+00:00",
+   "summary": "Tehran, IRNA — Iran’s Supreme National Security Council Secretary Major General Mohsen Rezaei has called on Iran and Iraq to prevent foreign powers from undermining their economic cooperation, stressing the importance of strengthening bilateral ties and implementing their security agreement.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "One missing after US drone strike on fishing boat in southern Iran: Army",
+   "url": "https://en.irna.ir/news/86335318/One-missing-after-US-drone-strike-on-fishing-boat-in-southern",
+   "published": "2026-11-29T06:36:35+00:00",
+   "summary": "Tehran, IRNA — The Iranian Army says one person has gone missing after a US drone struck a fishing boat off the coast of Sirik in southern Iran.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Pezeshkian calls for closer coordination between Army, IRGC navies to ensure maritime security",
+   "url": "https://en.irna.ir/news/86335307/Pezeshkian-calls-for-closer-coordination-between-Army-IRGC-navies",
+   "published": "2026-11-29T06:19:26+00:00",
+   "summary": "Tehran, IRNA — President Masoud Pezeshkian has underscored the need for closer coordination between the Iranian Army and the Islamic Revolution Guards Corps (IRGC) naval forces to strengthen sustainable security in the country’s waters and strategic regional waterways, particularly the Strait of Hormuz.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Oil tanker catches fire east of Strait of Hormuz as two others reroute",
+   "url": "https://en.irna.ir/news/86335278/Oil-tanker-catches-fire-east-of-Strait-of-Hormuz-as-two-others",
+   "published": "2026-11-29T05:53:57+00:00",
+   "summary": "Tehran, IRNA — The Army Navy’s Public Relations has announced that a violating oil tanker caught fire east of the Strait of Hormuz after hitting a naval mine.",
+   "tags": [
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
@@ -456,159 +611,6 @@
    "published": "2026-11-25T14:30:00+00:00",
    "summary": "As families and friends gather across our country to celebrate Thanksgiving in this 250th anniversary year of American Independence, we pledge to carry forward the spirit of faith and fellowship that marked the first Thanksgiving feast, and we renew our mission to continue ushering in the Golden Age of America so that every citizen has [&#8230;] The post Thanksgiving Day, 2026 appeared first on Th",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
-   "published": "2026-11-25T12:01:00+00:00",
-   "summary": "Bringing Total to 43 Amid Russia-Ukraine War First Lady Melania Trump has successfully facilitated her seventh reunion of Russian and Ukrainian children with their families, bringing the total number of children reunited through her humanitarian efforts to 43. “We can heal the world through peace, and peace begins with our children. Every child reunited with [&#8230;] The post First Lady Melania T",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Colombian president blames ex-FARC rebels for car bomb blast",
-   "url": "https://www.aljazeera.com/news/2026/11/24/colombian-president-blames-ex-farc-rebels-for-car-bomb-blast?traffic_source=rss",
-   "published": "2026-11-24T21:45:42+00:00",
-   "summary": "Colombian President De la Espriella blames the FARC for plotting a bombing that injured tens and pledges to retaliate.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Iraq targets oil smugglers, orders Kurdish oilfield takeover",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/iraq-targets-oil-smugglers-orders-kurdish-oilfield-takeover?traffic_source=rss",
-   "published": "2026-11-24T20:18:19+00:00",
-   "summary": "Iraq&#039;s Prime Minister Ali al-Zaidi has ordered federal forces to take control of oilfields in Kurdish-controlled areas.",
-   "tags": [
-    "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Putin says retaliation ‘inevitable’ after Ukraine hit Russian oil plants",
-   "url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation?traffic_source=rss",
-   "published": "2026-11-24T19:22:44+00:00",
-   "summary": "Ukrainian attacks subsided after Trump&#039;s mid-October declaration of an energy ceasefire, but picked up again afterwards.",
-   "tags": [
-    "strikes",
-    "diplomacy",
-    "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "China Southern Airlines unit to buy 50 Boeing 737-8 planes",
-   "url": "https://www.aljazeera.com/economy/2026/11/24/china-southern-airlines-unit-to-buy-50-boeing-737-8-planes?traffic_source=rss",
-   "published": "2026-11-24T19:19:50+00:00",
-   "summary": "The agreement marks the US planemaker&#039;s first major order from China in almost a decade.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Is Libya a new front in the Ukraine war?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/11/24/is-libya-a-new-front-in-the-ukraine-war?traffic_source=rss",
-   "published": "2026-11-24T18:38:49+00:00",
-   "summary": "Ukraine&#039;s President Volodymyr Zelenskyy says two Russian vessels were targeted in Libya&#039;s waters.",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Senior Hamas security official killed in Israeli drone strikes",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/senior-hamas-security-official-killed-in-israeli-drone-strikes?traffic_source=rss",
-   "published": "2026-11-24T18:20:00+00:00",
-   "summary": "A senior Hamas security official has been killed in a series of Israeli strikes across Gaza",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Cameroon separatist leader pleads not guilty at war crimes trial in Norway",
-   "url": "https://www.aljazeera.com/news/2026/11/24/cameroon-separatist-leader-pleads-not-guilty-in-war-crimes-trial?traffic_source=rss",
-   "published": "2026-11-24T17:39:18+00:00",
-   "summary": "Lucas Cho Ayaba is accused of remotely planning attacks that killed and injured dozens of civilians.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "US sanctions on Lebanon’s Hezbollah-affiliates may have limited impact",
-   "url": "https://www.aljazeera.com/news/2026/11/24/us-sanctions-on-lebanons-hezbollah-affiliates-may-have-limited-impact?traffic_source=rss",
-   "published": "2026-11-24T17:25:57+00:00",
-   "summary": "Analysts say US sanctions unlikely to weaken Hezbollah significantly, but risk hurting everyday Lebanese.",
-   "tags": [
-    "sanctions"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted",
-   "url": "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted/",
-   "published": "2026-11-24T17:18:40+00:00",
-   "summary": "Just as President Donald J. Trump predicted, gas prices are tumbling down — and American families are feeling the relief just in time for Thanksgiving. From coast to coast, prices at the pump are falling fast, with the national average falling to its lowest price in eight months after the biggest three-week dive since 2008. [&#8230;] The post Gas Prices Plunge Ahead of Thanksgiving — Just as Presi",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "After Libya, where will Ukraine strike Russia next?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/after-libya-where-will-ukraine-strike-russia-next?traffic_source=rss",
-   "published": "2026-11-24T17:05:45+00:00",
-   "summary": "From Libya to Sudan and Mali, Ukraine is targeting Russia&#039;s military networks across Africa.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Future wars will not necessarily be limited to region: IRGC chief",
-   "url": "https://en.irna.ir/news/86331544/Future-wars-will-not-necessarily-be-limited-to-region-IRGC-chief",
-   "published": "2026-11-24T16:08:47+00:00",
-   "summary": "Tehran, IRNA – Commander-in-Chief of the Islamic Revolution Guards Corps (IRGC) Major General Ahmad Vahidi has emphasized that future wars will not necessarily be confined to the region, adding that Iran will continue to develop its missile capabilities based on its requirements.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Tehran’s transport expansion continues despite US-Israeli attacks: Official",
-   "url": "https://en.irna.ir/news/86331572/Tehran-s-transport-expansion-continues-despite-US-Israeli-attacks",
-   "published": "2026-11-24T15:01:50+00:00",
-   "summary": "Moscow, IRNA – Tehran has continued expanding its public transport network despite US-Israeli attacks on Iran, says head of Tehran’s City Council Mehdi Chamran.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Fourth violating oil tanker explodes after hitting mine east of Strait of Hormuz",
-   "url": "https://en.irna.ir/news/86331453/Fourth-violating-oil-tanker-explodes-after-hitting-mine-east",
-   "published": "2026-11-24T13:32:09+00:00",
-   "summary": "Tehran, IRNA – A fourth oil tanker violating designated maritime routes in the Strait of Hormuz exploded and caught fire after striking a naval mine early on Tuesday, the IRGC Navy announced.",
-   "tags": [
-    "shipping",
-    "oil"
-   ],
    "highlight": false
   }
  ]
