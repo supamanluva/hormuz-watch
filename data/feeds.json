@@ -1,6 +1,472 @@
 {
- "asOf": "2026-11-24T22:47:15.432228+00:00",
+ "asOf": "2026-11-29T03:03:25.931179+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+   "published": "2026-11-29T00:00:47+00:00",
+   "summary": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+   "tags": [
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "published": "2026-11-28T23:57:47+00:00",
+   "summary": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+   "tags": [
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, “Artificial,” over and over again. Can someone please explain to her that it’s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43771",
+   "published": "2026-11-28T19:03:00+00:00",
+   "summary": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, “Artificial,” over and over again. Can someone please explain to her that it’s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. Presiden",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, because Super Intelligence will always win out over Artificial Intelligence. It is a far more accurate name — It’s SUPER, not Artificial! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43772",
+   "published": "2026-11-28T19:02:41+00:00",
+   "summary": "FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, because Super Intelligence will always win out over Artificial Intelligence. It is a far more accurate name — It’s SUPER, not Artificial! President DONALD J. TRUMP",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+   "published": "2026-11-28T18:48:52+00:00",
+   "summary": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+   "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+   "published": "2026-11-28T18:27:22+00:00",
+   "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+   "published": "2026-11-28T18:06:10+00:00",
+   "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Dozens reported killed in series of Myanmar air attacks",
+   "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+   "published": "2026-11-28T17:29:28+00:00",
+   "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+   "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+   "published": "2026-11-28T17:00:58+00:00",
+   "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
+   "tags": [
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran’s Navy says defense systems at highest state of readiness",
+   "url": "https://en.irna.ir/news/86335025/Iran-s-Navy-says-defense-systems-at-highest-state-of-readiness",
+   "published": "2026-11-28T16:20:34+00:00",
+   "summary": "Mashhad, IRNA – The Navy commander says Iranian defense mechanisms are at their highest level of readiness to safeguard national sovereignty in the Persian Gulf and protect the country’s vital strategic straits.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Bushehr nuclear energy plant reconnected to national power grid",
+   "url": "https://en.irna.ir/news/86335001/Bushehr-nuclear-energy-plant-reconnected-to-national-power-grid",
+   "published": "2026-11-28T16:18:53+00:00",
+   "summary": "Tehran, IRNA — Unit 1 of the Bushehr nuclear power plant has been reconnected to the national electricity network again, following its successful annual inspection and maintenance.",
+   "tags": [
+    "nuclear"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran shoots down another drone over Strait of Hormuz",
+   "url": "https://en.irna.ir/news/86335039/Iran-shoots-down-another-drone-over-Strait-of-Hormuz",
+   "published": "2026-11-28T16:16:39+00:00",
+   "summary": "Tehran, IRNA – Iran’s Army says its air defense force has destroyed another reconnaissance drone over the Strait of Hormuz.",
+   "tags": [
+    "strikes",
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Video post from November 28, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43770",
+   "published": "2026-11-28T16:10:57+00:00",
+   "summary": "View video",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran’s Judiciary chief: Americans will not even dream of presence in Persian Gulf",
+   "url": "https://en.irna.ir/news/86334930/Iran-s-Judiciary-chief-Americans-will-not-even-dream-of-presence",
+   "published": "2026-11-28T14:33:28+00:00",
+   "summary": "Tehran, IRNA — Judiciary Chief Gholamhossein Mohseni Eje’i, referring to the dominance of the Iranian Armed Forces from the east of the Strait of Hormuz to the northern Indian Ocean, says the Americans will no longer even dream of maintaining their presence or operating freely in the Persian Gulf.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Trash Island has been completely destroyed by the Storm! It is totally WIPED OUT, including the already eroding seawalls, which have collapsed along the Potomac, and the road, which has largely followed this wall — Almost everything is submerged and obliterated by the tides. God must have been watching the problems we’ve been having with a judge who did everything politically possible to stop a Great Golf Course from being built. Therefore, this was an Act of God! As we have been stating, the seawall has to be substantially lifted in order to protect the land and trees from floods. The Course is now dangerous and uninhabitable, and has been closed by the Department of the Interior, which is asking Judge Reyes to immediately allow this wonderful Project to proceed, without further delay. In the end, she will be very proud of the final product. It would be a shame to have to use the Appellate Courts on such a ridiculous and frivolous case — “A Golf Course for a Golf Course.” Thank you for your attention to this matter. GOD BLESS AMERICA! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43769",
+   "published": "2026-11-28T14:23:18+00:00",
+   "summary": "Trash Island has been completely destroyed by the Storm! It is totally WIPED OUT, including the already eroding seawalls, which have collapsed along the Potomac, and the road, which has largely followed this wall — Almost everything is submerged and obliterated by the tides. God must have been watching the problems we’ve been having with a judge who did everything politically possible to stop a Gr",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 28, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43763",
+   "published": "2026-11-28T14:22:34+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 28, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43764",
+   "published": "2026-11-28T14:22:19+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 28, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43765",
+   "published": "2026-11-28T14:22:08+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 28, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43766",
+   "published": "2026-11-28T14:21:59+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 28, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43767",
+   "published": "2026-11-28T14:21:40+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 28, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43768",
+   "published": "2026-11-28T14:21:17+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran vows to uphold legacy of nuclear scientist Fakhrizadeh on martyrdom anniversary",
+   "url": "https://en.irna.ir/news/86334862/Iran-vows-to-uphold-legacy-of-nuclear-scientist-Fakhrizadeh-on",
+   "published": "2026-11-28T13:30:07+00:00",
+   "summary": "Tehran, IRNA – The Ministry of Defense and Armed Forces Logistics says honoring the martyred nuclear scientist Mohsen Fakhrizadeh means pursuing his vision for advancing Iran, promoting scientific progress, and enhancing national power.",
+   "tags": [
+    "nuclear"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran’s envoy says trade with Afghanistan can hit $10 billion",
+   "url": "https://en.irna.ir/news/86334854/Iran-s-envoy-says-trade-with-Afghanistan-can-hit-10-billion",
+   "published": "2026-11-28T12:29:13+00:00",
+   "summary": "Zabol, IRNA – Iran’s ambassador to Afghanistan says a second border bridge at Milak, railway expansion and streamlined trade rules could lift bilateral trade to $10 billion.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran will deliver harsh, surprising response to any new aggression: envoy",
+   "url": "https://en.irna.ir/news/86334637/Iran-will-deliver-harsh-surprising-response-to-any-new-aggression",
+   "published": "2026-11-28T09:02:36+00:00",
+   "summary": "Islamabad, IRNA — Iran is ready for balanced, mutually beneficial negotiations but will respond firmly to any new act of aggression, Ambassador to Pakistan Reza Amiri-Moghadam said in an interview with CNN.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran’s missile capability grew after Ramadan War, says Deputy Defense Minister",
+   "url": "https://en.irna.ir/news/86334537/Iran-s-missile-capability-grew-after-Ramadan-War-says-Deputy",
+   "published": "2026-11-28T07:59:50+00:00",
+   "summary": "Tehran, IRNA — Iran’s Deputy Defense Minister Brigadier General Reza Talaei-Nik has stressed the fact that Iran’s missile capability grew after the Ramadan War.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "IRGC Navy: Two violating tankers explode near Strait of Hormuz",
+   "url": "https://en.irna.ir/news/86334293/IRGC-Navy-Two-violating-tankers-explode-near-Strait-of-Hormuz",
+   "published": "2026-11-28T06:07:01+00:00",
+   "summary": "Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy says two tankers exploded and caught fire near the entrance to Khasab Port and east of the Strait of Hormuz after attempting to cross the strategic waterway through an unauthorized route.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran Navy exercises control from Strait of Hormuz to northern Indian Ocean: Spokesperson",
+   "url": "https://en.irna.ir/news/86334257/Iran-Navy-exercises-control-from-Strait-of-Hormuz-to-northern",
+   "published": "2026-11-28T05:43:31+00:00",
+   "summary": "Tehran, IRNA – Iranian Army spokesperson Brigadier General Mohammad Akraminia says the naval force of the Army is firmly monitoring and controlling the area stretching from the Strait of Hormuz to the northern Indian Ocean amid the ongoing war.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43761",
+   "published": "2026-11-27T21:56:39+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43762",
+   "published": "2026-11-27T21:56:19+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43757",
+   "published": "2026-11-27T19:58:14+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43758",
+   "published": "2026-11-27T19:56:36+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43759",
+   "published": "2026-11-27T19:54:23+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43760",
+   "published": "2026-11-27T19:53:52+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43755",
+   "published": "2026-11-27T19:52:40+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43756",
+   "published": "2026-11-27T19:52:21+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43754",
+   "published": "2026-11-27T19:51:48+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43753",
+   "published": "2026-11-27T19:48:09+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43752",
+   "published": "2026-11-27T19:47:39+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 27, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43751",
+   "published": "2026-11-27T14:50:18+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Oil tanker hits mine in south of Strait of Hormuz",
+   "url": "https://en.irna.ir/news/86333992/Oil-tanker-hits-mine-in-south-of-Strait-of-Hormuz",
+   "published": "2026-11-27T12:44:06+00:00",
+   "summary": "Tehran, IRNA — An oil tanker struck a naval mine and exploded north of Jazirat Umm al Ghanam (Ghanam Island) in the Strait of Hormuz, the Islamic Revolution Guard Corps (IRGC) Navy says.",
+   "tags": [
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state.We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions.",
+   "url": "https://www.trumpstruth.org/statuses/43750",
+   "published": "2026-11-27T10:23:58+00:00",
+   "summary": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions.",
+   "tags": [
+    "oil"
+   ],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 26, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43749",
+   "published": "2026-11-26T21:29:15+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from November 26, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43748",
+   "published": "2026-11-26T18:58:31+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "White House",
+   "title": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
+   "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
+   "published": "2026-11-26T00:38:59+00:00",
+   "summary": "At President Donald J. Trump’s direction, the Administration is pursuing a coordinated, whole-of-government effort to modernize federal systems, strengthen our defenses, and protect America’s critical infrastructure. The Trump Administration has assembled a highly capable interagency team that remains hypervigilant in protecting our nation’s critical systems, confronting emerging threats, and ensu",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "Trump Administration Leads Whole-of-Government Effort to Safely Neutralize Obama-Era Explosives Threat in Iowa",
+   "url": "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa/",
+   "published": "2026-11-25T23:10:56+00:00",
+   "summary": "Under President Donald J. Trump’s leadership, the U.S. Army this morning safely destroyed nearly five tons of degraded explosives at the Iowa Army Ammunition Plant. All initial indications show the controlled detonation to be highly successful, with EPA monitors reporting zero detection of airborne lead and no secondary explosions or infrastructure damage. This is what [&#8230;] The post Trump Adm",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "Thanksgiving Day, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
+   "published": "2026-11-25T14:30:00+00:00",
+   "summary": "As families and friends gather across our country to celebrate Thanksgiving in this 250th anniversary year of American Independence, we pledge to carry forward the spirit of faith and fellowship that marked the first Thanksgiving feast, and we renew our mission to continue ushering in the Golden Age of America so that every citizen has [&#8230;] The post Thanksgiving Day, 2026 appeared first on Th",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+   "published": "2026-11-25T12:01:00+00:00",
+   "summary": "Bringing Total to 43 Amid Russia-Ukraine War First Lady Melania Trump has successfully facilitated her seventh reunion of Russian and Ukrainian children with their families, bringing the total number of children reunited through her humanitarian efforts to 43. “We can heal the world through peace, and peace begins with our children. Every child reunited with [&#8230;] The post First Lady Melania T",
+   "tags": [],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Colombian president blames ex-FARC rebels for car bomb blast",
@@ -48,15 +514,6 @@
    "highlight": false
   },
   {
-   "source": "Trump · Truth Social",
-   "title": "Judge Ana C. Reyes, who was appointed by Crooked Joe Biden, and is handling the East Potomac Golf Course, referred to as Trash Island because it has been in such bad shape for so many years, is doing everything in her power to stop the Department of the Interior from bringing an old, decrepit, and very unsafe Golf Course from being built into a Course that Washington and, indeed, the U.S.A., can be proud of. The new Course will be open to the Public, and for residents of Washington, D.C., at a substantially reduced rate. It will also be a Course designed to the Highest Standards of Golf. The Department of the Interior has an absolute right to renovate the Course, but the judge is not allowing them to do so, at great danger and peril to the Public. She wants to become a Golf Course Designer and approve every move we make — And it just doesn’t work that way. This Project can be done easily and quickly. We are simply replacing a dangerous and bad Golf Course with a safe and good Golf Course, one that will be GREAT for the area. Time is of the essence — This is a Project that must be started, IMMEDIATELY, or many Seasons will be missed, and the costs will only continue to rise! Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43722",
-   "published": "2026-11-24T18:58:04+00:00",
-   "summary": "Judge Ana C. Reyes, who was appointed by Crooked Joe Biden, and is handling the East Potomac Golf Course, referred to as Trash Island because it has been in such bad shape for so many years, is doing everything in her power to stop the Department of the Interior from bringing an old, decrepit, and very unsafe Golf Course from being built into a Course that Washington and, indeed, the U.S.A., can b",
-   "tags": [],
-   "highlight": true
-  },
-  {
    "source": "Al Jazeera",
    "title": "Is Libya a new front in the Ukraine war?",
    "url": "https://www.aljazeera.com/video/inside-story/2026/11/24/is-libya-a-new-front-in-the-ukraine-war?traffic_source=rss",
@@ -79,15 +536,6 @@
    "highlight": false
   },
   {
-   "source": "Trump · Truth Social",
-   "title": "I am pleased to nominate Jim O’Neill to serve as Judge on the United States District Court for the Middle District of North Carolina. Jim has the strong support of both North Carolina Senators, Ted Budd and Thom Tillis. Jim has served as the District Attorney of Forsyth County since 2009, and has been a prosecutor in that office since 1997. He has a deep track record of being tough on crime, and preserving Law and Order. Jim is a graduate of Duke University (where he played varsity lacrosse), and New York Law School. The people of North Carolina are lucky to have a dedicated public servant like Jim who will be a fantastic Judge. Congratulations Jim. Now, let’s get him confirmed! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43721",
-   "published": "2026-11-24T17:40:10+00:00",
-   "summary": "I am pleased to nominate Jim O’Neill to serve as Judge on the United States District Court for the Middle District of North Carolina. Jim has the strong support of both North Carolina Senators, Ted Budd and Thom Tillis. Jim has served as the District Attorney of Forsyth County since 2009, and has been a prosecutor in that office since 1997. He has a deep track record of being tough on crime, and p",
-   "tags": [],
-   "highlight": true
-  },
-  {
    "source": "Al Jazeera",
    "title": "Cameroon separatist leader pleads not guilty at war crimes trial in Norway",
    "url": "https://www.aljazeera.com/news/2026/11/24/cameroon-separatist-leader-pleads-not-guilty-in-war-crimes-trial?traffic_source=rss",
@@ -97,15 +545,6 @@
     "strikes"
    ],
    "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "I want to thank Uzbekistan's Highly Respected President, Shavkat Mirziyoyev, for the beautiful Uzbek Gazebos (or “Aywans”) gifted to me in honor of our Country’s 250 years of Independence. It was my Honor to do a flyover in Marine One during last week’s Gazebo Ceremony featuring Uzbek Ambassador Furqat Sidikov and Interior Secretary Doug Burgum — and the Gazebos look STUNNING!Uzbek master craftsmen left their families in Uzbekistan for several months, and skillfully built these Gazebos out of 200-year-old mountain walnut trees, in tough weather conditions. They had real talent!Rather than keep this gift as “private,” I wanted to donate these beautiful Gazebos to the Public, right next to the Tidal Basin, with views of the Jefferson Memorial and Washington Monument, in our now Safe and Beautiful Capital.A year from now, when the National Garden of Heroes opens, these Gazebos will be one of the “hottest” places in town for marriage proposals, diplomatic receptions, photoshoots during the Cherry Blossom Festival, and every day visits to the Tidal Basin.I also want to thank the Uzbek Embassy in Washington and the National Park Service, who worked closely alongside the Great Uzbek Craftsmen. We are making D.C. More Beautiful than Ever Before! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43720",
-   "published": "2026-11-24T17:34:33+00:00",
-   "summary": "I want to thank Uzbekistan's Highly Respected President, Shavkat Mirziyoyev, for the beautiful Uzbek Gazebos (or “Aywans”) gifted to me in honor of our Country’s 250 years of Independence. It was my Honor to do a flyover in Marine One during last week’s Gazebo Ceremony featuring Uzbek Ambassador Furqat Sidikov and Interior Secretary Doug Burgum — and the Gazebos look STUNNING! Uzbek master craftsm",
-   "tags": [],
-   "highlight": true
   },
   {
    "source": "Al Jazeera",
@@ -126,15 +565,6 @@
    "summary": "Just as President Donald J. Trump predicted, gas prices are tumbling down — and American families are feeling the relief just in time for Thanksgiving. From coast to coast, prices at the pump are falling fast, with the national average falling to its lowest price in eight months after the biggest three-week dive since 2008. [&#8230;] The post Gas Prices Plunge Ahead of Thanksgiving — Just as Presi",
    "tags": [],
    "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "I am proud to announce that the FIFA Women's World Cup 2031 will take place in the United States! After hosting the Most Successful World Cup in History, no Country is better positioned than the United States to be home to the largest Women's Sporting Event in History. The FIFA Women's World Cup 2031 will bring Generational Economic Impact to the United States, grow the sport of Soccer throughout our Country and the World, and showcase America’s Exceptionalism. Thank you to Gianni Infantino, and his great staff, for working to bring the Tournament to the U.S.A. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43719",
-   "published": "2026-11-24T17:08:51+00:00",
-   "summary": "I am proud to announce that the FIFA Women's World Cup 2031 will take place in the United States! After hosting the Most Successful World Cup in History, no Country is better positioned than the United States to be home to the largest Women's Sporting Event in History. The FIFA Women's World Cup 2031 will bring Generational Economic Impact to the United States, grow the sport of Soccer throughout ",
-   "tags": [],
-   "highlight": true
   },
   {
    "source": "Al Jazeera",
@@ -180,440 +610,6 @@
     "oil"
    ],
    "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Ghalibaf: No negotiations before Iran’s seven conditions are met",
-   "url": "https://en.irna.ir/photo/86331268/Ghalibaf-No-negotiations-before-Iran-s-seven-conditions-are",
-   "published": "2026-11-24T10:39:02+00:00",
-   "summary": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf has said, in response to recent rhetoric and threats by the US president and treasury secretary, that no action and negotiations will take place until Iran’s seven conditions are met.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Strait of Hormuz will remain closed until Iran’s conditions are met: Army chief",
-   "url": "https://en.irna.ir/news/86331202/Strait-of-Hormuz-will-remain-closed-until-Iran-s-conditions-are",
-   "published": "2026-11-24T09:53:04+00:00",
-   "summary": "Tehran, IRNA — Chief Commander of the Islamic Republic of Iran, Army Major General Amir Hatami, has reiterated Iran’s resolve to safeguard national interests, saying the acceptance of seven conditions put forward to the United States is the only way to reopen the Strait of Hormuz.",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Iran has no intention of transferring enriched uranium abroad: Diplomat",
-   "url": "https://en.irna.ir/news/86331069/Iran-has-no-intention-of-transferring-enriched-uranium-abroad",
-   "published": "2026-11-24T08:41:42+00:00",
-   "summary": "Moscow, IRNA — Mojtaba Ferdowsipoor, head of the Iranian Interests Section in Cairo, has rejected the speculations that the Islamic Republic will transfer its enriched uranium abroad, stressing that the stockpile will remain in the country and under the supervision of the International Atomic Energy Agency (IAEA).",
-   "tags": [
-    "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "No negotiation before Iran’s seven conditions are met: Ghalibaf",
-   "url": "https://en.irna.ir/news/86330981/No-negotiation-before-Iran-s-seven-conditions-are-met-Ghalibaf",
-   "published": "2026-11-24T07:29:51+00:00",
-   "summary": "Tehran, IRNA — Parliament Speaker Mohammad Bagher Ghalibaf says no negotiations will take place until seven conditions set by Iran are met, stressing that the country is fully prepared to respond decisively to any hostile moves.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Bahrain’s allegations against Iran ‘a cynical attempt’ to distort facts: Iran UN envoy",
-   "url": "https://en.irna.ir/news/86330813/Bahrain-s-allegations-against-Iran-a-cynical-attempt-to-distort",
-   "published": "2026-11-24T05:47:07+00:00",
-   "summary": "New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, has rejected Bahrain’s “baseless allegations” against Iran, saying the United States uses military bases across the region, including in Bahrain, to carry out its ongoing acts of aggression against Iran.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Three more offending tankers hit mines in Strait of Hormuz",
-   "url": "https://en.irna.ir/news/86330775/Three-more-offending-tankers-hit-mines-in-Strait-of-Hormuz",
-   "published": "2026-11-24T05:34:46+00:00",
-   "summary": "Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy has announced three separate fire incidents involving oil tankers as they were trying to pass through unsafe routes in the Strait of Hormuz.",
-   "tags": [
-    "shipping",
-    "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/",
-   "published": "2026-11-23T23:39:52+00:00",
-   "summary": "On Monday, November 23, 2026, the President signed into law: H.R. 1550, the &#8220;Strengthening America&#8217;s Turning Point Act,&#8221; which redesignates the Saratoga National Historical Park as the&#160;Saratoga National Battlefield Park; H.R. 4930, which expands U.S. Customs and Border Protection&#8217;s authority to share information about imports suspected of violating United States intell",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/",
-   "published": "2026-11-23T23:36:12+00:00",
-   "summary": "Memorandum for THE ATTORNEY GENERAL SUBJECT: Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes By the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct: Section 1. Background. A prolonged delay in carrying out a death [&#8230;] The post Expeditious Enforcement of Capital Sentence",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Ensures Expeditious Enforcements of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-ensures-expeditious-enforcements-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/",
-   "published": "2026-11-23T23:33:57+00:00",
-   "summary": "ENFORCING PROMPT CAPITAL SENTENCES:&#160;Today, President Donald J. Trump signed a Memorandum to pursue capital punishment for heinous federal crimes and expedite the enforcement of capital sentences. ENSURING JUSTICE IS CARRIED OUT FOR HEINOUS CRIMES:&#160;Far too often, capital sentences are delayed for years, if not decades, stalling the justice their victims’ families deserve. MAKING AMERICA S",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "President Trump Stands with Victims’ Families as Newsom Grants Mass Clemency to Depraved Killers",
-   "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-stands-with-victims-families-as-newsom-grants-mass-clemency-to-depraved-killers/",
-   "published": "2026-11-23T22:33:50+00:00",
-   "summary": "Today, President Donald J. Trump stood with the families of murder victims to condemn Gov. Gavin Newsom’s gutless decision to wipe out the death sentences of all 548 inmates on California’s death row. Two days after the election, Newsom handed blanket clemency to child killers, serial murderers, and cop killers, and the victims’ families say [&#8230;] The post President Trump Stands with Victims’ ",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Russia’s Medvedev slams US double standards on Iran’s nuclear program",
-   "url": "https://en.irna.ir/news/86330669/Russia-s-Medvedev-slams-US-double-standards-on-Iran-s-nuclear",
-   "published": "2026-11-23T19:30:14+00:00",
-   "summary": "Moscow, IRNA – Deputy chairman of the Russian Security Council strongly criticized the US for its contradictory and hypocritical approach to Iran’s nuclear program.",
-   "tags": [
-    "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "First Lady Melania Trump Hails America’s Armed Forces",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
-   "published": "2026-11-23T19:20:12+00:00",
-   "summary": "Declaring precision and mental strength the foundation of global military superiority As families across America prepare to celebrate Thanksgiving, First Lady Melania Trump addressed members of America’s armed forces at Joint Base Andrews, “The US military is the most powerful military in the world because of its people. Our warriors train relentlessly, pushing the boundaries [&#8230;] The post Fi",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "EXTREME CLIMATE SCIENCE “BITES THE DUST!”Climate Change activists always described their Extreme Climate Science assumptions as “settled science,” and the scenarios of doom and destruction based on “Climate Change” have dominated their outlook. Well, their Climate Science has now been debunked, withdrawn, and taken down by the UN IPCC. That’s right, the same organization that published these projections as “settled science” has now determined they are not reliable and have withdrawn them. No more catastrophic predictions. GONE! GONE! GONE! Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43718",
-   "published": "2026-11-23T18:55:49+00:00",
-   "summary": "EXTREME CLIMATE SCIENCE “BITES THE DUST!” Climate Change activists always described their Extreme Climate Science assumptions as “settled science,” and the scenarios of doom and destruction based on “Climate Change” have dominated their outlook. Well, their Climate Science has now been debunked, withdrawn, and taken down by the UN IPCC. That’s right, the same organization that published these proj",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Iowa is a very special place to me, a place that I won, by substantial margins, in all three Elections but, whether I won or lost, would never deter me from making a correct decision. As everyone knows, there is a Military “clean up” operation, without which, a very dangerous situation exists. In 2009, the Obama Administration improperly stored a vast number of explosives, and the Experts, who know it well, and have been studying it for many years, feel there is a substantial chance that this material will explode of its own volition, perhaps sometime in the near future. We have an opportunity to do a highly controlled detonation of these dangerous and rapidly corroding materials. The Experts, in particular the United States Military, feel that this approach will be a far safer one than allowing the situation to fester, not knowing when they will detonate by themselves. This operation would, in other words, be a controlled one rather than a large, spontaneous explosion. The weather, right now, is optimal for this planned response to take place. I feel the proper course is to get rid of this longterm problem but, at the same time, have ordered the Military not to do so until such time as the Eighth Circuit agrees that we can go forward, and am further making this decision fully subject to the incoming Governor Elect, Rob Sand, agreeing to the operation. If he or the Courts do not agree, we will have no choice but to not proceed with the controlled removal of these hazardous materials, and be forced to hold the incoming Governor responsible for any and all death or destruction caused by this very unfortunate, and longterm, situation. Thank you for your attention to this matter! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43717",
-   "published": "2026-11-23T18:00:54+00:00",
-   "summary": "Iowa is a very special place to me, a place that I won, by substantial margins, in all three Elections but, whether I won or lost, would never deter me from making a correct decision. As everyone knows, there is a Military “clean up” operation, without which, a very dangerous situation exists. In 2009, the Obama Administration improperly stored a vast number of explosives, and the Experts, who kno",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from November 23, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43716",
-   "published": "2026-11-23T16:32:47+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "White House",
-   "title": "ICYMI: “White House Convenes Elite Team To Prevent Air Traffic Outages Ahead Of Thanksgiving”",
-   "url": "https://www.whitehouse.gov/releases/2026/11/icymi-white-house-convenes-elite-team-to-prevent-air-traffic-outages-ahead-of-thanksgiving/",
-   "published": "2026-11-23T16:11:31+00:00",
-   "summary": "As millions of Americans prepare to travel for the Thanksgiving holiday, President Donald J. Trump is making sure the skies stay open and the systems run smoothly. Under President Trump’s leadership, the White House has assembled an elite, interagency team to keep America’s air traffic control systems strong and reliable throughout the holiday season. From [&#8230;] The post ICYMI: “White House Co",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Enemies moved from ‘unconditional surrender’ to ‘unconditional negotiations’: Araghchi",
-   "url": "https://en.irna.ir/news/86330488/Enemies-moved-from-unconditional-surrender-to-unconditional",
-   "published": "2026-11-23T16:09:34+00:00",
-   "summary": "Tehran, IRNA – Foreign Minister Abbas Araghchi says the US and Israeli regime failed to achieve their objectives in the two recent wars against Iran, shifting from demands for “unconditional surrender” to “unconditional ceasefire” in the 12-day war and “unconditional negotiations” in the 40-day war.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Land blockade of Iran is impossible: Araghchi",
-   "url": "https://en.irna.ir/news/86330512/Land-blockade-of-Iran-is-impossible-Araghchi",
-   "published": "2026-11-23T15:51:53+00:00",
-   "summary": "Tehran, IRNA – Foreign Minister Abbas Araghchi says a land blockade of Iran is impossible given the country’s size and extensive ties with neighboring countries, stressing the need to strengthen national resilience to make sanctions ineffective.",
-   "tags": [
-    "sanctions"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43715",
-   "published": "2026-11-23T14:50:52+00:00",
-   "summary": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "White House",
-   "title": "Voting Begins for the 2026 National Thanksgiving Turkey Pardon Ceremony",
-   "url": "https://www.whitehouse.gov/releases/2026/11/voting-begins-for-the-2026-national-thanksgiving-turkey-pardon-ceremony/",
-   "published": "2026-11-23T14:47:18+00:00",
-   "summary": "President Donald J. Trump will celebrate a uniquely American Thanksgiving tradition as the White House hosts the 79th National Thanksgiving Turkey presentation and pardoning ceremony on Tuesday, November 24, 2026. This year’s turkeys, named Freedom and Feathers by the American people&#160;via an online poll last week, were raised in West Virginia, under the direction of [&#8230;] The post Voting B",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO. The Country needs Jensen’s leadership at NVIDIA in order to ensure the Success and Prosperity of not only the Company, but the American Economy. The United States Government has no reason to believe that Jensen’s return to NVIDIA poses any risk to National Security. The Attorney General of the United States has confirmed that the U.S. Government does not possess evidence that he has engaged in any unlawful conduct. On a personal note, I have gotten to know Jensen, and he is a Great Patriot and National Treasure. Separately, NVIDIA should continue its thorough internal investigation of the Company’s compliance with U.S. export controls in order to ensure that it is fulfilling its legal obligations and Patriotic Duty to protect U.S. National Security. Congratulations to Jensen, the NVIDIA Board, to the People of the United States — and, indeed, the World! Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43714",
-   "published": "2026-11-23T14:07:17+00:00",
-   "summary": "The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO. The Country needs Jensen’s leadership at NVIDIA in order to ensure the Success and Prosperity of not only the Company, but the American Economy. The United States Government has no reason to believe that Jensen’s return to NVIDIA poses any risk to National Security. The Attorney Ge",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Quote post from November 23, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43712",
-   "published": "2026-11-23T11:31:33+00:00",
-   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117665528575591688 View image Quoted Donald J. Trump View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from November 23, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43713",
-   "published": "2026-11-23T11:31:20+00:00",
-   "summary": "View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Quote post from November 23, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43711",
-   "published": "2026-11-23T05:08:30+00:00",
-   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117664020137490731 View image Quoted Donald J. Trump View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from November 23, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43710",
-   "published": "2026-11-23T05:07:43+00:00",
-   "summary": "View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Belgium’s airports set to shut down due to anti-austerity strike",
-   "url": "https://www.aljazeera.com/news/2026/11/23/belgiums-airports-set-to-shut-down-due-to-anti-austerity-strike?traffic_source=rss",
-   "published": "2026-11-23T03:15:55+00:00",
-   "summary": "Skeyes halts air traffic control services, grounding flights at Belgian airports amid union-led strike.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "I hope the Board of Nvidia rehires Jensen Huang. It would be the best thing for the Company, and also, for the U.S.A. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43709",
-   "published": "2026-11-23T02:54:45+00:00",
-   "summary": "I hope the Board of Nvidia rehires Jensen Huang. It would be the best thing for the Company, and also, for the U.S.A. President DONALD J. TRUMP",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Poland says Russia tried to assassinate Ukrainian rapper twice",
-   "url": "https://www.aljazeera.com/news/2026/11/23/poland-says-russia-tried-to-assassinate-ukrainian-rapper-twice?traffic_source=rss",
-   "published": "2026-11-23T01:53:23+00:00",
-   "summary": "Polish confirmation comes after Copenhagen reveals alleged Russian plot to kill US-Ukrainian citizen on Danish soil.",
-   "tags": [
-    "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Libya’s military says ‘fully prepared’ after Benghazi attacks",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/libyas-military-says-fully-prepared-after-benghazi-attacks?traffic_source=rss",
-   "published": "2026-11-23T01:51:32+00:00",
-   "summary": "Libyan military says Benghazi port is ‘under control’ and it is ‘fully prepared’ to respond to threats.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Iran war live: Tankers set ablaze in Hormuz as IRGC warns of unrest threat",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/22/iran-war-live-tankers-set-ablaze-in-hormuz-as-irgc-warns-of-unrest-threat?traffic_source=rss",
-   "published": "2026-11-22T23:59:22+00:00",
-   "summary": "Iran&#039;s navy claims tankers contravening its rules were set ablaze, while the IRGC said &#039;enemies&#039; sought to stoke unrest.",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Second ship targeted in series of naval drone attacks off Libyan coast",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/second-ship-targeted-in-series-of-naval-drone-attacks-off-libyan-coast?traffic_source=rss",
-   "published": "2026-11-22T22:01:48+00:00",
-   "summary": "A second attack has been reported on a commercial vessel flying a Maltese flag off Benghazi.",
-   "tags": [
-    "strikes",
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "It’s incredible that Somalians have been able to completely take over the once great State of Minnesota. They own it, “lock, stock, and barrel” and, almost 95% are on some form of welfare. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43708",
-   "published": "2026-11-22T21:53:08+00:00",
-   "summary": "It’s incredible that Somalians have been able to completely take over the once great State of Minnesota. They own it, “lock, stock, and barrel” and, almost 95% are on some form of welfare. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
-   "tags": [
-    "oil"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Isn’t it interesting that Oil prices have dropped precipitously after the Midterm Elections? I said that was going to happen. The whole thing is a Giant Hoax! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43707",
-   "published": "2026-11-22T21:49:11+00:00",
-   "summary": "Isn’t it interesting that Oil prices have dropped precipitously after the Midterm Elections? I said that was going to happen. The whole thing is a Giant Hoax! President DONALD J. TRUMP",
-   "tags": [
-    "oil"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "As everyone remembers, I predicted two things concerning the November 3rd Midterm Elections. One, that if the Democrats win, the Stock Markets would go down, substantially, which they have, and two, that the Islamic Republic of Iran, which has killed 81,000 protestors as of today, will grow more aggressive in their attacks, which has also occurred. Iran has launched more drones and missiles in the last week than at any time for over a year. Don’t worry, they’ve all been knocked down, and done no damage. Iranian leaders consider the Democrats weak, ineffective, and Country destroying, but I won’t let that happen! Both the Dems and Iran fought like hell to keep the Oil price up as long as possible and, since the Election, the Oil price has dropped by a record level. Too bad the Voters didn’t understand this before they pulled the trigger, but the whole Election was very “strange.” In the end, America will win! Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43706",
-   "published": "2026-11-22T21:47:46+00:00",
-   "summary": "As everyone remembers, I predicted two things concerning the November 3rd Midterm Elections. One, that if the Democrats win, the Stock Markets would go down, substantially, which they have, and two, that the Islamic Republic of Iran, which has killed 81,000 protestors as of today, will grow more aggressive in their attacks, which has also occurred. Iran has launched more drones and missiles in the",
-   "tags": [
-    "strikes",
-    "oil"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Netanyahu’s Likud, Eisenkot’s Yashar end coalition talks without deal",
-   "url": "https://www.aljazeera.com/news/2026/11/22/netanyahus-likud-eisenkots-yashar-end-coalition-talks-without-deal?traffic_source=rss",
-   "published": "2026-11-22T21:33:11+00:00",
-   "summary": "Parties remain split over who will lead the next government and whether far-right minister Itamar Ben-Gvir will join.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from November 22, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43705",
-   "published": "2026-11-22T21:09:07+00:00",
-   "summary": "View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from November 22, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43704",
-   "published": "2026-11-22T20:55:52+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Why has the COP31 climate summit failed to reach agreement?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/11/22/why-has-the-cop31-climate-summit-failed-to-reach-agreement?traffic_source=rss",
-   "published": "2026-11-22T20:00:00+00:00",
-   "summary": "Fossil fuels are at the centre of deep division.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Araghchi says Iran continues with diplomacy",
-   "url": "https://en.irna.ir/news/86329637/Araghchi-says-Iran-continues-with-diplomacy",
-   "published": "2026-11-22T18:21:44+00:00",
-   "summary": "Tehran, IRNA - Foreign Minister Abbas Araghchi says “the path of diplomacy continues,” as mediation efforts continue to end the US-Israeli war against Iran.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from November 22, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43703",
-   "published": "2026-11-22T18:13:24+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Aref: Contemporary warfare a test of not just arms, but national resilience",
-   "url": "https://en.irna.ir/news/86329585/Aref-Contemporary-warfare-a-test-of-not-just-arms-but-national",
-   "published": "2026-11-22T17:44:17+00:00",
-   "summary": "Tehran, IRNA – First Vice President Mohammad Reza Aref has emphasized the need for strengthening the people-centered approach to deal with the enemies, arguing that today’s war is not merely limited to an exchange of fire, but also a test of willpower, strategic calculations, and national resilience.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from November 22, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43702",
-   "published": "2026-11-22T17:22:54+00:00",
-   "summary": "View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from November 22, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43700",
-   "published": "2026-11-22T17:20:26+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
   }
  ]
 }
