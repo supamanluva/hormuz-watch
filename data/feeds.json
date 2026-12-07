@@ -1,6 +1,29 @@
 {
- "asOf": "2026-12-07T07:26:14.432003+00:00",
+ "asOf": "2026-12-07T08:20:59.401725+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "US military attacks LPG tanker in Gulf of Oman",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
+   "published": "2026-12-07T08:07:35+00:00",
+   "summary": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
+   "tags": [
+    "strikes",
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "UNICEF delegation, foreign media representatives arrive in Minab",
+   "url": "https://en.irna.ir/news/86343174/UNICEF-delegation-foreign-media-representatives-arrive-in-Minab",
+   "published": "2026-12-07T07:40:01+00:00",
+   "summary": "Tehran, IRNA – A high-level UNICEF delegation and representatives of several foreign media outlets have arrived in the southern Iranian city of Minab to meet students, families of schoolchildren killed in an attack on Shajareh Tayyebeh School, and survivors of the incident.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran downs yet another US MQM-170 drone over Qeshm Island",
@@ -573,24 +596,6 @@
    "tags": [
     "nuclear"
    ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Nominations Sent to the Senate",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
-   "published": "2026-12-03T20:24:00+00:00",
-   "summary": "NOMINATIONS SENT TO THE SENATE: Nelwyn Inman, of Tennessee, to be a Member of the Board of Directors of the Tennessee Valley Authority for the remainder of the term expiring May 18, 2027. Nelwyn Inman, of Tennessee, to be a Member of the Board of Directors of the Tennessee Valley Authority for a term expiring [&#8230;] The post Nominations Sent to the Senate appeared first on The White House .",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
-   "published": "2026-12-03T20:17:30+00:00",
-   "summary": "FASTER PERMITS, LOWER COSTS AND MORE AMERICAN JOBS:&#160;Today, President Donald J. Trump signed into law the historic Bipartisan American Affordability and Jobs Act (BAAJA), a generational law that will restore our country’s legacy as a Nation of Builders. After decades of failed attempts, President Trump has delivered what no one thought was possible: monumental, bipartisan [&#8230;] The post Fa",
-   "tags": [],
    "highlight": false
   }
  ]
