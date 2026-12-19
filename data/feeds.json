@@ -1,43 +1,120 @@
 {
- "asOf": "2026-12-13T21:21:04.917790+00:00",
+ "asOf": "2026-12-19T00:09:10.146968+00:00",
  "items": [
   {
-   "source": "Trump · Truth Social",
-   "title": "Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43950",
-   "published": "2026-12-13T19:43:35+00:00",
-   "summary": "Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP View image",
+   "source": "Al Jazeera",
+   "title": "Drones hit three ships off Romania, leaving one captain missing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "published": "2026-12-18T23:24:58+00:00",
+   "summary": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "25 America First Wins This Week",
+   "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+   "published": "2026-12-18T23:11:23+00:00",
+   "summary": "Under President Donald J. Trump, America is winning again at a pace and scale that the old political class never dreamed possible. This is what putting America First looks like: secure borders, American energy dominance, reshoring manufacturing, protecting our kids, and delivering real prosperity for American workers and families. Here are 25 America First wins [&#8230;] The post 25 America First ",
    "tags": [],
-   "highlight": true
+   "highlight": false
   },
   {
-   "source": "IRNA (Iran state wire)",
-   "title": "IRGC says it shoots down 21st US MQ-1 drone south of Qeshm Island",
-   "url": "https://en.irna.ir/news/86348989/IRGC-says-it-shoots-down-21st-US-MQ-1-drone-south-of-Qeshm-Island",
-   "published": "2026-12-13T19:17:14+00:00",
-   "summary": "Tehran, IRNA - The Islamic Revolution Guards Corps (IRGC) Aerospace Force says it has shot down another US military drone, an MQ-1 ER, over waters south of Qeshm Island using an advanced air defense system.",
+   "source": "Al Jazeera",
+   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "published": "2026-12-18T22:43:57+00:00",
+   "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+   "tags": [
+    "sanctions"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+   "published": "2026-12-18T21:29:35+00:00",
+   "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
    "tags": [
     "strikes"
    ],
    "highlight": false
   },
   {
-   "source": "IRNA (Iran state wire)",
-   "title": "IRGC says it captures another US MQM-170 drone intact",
-   "url": "https://en.irna.ir/news/86348972/IRGC-says-it-captures-another-US-MQM-170-drone-intact",
-   "published": "2026-12-13T18:36:52+00:00",
-   "summary": "Tehran, IRNA - The Islamic Revolution Guards Corps (IRGC) says it has captured another US MQM-170 drone intact after taking control of the aircraft through advanced electronic warfare systems in the skies south of Qeshm Island.",
+   "source": "Al Jazeera",
+   "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+   "published": "2026-12-18T20:47:45+00:00",
+   "summary": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
    "tags": [
     "strikes"
    ],
    "highlight": false
   },
   {
-   "source": "IRNA (Iran state wire)",
-   "title": "Iran FM leaves Libya for Niger after talks with Libyan officials",
-   "url": "https://en.irna.ir/news/86348952/Iran-FM-leaves-Libya-for-Niger-after-talks-with-Libyan-officials",
-   "published": "2026-12-13T17:57:01+00:00",
-   "summary": "Tripoli, IRNA - Foreign Minister Abbas Araghchi has left Tripoli for Niamey after holding talks with senior Libyan officials during the first leg of his African tour.",
+   "source": "Al Jazeera",
+   "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+   "published": "2026-12-18T20:06:01+00:00",
+   "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Serbia raises death toll from arms factory explosions to 16 people",
+   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+   "published": "2026-12-18T19:47:42+00:00",
+   "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
+   "url": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
+   "published": "2026-12-18T19:39:43+00:00",
+   "summary": "President Donald J. Trump is delivering real results for the American people through his strong relationship with the Republic of Korea – ensuring fair trade, modernizing our alliance, and securing hundreds of billions of dollars of investments for American energy, shipbuilding, and manufacturing.&#160; Thanks to his bold leadership, President Trump has advanced his America First [&#8230;] The pos",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+   "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+   "published": "2026-12-18T18:50:52+00:00",
+   "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+   "published": "2026-12-18T18:46:43+00:00",
+   "summary": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+   "published": "2026-12-18T18:45:27+00:00",
+   "summary": "Special envoy to Iraq and Syria says US seeks to &#039;encourage, assist and usher, not to control&#039; Iraqi government.",
    "tags": [
     "diplomacy"
    ],
@@ -45,37 +122,341 @@
   },
   {
    "source": "Trump · Truth Social",
-   "title": "President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43949",
-   "published": "2026-12-13T17:41:25+00:00",
-   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053 President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42 View image Quoted Donald J. Trump View video",
+   "title": "Quote post from December 18, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43987",
+   "published": "2026-12-18T18:09:48+00:00",
+   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796 View image Quoted Donald J. Trump View video",
    "tags": [],
    "highlight": true
   },
   {
    "source": "Trump · Truth Social",
-   "title": "Video post from December 13, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43948",
-   "published": "2026-12-13T17:40:27+00:00",
+   "title": "Video post from December 18, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43988",
+   "published": "2026-12-18T18:09:28+00:00",
    "summary": "View video",
    "tags": [],
    "highlight": true
   },
   {
    "source": "Trump · Truth Social",
-   "title": "Image post from December 13, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43947",
-   "published": "2026-12-13T17:38:23+00:00",
+   "title": "Video post from December 18, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43986",
+   "published": "2026-12-18T17:44:21+00:00",
+   "summary": "View video",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan to have now had two Farm Bills passed, and soon to be signed. A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into Law. Congratulations to Republicans and Democrats alike! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43985",
+   "published": "2026-12-18T16:34:16+00:00",
+   "summary": "The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan to have now had two Farm Bills passed, and soon to be signed. A strong Bipart",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from December 18, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43984",
+   "published": "2026-12-18T16:18:44+00:00",
    "summary": "View image",
    "tags": [],
    "highlight": true
   },
   {
    "source": "IRNA (Iran state wire)",
-   "title": "Two more oil tankers on fire after striking mines in Strait of Hormuz: IRGC",
-   "url": "https://en.irna.ir/news/86348938/Two-more-oil-tankers-on-fire-after-striking-mines-in-Strait-of",
-   "published": "2026-12-13T17:37:45+00:00",
-   "summary": "Tehran, IRNA - The Islamic Revolution Guards Corps (IRGC) Navy says two more oil tankers have suffered explosions and fires after hitting naval mines in the Strait of Hormuz, bringing the number of such vessels reported in the waterway to five since Sunday morning.",
+   "title": "IRGC Navy vows firmer action against unauthorized ship-to-ship transfers",
+   "url": "https://en.irna.ir/news/86353333/IRGC-Navy-vows-firmer-action-against-unauthorized-ship-to-ship",
+   "published": "2026-12-18T12:33:18+00:00",
+   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says vessels engaged in unauthorized crude oil transfers via ship-to-ship (STS) methods will be subjected to intelligence monitoring with increased sensitivity and seriousness.",
+   "tags": [
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Trump's squeeze on Cuba produces 709 pardons, and a warning for the Castros:",
+   "url": "https://www.trumpstruth.org/statuses/43979",
+   "published": "2026-12-18T12:10:20+00:00",
+   "summary": "Trump's squeeze on Cuba produces 709 pardons, and a warning for the Castros: https:// justthenews.com/government/whi te-house/trumps-squeeze-cuba-produces-709-pardons-and-warning-castros",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Trump vetoes second Epstein records legislation, calls it unconstitutional:",
+   "url": "https://www.trumpstruth.org/statuses/43980",
+   "published": "2026-12-18T12:10:14+00:00",
+   "summary": "Trump vetoes second Epstein records legislation, calls it unconstitutional: https:// justthenews.com/politics-polic y/all-things-trump/down-wire-trump-vetos-unconstitutional-epstein-files-transparency",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "AmFest gets lesson on surprise origins of Trump immigration crackdown: Pete Wilson‘s California:",
+   "url": "https://www.trumpstruth.org/statuses/43981",
+   "published": "2026-12-18T12:10:03+00:00",
+   "summary": "AmFest gets lesson on surprise origins of Trump immigration crackdown: Pete Wilson‘s California: https:// justthenews.com/politics-polic y/what-pete-wilson-started-california-trump-finishing-washington",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Canada wanted Biden help to crush COVID trucker protest and cut off US donations, CIA memo reveals:",
+   "url": "https://www.trumpstruth.org/statuses/43982",
+   "published": "2026-12-18T12:09:55+00:00",
+   "summary": "Canada wanted Biden help to crush COVID trucker protest and cut off US donations, CIA memo reveals: https:// justthenews.com/world/canada/s un6am-canada-sought-biden-cia-support-trucker-convoy-opposition-covid-19-vaccine",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Republicans win two House runoff races in Louisiana, capturing last two seats of 2026 election:",
+   "url": "https://www.trumpstruth.org/statuses/43983",
+   "published": "2026-12-18T12:09:47+00:00",
+   "summary": "Republicans win two House runoff races in Louisiana, capturing last two seats of 2026 election: https:// justthenews.com/politics-polic y/elections/republicans-win-two-house-runoff-races-louisiana-capturing-last-two-seats",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran will never forgive or forget US attack on Minab school: Araghchi",
+   "url": "https://en.irna.ir/news/86353196/Iran-will-never-forgive-or-forget-US-attack-on-Minab-school",
+   "published": "2026-12-18T10:54:38+00:00",
+   "summary": "Tehran, IRNA — Foreign Minister Abbas Araghchi says Iran will never forgive nor forget the US attack on the Shajareh Tayyebeh school in Minab.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Baqaei: US relocation of troops to hotels in Persian Gulf states violates international law",
+   "url": "https://en.irna.ir/news/86353095/Baqaei-US-relocation-of-troops-to-hotels-in-Persian-Gulf-states",
+   "published": "2026-12-18T07:58:52+00:00",
+   "summary": "Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei says the relocation of US military personnel to hotels and civilian buildings in Persian Gulf states to shield them from Iran’s defensive strikes violates international law and threatens the security of those countries’ citizens.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "No serious negotiations underway between Iran and US: Araghchi",
+   "url": "https://en.irna.ir/news/86352977/No-serious-negotiations-underway-between-Iran-and-US-Araghchi",
+   "published": "2026-12-18T07:18:30+00:00",
+   "summary": "Tehran, IRNA – Foreign Minister Abbas Araghchi says there is currently no serious negotiating process between Iran and the United States, noting that messages continue to be exchanged through intermediaries, but Tehran is in no hurry to resume talks and is waiting for Washington to accept Iran’s demands.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Four violating tankers catch fire in Strait of Hormuz in one day: IRGC Navy",
+   "url": "https://en.irna.ir/news/86352964/Four-violating-tankers-catch-fire-in-Strait-of-Hormuz-in-one",
+   "published": "2026-12-18T05:59:53+00:00",
+   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says four oil tankers violating maritime regulations caught fire after striking naval mines in the Strait of Hormuz on Thursday.",
+   "tags": [
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+   "url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+   "published": "2026-12-17T21:17:16+00:00",
+   "summary": "Under President Donald J. Trump, the Administration is delivering results at a scale and speed unmatched by any previous White House. From securing hundreds of billions of dollars in new purchases of American goods and uniting nearly every G20 nation behind the pro-growth Doral Declaration, to extending the longest stretch of zero releases at the [&#8230;] The post At Historic Pace, the Trump Admi",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "New York City, Chicago, and L.A. are in a massive crime wave. Murder, Murder everywhere! Why aren’t they asking for my, as President of the United States, HELP? I will solve their problems, and quickly. Awaiting your calls??? President DJT",
+   "url": "https://www.trumpstruth.org/statuses/43978",
+   "published": "2026-12-17T20:34:32+00:00",
+   "summary": "New York City, Chicago, and L.A. are in a massive crime wave. Murder, Murder everywhere! Why aren’t they asking for my, as President of the United States, HELP? I will solve their problems, and quickly. Awaiting your calls??? President DJT",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "White House",
+   "title": "Presidential Message on Wright Brothers Day",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+   "published": "2026-12-17T17:00:00+00:00",
+   "summary": "On December 17, 1903, on the sands near Kitty Hawk, North Carolina, the Wright brothers achieved what generations had once considered impossible—the first powered, controlled flight of an airplane.&#160; This Wright Brothers Day, we honor the legacies of Orville and Wilbur Wright, two great American pioneers, whose courage, ingenuity, and relentless determination forever changed the [&#8230;] The ",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+   "published": "2026-12-17T16:02:05+00:00",
+   "summary": "President Donald J. Trump is calling on Congress to pass the&#160;Epstein Victims Bill of Rights, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Justice (DOJ) to pursue justice. President Trump signed the Epstein Files Transparency Act (EFTA), and the administration released approximately 3 million pages o",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow highly political State and local prosecutors, DAs, and even other unnamed “State and local officials,” to prosecute Federal Officials (including Senators and Congressmen!) simply for doing their jobs, and thus ruining their lives. That is a complete and total violation of the Constitution, including the Supremacy Clause, Due Process, and Separation of Powers. This Bill, as written, is an unconstitutional disaster, and I could not approve it, because it is my solemn duty to “preserve, protect, and defend the Constitution of the United States,” as I have truthfully and accurately stated in my Oath of Office during both of my Inaugurations. Why should Federal Officials and Officers allow themselves to be the subject of weaponized, unconstitutional, and political Witch Hunts, prosecutions, and ridicule from State and local prosecutors and politicians, which has never been allowed in the History of our Country before, and certainly should not be allowed now. As I have stated on numerous occasions and, despite the fact that millions of pages of documents have already been released by the Department of Justice during my Administration (but not by the Biden Administration), and are on full view, I would have no problem signing a Constitutional, appropriate, and proper Bill. Thank you for your attention to this matter. President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43977",
+   "published": "2026-12-17T15:03:43+00:00",
+   "summary": "The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow highly political State and local prosecutors, DAs, and even other unnamed “State and local officials,” to prosecute Federal Officials (including Senators and Congressmen!) simply for doing their jobs, and thus ruining their lives. That is a complete and",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran’s Army shoots down enemy’s MQM-170 drone",
+   "url": "https://en.irna.ir/news/86352691/Iran-s-Army-shoots-down-enemy-s-MQM-170-drone",
+   "published": "2026-12-17T13:53:59+00:00",
+   "summary": "Tehran, IRNA — The Iranian Army has downed an advanced US MQM-170 drone south of Qeshm Island using the electronic warfare systems of the Army’s Air Defense Force.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO again and again if it is resubmitted. I wanted to hear the alleged victims testify, under oath, but sadly, they refused to do so. Everyone thought that was the end of this years long saga. But apparently, it wasn’t. Our Country has many other things to do, and many crimes to fight. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43976",
+   "published": "2026-12-17T13:18:41+00:00",
+   "summary": "For 4 years, the Biden Administration did NOTHING on Epstein, primarily because his friends were all Democrats. On the other hand, for the Last 2 years, the DOJ was consumed with Epstein, releasing millions of pages of documents, all on display, and easy to view. The DOJ will again be consumed if my rather courageous VETO of this completely Unconstitutional Bill is overturned - And I will VETO aga",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Two tankers explode in Strait of Hormuz during ship-to-ship transfer: IRGC",
+   "url": "https://en.irna.ir/news/86352688/Two-tankers-explode-in-Strait-of-Hormuz-during-ship-to-ship-transfer",
+   "published": "2026-12-17T13:09:32+00:00",
+   "summary": "Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy has announced that two more offending oil tankers exploded east of the Strait of Hormuz while conducting ship-to-ship (STS) crude oil transfers.",
+   "tags": [
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "RT @repjasonsmithWhen President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit.Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years!",
+   "url": "https://www.trumpstruth.org/statuses/43972",
+   "published": "2026-12-17T12:27:25+00:00",
+   "summary": "RT @ repjasonsmith When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus. Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit. Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years! Reposted Rep. Jason Smith When President Trump left office in 2020,",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "RT @markaalford🚨 19 STRAIGHT MONTHS of ZERO releases at our border!Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY.This is what happens when you enforce the law and put America FIRST.Promises made. Promises KEPT! 🇺🇸",
+   "url": "https://www.trumpstruth.org/statuses/43974",
+   "published": "2026-12-17T12:26:59+00:00",
+   "summary": "RT @ markaalford 🚨 19 STRAIGHT MONTHS of ZERO releases at our border! Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY. This is what happens when you enforce the law and put America FIRST. Promises made. Promises KEPT! 🇺🇸 https://www. dhs.gov/news/2026/12/14/trump- administration-delivers-19-strai",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Quote post from December 17, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43970",
+   "published": "2026-12-17T12:15:02+00:00",
+   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801595023436731 View image Quoted Donald J. Trump View video",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Video post from December 17, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43971",
+   "published": "2026-12-17T12:14:49+00:00",
+   "summary": "View video",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Quote post from December 17, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43968",
+   "published": "2026-12-17T12:13:35+00:00",
+   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801589170955206 View image Quoted Donald J. Trump View video",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Video post from December 17, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43969",
+   "published": "2026-12-17T12:13:20+00:00",
+   "summary": "View video",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Quote post from December 17, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43966",
+   "published": "2026-12-17T12:12:28+00:00",
+   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801585072993111 View image Quoted Donald J. Trump https:// apps.apple.com/us/app/trump-ac counts-official-app/id6767364919 View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from December 17, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43967",
+   "published": "2026-12-17T12:12:17+00:00",
+   "summary": "https:// apps.apple.com/us/app/trump-ac counts-official-app/id6767364919 View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Tanker catches fire after hitting naval mine east of Strait of Hormuz: Army",
+   "url": "https://en.irna.ir/news/86352563/Tanker-catches-fire-after-hitting-naval-mine-east-of-Strait-of",
+   "published": "2026-12-17T10:17:40+00:00",
+   "summary": "Tehran, IRNA – A tanker has caught fire after striking a naval mine east of the Strait of Hormuz, the Iranian Army says, adding that the vessel had entered a restricted area despite warnings.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Sanaa promises revenge for Arabia attacks",
+   "url": "https://en.irna.ir/news/86352484/Saudi-enemy-will-pay-heavy-price-for-crimes-against-Yemenis",
+   "published": "2026-12-17T08:53:43+00:00",
+   "summary": "Tehran, IRNA – Yemen’s government spokesperson strongly condemned the Saudi attack on Al-Dhale that claimed the lives of 15 Yemeni children and women, warning that Saudi Arabia will pay a heavy price for its crimes.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Doha eyes stronger, higher-level ties with Tehran: Qatari envoy",
+   "url": "https://en.irna.ir/news/86352378/Doha-eyes-stronger-higher-level-ties-with-Tehran-Qatari-envoy",
+   "published": "2026-12-17T07:23:47+00:00",
+   "summary": "Tehran, IRNA – Qatar’s ambassador to Iran has emphasized the expansion of bilateral relations with the Islamic Republic in economic, commercial, investment, and cultural fields.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "IRGC Navy: Four oil tankers explode east and west of Strait of Hormuz",
+   "url": "https://en.irna.ir/news/86352288/IRGC-Navy-Four-oil-tankers-explode-east-and-west-of-Strait-of",
+   "published": "2026-12-17T06:34:38+00:00",
+   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy announced in a statement the explosion of four oil tankers on both the eastern and western sides of the Strait of Hormuz, declaring the beginning of a new era in maritime traffic control and management.",
    "tags": [
     "strikes",
     "shipping",
@@ -84,509 +465,144 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "India and Canada strike landmark trade deal after years of tensions",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
-   "published": "2026-12-13T16:55:58+00:00",
-   "summary": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+   "source": "White House",
+   "title": "Congressional Bill H.R. 185 Vetoed",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+   "published": "2026-12-17T04:58:36+00:00",
+   "summary": "TO THE HOUSE OF REPRESENTATIVES: I am returning herewith without my approval H.R. 185, the Epstein Files Transparency Act II. Last year, Congress passed, and I signed, the Epstein Files Transparency Act, requiring the release of Department of Justice files on lifelong Democrat Jeffrey Epstein. Over the past two years, hundreds of public servants in [&#8230;] The post Congressional Bill H.R. 185 Ve",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration’s, and our Country’s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43965",
+   "published": "2026-12-16T23:49:13+00:00",
+   "summary": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, ",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year.Thank you to President Putin and President Zelenskyy for working with us to make this possible, and to Steve Witkoff and Jared Kushner, who were there today on my behalf to witness these emotional reunions.There is no greater Christmas gift than bringing a loved one home. We will continue working tirelessly to bring more people home, stop the killing, and achieve a lasting PEACE! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/43964",
+   "published": "2026-12-16T23:46:55+00:00",
+   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310 Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year. Thank you to President Putin and President Zele",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from December 16, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43963",
+   "published": "2026-12-16T23:46:02+00:00",
+   "summary": "View image View image View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Quote post from December 16, 2026",
+   "url": "https://www.trumpstruth.org/statuses/43961",
+   "published": "2026-12-16T23:36:25+00:00",
+   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916 View image Quoted Donald J. Trump View video",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "White House",
+   "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+   "published": "2026-12-16T22:53:48+00:00",
+   "summary": "The United States of America (the United States) and the Republic of Colombia (Colombia) have substantially concluded negotiation of an&#160;Agreement on Reciprocal Trade&#160;(Agreement) that further strengthens our bilateral economic and security relationship.&#160;&#160;The Agreement will build&#160;upon our longstanding economic engagement, including under the United States-Colombia Trade Prom",
    "tags": [
-    "strikes",
     "diplomacy"
    ],
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
-   "published": "2026-12-13T16:07:42+00:00",
-   "summary": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old &#039;ceasefire&#039;.",
+   "source": "White House",
+   "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+   "published": "2026-12-16T20:30:00+00:00",
+   "summary": "DELIVERING EXTRAORDINARY DEALS TO STRENGTHEN AMERICAN JOBS AND U.S. LEADERSHIP: President Donald J. Trump concluded G20 Miami, where he completed historic trade deals to increase American exports and remove barriers to market access; secured nearly $700 billion in new commercial deals—including more than $620 billion ahead of the summit and nearly $78 billion in new opportunities—for [&#8230;] The",
    "tags": [
-    "strikes",
     "diplomacy"
    ],
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-   "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
-   "published": "2026-12-13T16:00:03+00:00",
-   "summary": "President Abelardo de la Espriella has pledged to pursue those responsible as violence by armed groups escalates.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-   "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
-   "published": "2026-12-13T15:41:55+00:00",
-   "summary": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
-   "tags": [
-    "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-   "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-   "published": "2026-12-13T15:35:31+00:00",
-   "summary": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
-   "title": "FM Araghchi: Iran will never yield to US economic pressure",
-   "url": "https://en.irna.ir/news/86348812/FM-Araghchi-Iran-will-never-yield-to-US-economic-pressure",
-   "published": "2026-12-13T15:03:31+00:00",
-   "summary": "Tripoli, IRNA – Foreign Minister Abbas Araghchi has reiterated Iran's stance on the US economic war, underscoring that the pressure through illegal sanctions or blockade will not force the Islamic Republic to back down from its positions.",
+   "title": "Iran, China discuss bilateral ties and Strait of Hormuz",
+   "url": "https://en.irna.ir/news/86352041/Iran-China-discuss-bilateral-ties-and-Strait-of-Hormuz",
+   "published": "2026-12-16T18:00:20+00:00",
+   "summary": "Tehran, IRNA – Deputy Foreign Minister for Legal and International Affairs Kazem Gharibabadi has held talks with Chinese Ambassador to Tehran Cong Peiwu on bilateral relations, issues related to the Strait of Hormuz and areas of mutual interest.",
    "tags": [
-    "sanctions"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "New book on US-Israeli war crimes against Iran released in France",
-   "url": "https://en.irna.ir/news/86348331/New-book-on-US-Israeli-war-crimes-against-Iran-released-in-France",
-   "published": "2026-12-13T09:21:24+00:00",
-   "summary": "Tehran, IRNA — French publishing house L’Harmattan has released a book by Iranian professor and physician Iradj Sobhani, documenting the human and infrastructural costs of US and Israeli attacks on Iran and examining the growing targeting of civilian and healthcare facilities in modern warfare.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "IRGC downs 59th US MQ-9 drone over southern Iran",
-   "url": "https://en.irna.ir/news/86348210/IRGC-downs-59th-US-MQ-9-drone-over-southern-Iran",
-   "published": "2026-12-13T06:13:44+00:00",
-   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) says its air defense forces have shot down another US MQ-9 reconnaissance and combat drone over southern Bushehr Province, bringing the number of such aircraft downed by Iran to 59 in recent months.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "IRGC spokesperson mocks US military loses in Strait of Hormuz",
-   "url": "https://en.irna.ir/news/86348162/IRGC-spokesperson-mocks-US-military-loses-in-Strait-of-Hormuz",
-   "published": "2026-12-13T06:03:14+00:00",
-   "summary": "Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has described the wreckage of US drones and vessels in the Strait of Hormuz as “maritime garbage,” following the announcement that the 59th US MQ-9 drone had been targeted.",
-   "tags": [
-    "strikes",
+    "diplomacy",
     "shipping"
    ],
    "highlight": false
   },
   {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 13, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43946",
-   "published": "2026-12-13T03:31:04+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Congratulations to Gabe Firment and Blake Miguez on their Big Wins in Louisiana tonight. So proud of them — They will be fantastic new Members of Congress! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43945",
-   "published": "2026-12-13T03:06:10+00:00",
-   "summary": "Congratulations to Gabe Firment and Blake Miguez on their Big Wins in Louisiana tonight. So proud of them — They will be fantastic new Members of Congress! President DONALD J. TRUMP",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Quote post from December 13, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43944",
-   "published": "2026-12-13T01:36:37+00:00",
-   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117776350976512937 View image View image Quoted Donald J. Trump Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP View image View image View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from December 13, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43943",
-   "published": "2026-12-13T01:29:18+00:00",
-   "summary": "View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43942",
-   "published": "2026-12-13T01:14:56+00:00",
-   "summary": "Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP View image View image View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Andrew Jackson was a Great General (The Battle of New Orleans, and other Big Wins!), and a very good, and highly patriotic, President. Is this really what people want? Jesse Jackson was a friend of mine, he didn’t like Obama, and Obama didn’t like him. Now Obama wants to take off the name, “Andrew Jackson,” one of the most cherished of American Icons, and put Jesse’s name up. I think we can do much better for Jesse than this. If Jesse were here, he wouldn’t want it, and neither should Obama! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43941",
-   "published": "2026-12-13T01:10:59+00:00",
-   "summary": "Andrew Jackson was a Great General (The Battle of New Orleans, and other Big Wins!), and a very good, and highly patriotic, President. Is this really what people want? Jesse Jackson was a friend of mine, he didn’t like Obama, and Obama didn’t like him. Now Obama wants to take off the name, “Andrew Jackson,” one of the most cherished of American Icons, and put Jesse’s name up. I think we can do muc",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 13, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43940",
-   "published": "2026-12-13T00:56:32+00:00",
-   "summary": "View image View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 13, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43939",
-   "published": "2026-12-13T00:54:54+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever:",
-   "url": "https://www.trumpstruth.org/statuses/43938",
-   "published": "2026-12-12T19:26:02+00:00",
-   "summary": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky Liang, a wonderful man who was loved by everybody, will turn out to be an outstanding Citizen of the United States of America? It won’t happen, not even a chance, and this sick and demented thug should be dealt with accordingly. Children’s rules must be changed, and changed FAST! A pampered one and a half years, as retribution, is being laughed at all over the World. No matter what is done with him, he will always be a “ticking time bomb.” We’ll be watching him again in five years, ten years, fifteen years, and well into the future. He’s no good. End this problem now, rather than watching him prove me right, well into the future. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43937",
-   "published": "2026-12-12T18:38:23+00:00",
-   "summary": "Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky Liang, a wonderful man who was loved by everybody, will turn out to be an outstanding Citizen of the United States of America? It won’t happen, not even a chance, and this sick and demented thug should be dealt with accordingly. Children’s rules must be changed, and changed FAST! A pampered one and a half ye",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making this possible. God bless Jacky, and his entire family, who has gone through so much grief and horror. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43936",
-   "published": "2026-12-12T18:30:54+00:00",
-   "summary": "It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making this possible. God bless Jacky, and his entire family, who has gone through so much grief and horror. President DONALD J. TRUMP",
-   "tags": [],
-   "highlight": true
-  },
-  {
    "source": "White House",
-   "title": "Congressional Bill H.R. 1520 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
-   "published": "2026-12-12T17:51:38+00:00",
-   "summary": "On Saturday, December 12, 2026, the President signed into law: H.R. 1520, the &#8220;Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027,&#8221; which provides full-year Fiscal Year 2027&#160;appropriations for the legislative branch, military construction, and veterans affairs; provides continuing Fiscal Year 2027 appropriati",
+   "title": "“Time Has Now Run Out” – DNI Jay Clayton Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool",
+   "url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
+   "published": "2026-12-16T17:41:25+00:00",
+   "summary": "Director of National Intelligence Jay Clayton urged Congress to immediately reauthorize Section 702 of the Foreign Intelligence Surveillance Act &#8211; issuing a dire warning that failure to act immediately could cause one of America’s most valuable sources of foreign intelligence to go dark, putting our national security at risk. In a new Fox News&#160;op-ed, DNI [&#8230;] The post “Time Has Now",
    "tags": [],
    "highlight": false
   },
   {
-   "source": "White House",
-   "title": "Presidential Message on the Feast of Our Lady of Guadalupe",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
-   "published": "2026-12-12T17:09:00+00:00",
-   "summary": "Today, I send my best wishes to every American celebrating the Feast of Our Lady of Guadalupe—the “Patroness of the Americas,” a beloved figure in the Hispanic American community and an enduring inspiration of faith for millions of souls in the United States and all across the Western Hemisphere. On this feast day, Catholics celebrate [&#8230;] The post Presidential Message on the Feast of Our Lad",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District!A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment.Gabe’s opponent, Pat Moore, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your Guns. Pat Moore is Reckless, Radical, and Dangerous!Gabe Firment has my Complete and Total Endorsement to be the next Representative from Louisiana's 5th Congressional District. GET OUT AND VOTE TODAY FOR GABE FIRMENT — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43935",
-   "published": "2026-12-12T15:31:49+00:00",
-   "summary": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy,",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District!A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, Blake will work tirelessly to Champion our Amazing Farmers and Ranchers, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Support our Brave Military, Veterans, and Law Enforcement, Safeguard our Elections, and Protect our always under siege Second Amendment.Blake’s opponent, Chauna Banks, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your Guns. Chauna Banks is Reckless, Radical, and Dangerous!Blake Miguez has my Complete and Total Endorsement to be the next Representative from Louisiana's 6th Congressional District. GET OUT AND VOTE TODAY FOR BLAKE MIGUEZ — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43934",
-   "published": "2026-12-12T15:31:28+00:00",
-   "summary": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District! A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, Blake will work tirelessly to Champion our Amazing Farmers and Ranchers, Grow our Economy, Cut Taxes",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "UN Press",
-   "title": "Highlighting Continuing Foreign Domination, Colonialism, Secretary-General Urges Nations to Root Out Exploitation in World Today",
-   "url": "https://press.un.org/en/2026/sgsm23411.doc.htm",
-   "published": "2026-12-11T23:10:12+00:00",
-   "summary": "Following is UN Secretary-General António Guterres’ message for the International Day against Colonialism in All Its Forms and Manifestations, observed on 14 December:",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Sudan’s War Strains Chad as Armed Groups Step Up Attacks in Lake Chad Basin, Security Council Hears",
-   "url": "https://press.un.org/en/2026/sc16537.doc.htm",
-   "published": "2026-12-11T22:54:45+00:00",
-   "summary": "Central Africa faces persistent instability, and the conflict in Sudan is “the most serious security threat to the region”, a senior United Nations official warned the Security Council today.",
+   "source": "IRNA (Iran state wire)",
+   "title": "Legal pursuit of Minab school massacre will not stop: Judiciary official",
+   "url": "https://en.irna.ir/news/86351980/Legal-pursuit-of-Minab-school-massacre-will-not-stop-Judiciary",
+   "published": "2026-12-16T14:42:31+00:00",
+   "summary": "Bandar Abbas, IRNA – Iran’s deputy Judiciary chief for international affairs has announced that the legal pursuit of the US criminal attack on the Minab school, killing at least 168 children and teachers, will not stop until the perpetrators are identified and held accountable.",
    "tags": [
     "strikes"
    ],
    "highlight": false
   },
   {
-   "source": "UN Press",
-   "title": "Underscoring Need to Protect Civilians, Curb Weapons Flow into Sudan, Security Council Unanimously Adopts Resolution 2841 (2026) to Extend Sanctions Regime",
-   "url": "https://press.un.org/en/2026/sc16536.doc.htm",
-   "published": "2026-12-11T22:22:15+00:00",
-   "summary": "The Security Council today extended until 12 February 2027 the 1591 Sudan sanctions regime, including targeted sanctions and an arms embargo, to permit additional time for negotiations on extending the measures.",
-   "tags": [
-    "sanctions",
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
-   "published": "2026-12-11T21:37:30+00:00",
-   "summary": "AUTHORIZING THE GENERAL SERVICES ADMINISTRATION TO CONSTRUCT, MAINTAIN, AND OPERATE THE DOUGLAS COMMERCIAL LAND PORT OF ENTRY By virtue of the authority vested in me as President of the United States of America (the &#8220;President&#8221;), I hereby grant permission, subject to the conditions set forth herein, to the General Services Administration (the &#8220;permittee&#8221;), to construct, [&#",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "National Security Presidential Memorandum/NSPM-19",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
-   "published": "2026-12-11T21:36:10+00:00",
-   "summary": "MEMORANDUM FOR THE VICE PRESIDENT THE HEADS OF EXECUTIVE DEPARTMENTS AND AGENCIES THE ASSISTANT TO THE PRESIDENT AND CHIEF OF STAFF THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE ASSISTANT TO THE PRESIDENT AND HOMELAND SECURITY ADVISOR THE ASSISTANT TO THE PRESIDENT AND DEPUTY CHIEF OF STAFF FOR POLICY THE ASSISTANT TO THE [&#8230;] The post National Security Presidential Memoran",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
-   "published": "2026-12-11T21:27:29+00:00",
-   "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is&#160;hereby ordered: Section 1. All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2026, the day before Christmas Day. Sec. 2. [&#8230;] The post Providing for the Closing of Executive Depart",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "AMERICA’S GAME: President Trump Saved the Date for the Rivalry That Stands Above All Others",
-   "url": "https://www.whitehouse.gov/releases/2026/12/americas-game-president-trump-saved-the-date-for-the-rivalry-that-stands-above-all-others/",
-   "published": "2026-12-11T21:12:32+00:00",
-   "summary": "Tomorrow, the Army Black Knights and Navy Midshipmen meet for the 127th Army-Navy Game at MetLife Stadium — the fiercest and most storied rivalry in American sports — with President Donald J. Trump in attendance. For more than a century, two of the nation’s finest institutions have brought their very best to the field for [&#8230;] The post AMERICA’S GAME: President Trump Saved the Date for the Ri",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-   "url": "https://press.un.org/en/2026/db261211.doc.htm",
-   "published": "2026-12-11T20:45:27+00:00",
-   "summary": "Despite increasingly difficult conditions In Yemen, the UN and humanitarian partners have continued to reach people in need across the country, providing emergency medical care and supporting families affected by the conflict. With more than 60 ambulances deployed across the country since fighting escalated in August, medical crews have transported over 3,600 wounded people to clinics and hospital",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "I am strongly in favor, as are almost all people, of more light in the afternoon, rather than the morning — “The Sunshine Protection Act” or, “We Don’t Want to Change Our Clocks Twice a Year Act.” Both Democrats and Republicans want it to happen, there is tremendous support. Few people want to spend their precious time running all over the place, turning Clocks back twice a year and, having sunshine in the afternoon is better than early in the morning! The PGA TOUR, as an example, needs more Daylight in the afternoon in order to finish their Tournaments. Likewise, regular Golfers, Tennis Players, Hunters and, perhaps most importantly, Farmers, want more Daylight to work. At least 70% want more sun in the afternoon, Daylight Saving Time, but 100% don’t want to change their Clocks twice a year. Who does? They want to, as they say, “LOCK THE CLOCK!” It’s very expensive for our Nation where you have high and dangerous steeples to reach, like on churches and municipal buildings. People are sick and tired of having to change their Clocks twice a year. Reportedly, even most Farmers would rather have additional time in the evening to harvest their crops. It is foolish, inconvenient and, in some cases, very costly. For Cities and States with Watchtowers, and hard to reach places, it costs Millions of Dollars. A recent case was made that it is also bad for your health in the anxiety it creates. Leading Medical, Crime, and Economic Studies have shown, conclusively, that ceasing the biannual time change, giving us one extra hour of natural sunlight in the evenings, will help Decrease Robbery, Murder, and other Crimes and, additionally, Reduce Car Accidents (especially those involving Pedestrians!), Lower the Risk for Cardiac Issues, Stroke, and Seasonal Depression, Make It Safer for Children to Walk Home from School, Increase Time with your Family, Strongly Support Extracurricular Activities (Little League, etc.), Boost the Sports, Fitness, Tourism, Retail, and Restaurant Industries (and more!), and Save Money on Energy Bills, because everyone will be enjoying an EXTRA HOUR OF DAYLIGHT! With all of this being said and, as much as I would like to see this Bill follow its overwhelming Congressional approval, we don’t want to do anything to stop the Senate from taking its focus off of keeping the Government open. Nevertheless, I want to thank Senator Rick Scott, of the Great State of Florida, who is correct on the issue of “SUNLIGHT,” and is fighting hard for Daylight Saving Time (More sun in the evening!), without a constant and highly inconvenient changing of Clocks. Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43933",
-   "published": "2026-12-11T20:27:39+00:00",
-   "summary": "I am strongly in favor, as are almost all people, of more light in the afternoon, rather than the morning — “The Sunshine Protection Act” or, “We Don’t Want to Change Our Clocks Twice a Year Act.” Both Democrats and Republicans want it to happen, there is tremendous support. Few people want to spend their precious time running all over the place, turning Clocks back twice a year and, having sunshi",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "White House",
-   "title": "President Trump Scores Major Wins for the American People in a Week of Bold Action",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-scores-major-wins-for-the-american-people-in-a-week-of-bold-action/",
-   "published": "2026-12-11T19:42:26+00:00",
-   "summary": "President Donald J. Trump has once again delivered for the American people, securing a series of major victories this week that put American citizens first, restore fairness, protect national security, and reverse years of failed policies. From ending discriminatory contracting schemes to launching a new interstate compact against violent crime, the Trump Administration is moving [&#8230;] The pos",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "I had a very productive conversation with President Vladimir Putin, of Russia, during which he agreed to a Holiday Ceasefire from December 31st through January 2nd, and again from January 6th through January 8th, with each Ceasefire beginning at one minute past midnight. My hope is that the people of Russia and Ukraine will be able to welcome the New Year and celebrate Orthodox Christmas in PEACE. We have additionally asked for the 24th, 25th, and 26th, and that is being considered by both sides.We also finalized the prisoner exchange agreed to during our negotiations in Abu Dhabi, whereby 3,404 prisoners will be allowed to return home to their families, 1,702 from each country — A wonderful gift for these families who have endured so much terror and grief. Our goal is to bring home all prisoners and, most importantly, end this ridiculous, bloodstained War, as soon as possible!I hope we can build on this momentum in the New Year, and usher in a new Era of Peace, Stability, and Prosperity for Russia, Ukraine, Europe, and the entire World. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43932",
-   "published": "2026-12-11T17:04:58+00:00",
-   "summary": "I had a very productive conversation with President Vladimir Putin, of Russia, during which he agreed to a Holiday Ceasefire from December 31st through January 2nd, and again from January 6th through January 8th, with each Ceasefire beginning at one minute past midnight. My hope is that the people of Russia and Ukraine will be able to welcome the New Year and celebrate Orthodox Christmas in PEACE.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "THE FED IS KILLING THE MARKET!!! President DJT",
-   "url": "https://www.trumpstruth.org/statuses/43931",
-   "published": "2026-12-11T00:30:21+00:00",
-   "summary": "THE FED IS KILLING THE MARKET!!! President DJT",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "UN Press",
-   "title": "Security Council, 10294th Meeting (PM) Syria",
-   "url": "https://press.un.org/en/blog/sc16538",
-   "published": "2026-12-10T23:08:18+00:00",
-   "summary": "At 3:30 p.m., the Security Council will convene for a briefing on the situation in Syria, just over two years since the fall of the Bashar al-Assad regime on 8 December 2024. Expected briefers include Claudio Cordone, Deputy Special Envoy of the Secretary-General for Syria, and Mohamed Yahya, Assistant Secretary-General for Humanitarian Affairs and Deputy Emergency Relief Coordinator.",
+   "source": "IRNA (Iran state wire)",
+   "title": "Pezeshkian says Iran ready for talks with US, but will not bow to pressure",
+   "url": "https://en.irna.ir/news/86351745/Pezeshkian-says-Iran-ready-for-talks-with-US-but-will-not-bow",
+   "published": "2026-12-16T13:53:21+00:00",
+   "summary": "Shiraz, IRNA – President Masoud Pezeshkian says Iran is ready for dialogue with the United States but will negotiate only from a position of dignity and strength, stressing that engagement does not mean surrender.",
    "tags": [
     "diplomacy"
    ],
    "highlight": false
   },
   {
-   "source": "UN Press",
-   "title": "Security Council, 10293rd Meeting (AM) UNOCA",
-   "url": "https://press.un.org/en/blog/sc16537",
-   "published": "2026-12-10T23:03:17+00:00",
-   "summary": "The Security Council today reviews developments in Central Africa, including the work of the United Nations Regional Office for Central Africa (UNOCA) and regional efforts to counter the Lord’s Resistance Army. Mohamed El-Amine Souef, the Secretary-General’s Special Representative for Central Africa and Head of UNOCA, is expected to brief.",
+   "source": "White House",
+   "title": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+   "published": "2026-12-16T12:12:03+00:00",
+   "summary": "The United States Senate passed the Fostering the Future Act, marking a significant legislative achievement after months of determined advocacy by First Lady Melania Trump on behalf of America’s foster youth. “Congress put America’s children above politics, acknowledging our nation’s moral duty to empower our most vulnerable youth. The Fostering the Future Act will go [&#8230;] The post First Lady",
    "tags": [],
    "highlight": false
   },
   {
-   "source": "UN Press",
-   "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends Thirteen Entries on Its Sanctions List",
-   "url": "https://press.un.org/en/2026/sc16535.doc.htm",
-   "published": "2026-12-10T22:40:07+00:00",
-   "summary": "On 10 December 2026, the Security Council Committee pursuant to resolutions 1267 (1999), 1989 (2011) and 2253 (2015) concerning ISIL (Da’esh), Al‑Qaida and associated individuals, groups, undertakings and entities enacted the amendments specified with strikethrough and underline in the entries below on its ISIL (Da’esh) and Al-Qaida Sanctions List of individuals and entities subject to the assets ",
+   "source": "White House",
+   "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
+   "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+   "published": "2026-12-16T03:20:42+00:00",
+   "summary": "President Donald J. Trump hosted the world’s most powerful leaders on American soil for a G20 Summit unlike any before it: no climate extremism or anti-growth agendas, just a relentless focus on jobs, energy, trade, and innovation. In two days, President Trump locked in blockbuster trade deals with India and Vietnam, reopened a trade route [&#8230;] The post President Trump’s Blockbuster G20 Summi",
    "tags": [
-    "strikes",
-    "sanctions"
+    "diplomacy",
+    "oil"
    ],
    "highlight": false
   },
   {
    "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
-   "published": "2026-12-10T21:39:08+00:00",
-   "summary": "PROTECTING AMERICANS FROM FOREIGN EXTREMISM, VIOLENCE, AND FRAUD:&#160;Today, President Donald J. Trump signed an Executive Order to require the State Department and United States Citizenship and Immigration Services to take additional measures to prevent the entry of aliens into our country who engage in nefarious conduct, espouse extremist beliefs, or otherwise threaten the security, safety, [&#",
+   "title": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
+   "url": "https://www.whitehouse.gov/releases/2026/12/defend-our-nation-protect-our-troops-and-secure-our-homeland-the-time-to-reauthorize-fisa-section-702-is-now/",
+   "published": "2026-12-15T23:17:19+00:00",
+   "summary": "FISA Section 702 is a vital national security tool that has helped&#160;thwart terrorist plots, dismantle&#160;fentanyl trafficking, and protect&#160;American troops overseas. It has unequivocally saved thousands of lives and remains an indispensable tool to identify and disrupt threats before they reach our homeland or put our troops in harm’s way.&#160; Congress cannot allow this critical author",
    "tags": [],
    "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Protecting Americans from Foreign Extremism",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
-   "published": "2026-12-10T21:28:29+00:00",
-   "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy. The Federal Government has a fundamental obligation to guarantee the safety and security of the American people. Every day, malicious actors around the world seek to [&#8230;] The post Protecting Americans from Foreign Extremism appeared ",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Security Council Told Restrictions on Women Undermining Afghanistan’s Future",
-   "url": "https://press.un.org/en/2026/sc16533.doc.htm",
-   "published": "2026-12-10T21:06:30+00:00",
-   "summary": "Mounting restrictions on women and girls, deepening humanitarian needs and persistent terrorist threats are testing Afghanistan’s fragile stability, the Security Council heard today, as briefers warned that the absence of war does not equate to lasting peace.",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "As More Migrants Die or Go Missing despite Fewer Arrivals, Secretary-General Calls for Cooperation to Protect Lives, Uphold Rights in International Day Message",
-   "url": "https://press.un.org/en/2026/sgsm23410.doc.htm",
-   "published": "2026-12-10T20:46:15+00:00",
-   "summary": "Following is UN Secretary-General António Guterres’ message for International Migrants Day, observed on 18 December:",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
-   "url": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
-   "published": "2026-12-10T20:41:17+00:00",
-   "summary": "President Donald J. Trump’s America First economic agenda is delivering: lower prices, stronger growth, and real wage gains for Americans. New data shows consumer prices fell in November as energy costs tumbled — just as President Trump promised. Here’s what you need to know: The post Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief appeared first on The White Ho",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Congressional Bill H.R. 4624 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
-   "published": "2026-12-10T20:26:23+00:00",
-   "summary": "On Thursday, December 10, 2026, the President signed into law: H.R. 4624, the &#8220;Muhammad Ali American Boxing Revival Act of 2026,&#8221; which establishes Unified Boxing Organizations with an anti-doping testing program and anti-betting policies; a minimum payment per round and maximum contract durations; and industry-wide standards for medical insurance coverage. The post Congressional Bill ",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
-   "url": "https://press.un.org/en/2026/db261210.doc.htm",
-   "published": "2026-12-10T20:17:24+00:00",
-   "summary": "In South Sudan, the Office for the Coordination of Humanitarian Affairs warned that hunger could worsen without urgent action. A record 8.7 million people, more than half the population, are projected to face crisis-level food insecurity or worse between April and July.",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt. It’s almost as though they want to see our Country do badly, but that couldn’t be possible, could it? It’s all so simple. We should pay the lowest Interest Rate of any country in the World because, without us, those countries would not be elite, they would be bankrupt! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/43930",
-   "published": "2026-12-10T19:12:15+00:00",
-   "summary": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt. It’s almost as though they want to see our Country do badl",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "White House",
-   "title": "Establishing the National Compact to Defeat Violent Crime",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
-   "published": "2026-12-10T16:14:28+00:00",
-   "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose. My Administration has achieved the largest reduction in violent crime ever recorded. By closing our border, supporting our Federal, State, and local law enforcement officers, and making the [&#8230;] The post Establishing the National Compact to Def",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
-   "published": "2026-12-10T16:14:20+00:00",
-   "summary": "COMBATING VIOLENT CRIME:&#160;Today, President Donald J. Trump signed an Executive Order to establish a compact with governors and state legislators to defeat violent crime in every state across the country. PROTECTING AMERICAN COMMUNITIES:&#160;The Trump Administration has achieved the largest reduction in violent crime ever recorded and has taken great strides reversed the dangerous lawlessness ",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "RT @realDonaldTrumpWe’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT",
-   "url": "https://www.trumpstruth.org/statuses/43928",
-   "published": "2026-12-10T11:12:19+00:00",
-   "summary": "RT @ realDonaldTrump We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT Reposted Donald J. Trump We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’",
-   "tags": [
-    "nuclear"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Quote post from December 10, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43929",
-   "published": "2026-12-10T11:12:05+00:00",
-   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117761711368547254 View image Quoted Donald J. Trump View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from December 10, 2026",
-   "url": "https://www.trumpstruth.org/statuses/43925",
-   "published": "2026-12-10T11:11:53+00:00",
-   "summary": "View video",
-   "tags": [],
-   "highlight": true
   }
  ]
 }
