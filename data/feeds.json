@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T20:29:19.402442+00:00",
+ "asOf": "2026-12-30T20:49:21.852868+00:00",
  "items": [
   {
    "source": "IRNA (Iran state wire)",
@@ -9,6 +9,17 @@
    "summary": "Tehran, IRNA — Stating that Minab stands as a symbol of both the suffering and the ultimate victory of the Iranian people, Foreign Minister Abbas Araghchi remarked that the blood of the children of Minab triumphed over the mighty US military and this reality serves as a testament to the very phrase uttered by the late Imam at the dawn of the Revolution: \"Blood triumphs over the sword.\"",
    "tags": [
     "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+   "published": "2026-12-30T20:26:20+00:00",
+   "summary": "The President signed into law: H.J.Res. 210, which disapproves the Environmental Protection Agency&#8217;s notice of decision that grants the California Air Resources Board&#8217;s request for authorization of amendments to its Ocean-Going Vessels At-Berth regulation; H.J.Res. 213, which disapproves the Environmental Protection Agency&#8217;s notice of decision that grants the California Air Resou",
+   "tags": [
+    "shipping"
    ],
    "highlight": false
   },
@@ -623,17 +634,6 @@
    "summary": "View video",
    "tags": [],
    "highlight": true
-  },
-  {
-   "source": "UN Press",
-   "title": "Security Council, 10314th Meeting (AM) 29 December 2026",
-   "url": "https://press.un.org/en/blog/sc16560",
-   "published": "2026-12-28T20:41:20+00:00",
-   "summary": "The Security Council will hold an open briefing on the 28 December United States military strike against Cuba. China and the Russian Federation called for the meeting, following an earlier request by Cuba.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
   }
  ]
 }
