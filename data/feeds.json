@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-30T18:15:12.058391+00:00",
+ "asOf": "2026-12-30T18:31:42.361242+00:00",
  "items": [
+  {
+   "source": "White House",
+   "title": "Joint Declaration by the Shield of the Americas on Cuba",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+   "published": "2026-12-30T18:18:17+00:00",
+   "summary": "We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to addressing threats to peace and security in the Western Hemisphere, with due [&#8230;] The post Joint Declaration by the S",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
@@ -625,17 +636,6 @@
     "oil"
    ],
    "highlight": true
-  },
-  {
-   "source": "UN Press",
-   "title": "Security Council Sanctions Committee Concerning Democratic Republic of the Congo Discusses Midterm Report of Group of Experts",
-   "url": "https://press.un.org/en/2026/sc16558.doc.htm",
-   "published": "2026-12-28T17:50:35+00:00",
-   "summary": "On 4 December 2026, the Security Council Committee established pursuant to resolution 1533 (2004) concerning the Democratic Republic of the Congo held informal consultations to consider the midterm report of the Group of Experts, submitted pursuant to resolution 2825 (2026).",
-   "tags": [
-    "sanctions"
-   ],
-   "highlight": false
   }
  ]
 }
