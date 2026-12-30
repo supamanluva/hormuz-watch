@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-30T20:13:26.498975+00:00",
+ "asOf": "2026-12-30T20:29:19.402442+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Araghchi: Attack on Minab was deliberate, carried out using American missiles and with a specific objective",
+   "url": "https://en.irna.ir/news/86364173/Araghchi-Attack-on-Minab-was-deliberate-carried-out-using-American",
+   "published": "2026-12-30T20:28:43+00:00",
+   "summary": "Tehran, IRNA — Stating that Minab stands as a symbol of both the suffering and the ultimate victory of the Iranian people, Foreign Minister Abbas Araghchi remarked that the blood of the children of Minab triumphed over the mighty US military and this reality serves as a testament to the very phrase uttered by the late Imam at the dawn of the Revolution: \"Blood triumphs over the sword.\"",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
@@ -619,17 +630,6 @@
    "url": "https://press.un.org/en/blog/sc16560",
    "published": "2026-12-28T20:41:20+00:00",
    "summary": "The Security Council will hold an open briefing on the 28 December United States military strike against Cuba. China and the Russian Federation called for the meeting, following an earlier request by Cuba.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
-   "published": "2026-12-28T18:54:33+00:00",
-   "summary": "ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND:&#160;President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threatening Americans from within our own hemisphere. At his direction, the United States Military and U.S. Southern Command conducted a precision strike against Cuba’s offensive drone and missile program, eliminating the [&#8230;] T",
    "tags": [
     "strikes"
    ],
