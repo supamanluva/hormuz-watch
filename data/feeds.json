@@ -1,6 +1,40 @@
 {
- "asOf": "2026-12-30T15:49:31.868064+00:00",
+ "asOf": "2026-12-30T16:13:47.462863+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran envoy calls for stronger provincial cooperation with China",
+   "url": "https://en.irna.ir/news/86364026/Iran-envoy-calls-for-stronger-provincial-cooperation-with-China",
+   "published": "2026-12-30T16:11:32+00:00",
+   "summary": "Mashhad, IRNA – Iran’s Ambassador to China, Abdolreza Rahmani Fazli, has urged the expansion of direct ties between Iranian provinces and Chinese provinces, stressing that China’s capacities extend far beyond Beijing.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+   "published": "2026-12-30T15:31:35+00:00",
+   "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+   "tags": [
+    "strikes",
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+   "published": "2026-12-30T15:25:56+00:00",
+   "summary": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran says it has dismantled four terrorist cells in southeast",
@@ -594,33 +628,6 @@
    "summary": "SAFEGUARDING VICTIMS FROM THEIR ABUSERS:&#160;Today, President Donald J. Trump signed Kayleigh’s Law Act of 2026 (the Act) into law to protect victims of serious offenses involving violence or sexual abuse from their abusers. STRENGTHENING VICTIMS’ PROTECTIONS:&#160;President Trump is ensuring victims of violent or sexual abuse have lifelong protections from their abusers.&#160; MAKING AMERICA SAF",
    "tags": [],
    "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Signs the Major Richard Star Take Care of America’s Veterans Act into Law",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/",
-   "published": "2026-12-28T16:57:52+00:00",
-   "summary": "EXPANDING HEALTHCARE ACCESS AND CREATING OPPORTUNITY FOR AMERICA’S HEROES:&#160;Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act to accelerate and expand veterans’ access to healthcare and job opportunities – the most important bill for veterans since the 2018 VA MISSION Act. This legislation completes the total transformation of [&#8230;] The post",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44110",
-   "published": "2026-12-28T16:00:20+00:00",
-   "summary": "View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-   "url": "https://www.trumpstruth.org/statuses/44109",
-   "published": "2026-12-28T13:29:13+00:00",
-   "summary": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-   "tags": [],
-   "highlight": true
   }
  ]
 }
