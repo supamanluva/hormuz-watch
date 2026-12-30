@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-30T17:12:15.650291+00:00",
+ "asOf": "2026-12-30T17:29:17.429700+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+   "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+   "published": "2026-12-30T16:57:55+00:00",
+   "summary": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+   "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+   "published": "2026-12-30T16:51:37+00:00",
+   "summary": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
@@ -613,24 +635,6 @@
    "tags": [
     "sanctions"
    ],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Concerned about Cross-Border Fighting in Sudan, Secretary-General Calls for Immediate End to Hostilities, Warning against Conflict’s Further Widening",
-   "url": "https://press.un.org/en/2026/sgsm23423.doc.htm",
-   "published": "2026-12-28T17:43:04+00:00",
-   "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
-   "published": "2026-12-28T17:19:17+00:00",
-   "summary": "Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act, delivering the most significant expansion of veterans’ health care since President Trump’s first term when he signed the VA MISSION Act. This landmark legislation advances President Trump’s historic transformation of veterans’ services, building on the progress of his first term and reaffirming [&#8",
-   "tags": [],
    "highlight": false
   }
  ]
