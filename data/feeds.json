@@ -1,6 +1,50 @@
 {
- "asOf": "2026-12-30T15:12:17.550390+00:00",
+ "asOf": "2026-12-30T15:29:28.907681+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran says it has dismantled four terrorist cells in southeast",
+   "url": "https://en.irna.ir/news/86363932/Iran-says-it-has-dismantled-four-terrorist-cells-in-southeast",
+   "published": "2026-12-30T15:22:06+00:00",
+   "summary": "Tehran, IRNA – Iran’s Intelligence Ministry says it has dismantled four organized terrorist cells in the southeastern province of Sistan and Baluchestan, killing two terrorists and arresting 10 others before they could carry out attacks.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+   "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+   "published": "2026-12-30T15:08:04+00:00",
+   "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Germany questions legality of US strikes on Cuba",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+   "published": "2026-12-30T15:02:12+00:00",
+   "summary": "Germany has said the US strikes on Cuba have no basis in international law.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+   "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+   "published": "2026-12-30T15:00:00+00:00",
+   "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
+   "tags": [
+    "nuclear"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Which countries support US aggression towards Cuba, and why?",
@@ -100,7 +144,7 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+   "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
    "published": "2026-12-30T09:10:03+00:00",
    "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
@@ -229,6 +273,27 @@
    "highlight": false
   },
   {
+   "source": "UN Press",
+   "title": "Fifth Committee, 15th Meeting (resumed) (PM) 30 December 2026",
+   "url": "https://press.un.org/en/blog/gaab4530",
+   "published": "2026-12-29T22:35:06+00:00",
+   "summary": "The General Assembly's Fifth Commitee (Administrative and Budgetary) will meet at 1 p.m. to consider and take action on the $3.3 billion regular UN budget proposed by Secretary-General António Guterres for the Organization in 2027, as it concludes the main part of its eighty-first session.",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "UN Press",
+   "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends One Entry on Its Sanctions List",
+   "url": "https://press.un.org/en/2026/sc16561.doc.htm",
+   "published": "2026-12-29T22:15:59+00:00",
+   "summary": "On 29 December 2026, the Security Council Committee pursuant to resolutions 1267 (1999), 1989 (2011) and 2253 (2015) concerning ISIL (Da’esh), Al‑Qaida and associated individuals, groups, undertakings and entities enacted the amendments specified with strikethrough and underline in the entry below on its ISIL (Da’esh) and Al-Qaida Sanctions List of individuals and entities subject to the assets fr",
+   "tags": [
+    "strikes",
+    "sanctions"
+   ],
+   "highlight": false
+  },
+  {
    "source": "Trump · Truth Social",
    "title": "Image post from December 29, 2026",
    "url": "https://www.trumpstruth.org/statuses/44123",
@@ -236,6 +301,28 @@
    "summary": "View image",
    "tags": [],
    "highlight": true
+  },
+  {
+   "source": "UN Press",
+   "title": "United States Strike on Cuba Draws Sharp Condemnation in Security Council as Washington Targets ‘Houthis of Caribbean’ in Its ‘Backyard’",
+   "url": "https://press.un.org/en/2026/sc16560.doc.htm",
+   "published": "2026-12-29T21:43:09+00:00",
+   "summary": "Condemning the United States’ attack on his country, Cuba’s delegate said its people will “defend their homeland, the revolution and socialism” at any cost, while the representative of the United States said that his President will not let the Cuban regime become the “Houthis of the Caribbean”.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "UN Press",
+   "title": "Condemning United States Military Strikes on Cuba, Secretary-General Urges Security Council to Create Space for Restraint, Peaceful Resolution",
+   "url": "https://press.un.org/en/2026/sgsm23424.doc.htm",
+   "published": "2026-12-29T19:44:26+00:00",
+   "summary": "Following are UN Secretary-General António Guterres’ remarks to the Security Council on Cuba, today in New York:",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
   },
   {
    "source": "Trump · Truth Social",
@@ -400,6 +487,15 @@
    "highlight": true
   },
   {
+   "source": "UN Press",
+   "title": "Security Council Adopts Presidential Statement Addressing Drug Trafficking Threat to Peace, Security in Africa",
+   "url": "https://press.un.org/en/2026/sc16559.doc.htm",
+   "published": "2026-12-29T00:05:44+00:00",
+   "summary": "Building on its recent consideration of drug trafficking across Africa, the Security Council today expressed concern that several African regions remain affected by the trafficking of cocaine, cannabis and heroin, as well as the growing local consumption of drugs and the emerging production and trafficking of synthetic drugs.",
+   "tags": [],
+   "highlight": false
+  },
+  {
    "source": "White House",
    "title": "Presidential Message on National Pledge of Allegiance Day",
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
@@ -416,6 +512,17 @@
    "summary": "View video",
    "tags": [],
    "highlight": true
+  },
+  {
+   "source": "UN Press",
+   "title": "Security Council, 10314th Meeting (AM) 29 December 2026",
+   "url": "https://press.un.org/en/blog/sc16560",
+   "published": "2026-12-28T20:41:20+00:00",
+   "summary": "The Security Council will hold an open briefing on the 28 December United States military strike against Cuba. China and the Russian Federation called for the meeting, following an earlier request by Cuba.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
   },
   {
    "source": "White House",
@@ -440,6 +547,26 @@
     "oil"
    ],
    "highlight": true
+  },
+  {
+   "source": "UN Press",
+   "title": "Security Council Sanctions Committee Concerning Democratic Republic of the Congo Discusses Midterm Report of Group of Experts",
+   "url": "https://press.un.org/en/2026/sc16558.doc.htm",
+   "published": "2026-12-28T17:50:35+00:00",
+   "summary": "On 4 December 2026, the Security Council Committee established pursuant to resolution 1533 (2004) concerning the Democratic Republic of the Congo held informal consultations to consider the midterm report of the Group of Experts, submitted pursuant to resolution 2825 (2026).",
+   "tags": [
+    "sanctions"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "UN Press",
+   "title": "Concerned about Cross-Border Fighting in Sudan, Secretary-General Calls for Immediate End to Hostilities, Warning against Conflict’s Further Widening",
+   "url": "https://press.un.org/en/2026/sgsm23423.doc.htm",
+   "published": "2026-12-28T17:43:04+00:00",
+   "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
+   "tags": [],
+   "highlight": false
   },
   {
    "source": "White House",
@@ -494,117 +621,6 @@
    "summary": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
    "tags": [],
    "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand. The United States is ready, willing, and able, to help Cuba be free, joyous, and successful. Thank you for your attention to this matter. President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/44108",
-   "published": "2026-12-28T07:08:03+00:00",
-   "summary": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, as",
-   "tags": [
-    "strikes",
-    "shipping"
-   ],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44107",
-   "published": "2026-12-28T07:07:04+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44102",
-   "published": "2026-12-28T07:06:55+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44103",
-   "published": "2026-12-28T07:06:46+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44104",
-   "published": "2026-12-28T07:06:24+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44105",
-   "published": "2026-12-28T07:06:17+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44106",
-   "published": "2026-12-28T07:06:05+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "White House",
-   "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
-   "published": "2026-12-25T13:00:00+00:00",
-   "summary": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked Delaware River in the dead of night, shocked the world with Victory at Trenton, thereby saving the Revolution and setting the Continental Army on the path to ultimate triumph.&#160; Today, [&#8230;] The post Presidential Message on the 250th",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Presidential Message on Christmas",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
-   "published": "2026-12-24T19:34:39+00:00",
-   "summary": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. &#160;Two millennia later, this holy and joyous miracle remains the most precious and wonderous gift to mankind.&#160; This Christmas, we join our brothers and sisters in Christ to celebrate the birth of the Son [&#8230;] The post Presidential Message on Christmas appeared first on The Wh",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-   "published": "2026-12-24T17:30:00+00:00",
-   "summary": "MEMORANDUM FOR THE SECRETARY OF COMMERCE THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC POLICY THE ASSISTANT TO THE PRESIDENT FOR ECONOMIC POLICY THE CHAIRMAN OF THE COUNCIL OF ECONOMIC ADVISERS SUBJECT: Protecting American Workers from the Corporate Offshoring of White-Collar Jobs By the [&#8230;] The post Protecting American",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-   "published": "2026-12-24T17:30:00+00:00",
-   "summary": "SAFEGUARDING AMERICAN JOBS:&#160;Today, President Donald J. Trump signed a Presidential Memorandum directing his Administration to identify Presidential authorities available to defend American white-collar jobs from offshoring. STOPPING THE OFFSHORING OF AMERICAN JOBS:&#160;Under President Trump’s leadership, the days of American corporations undermining American workers with lower-cost foreign l",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
-   "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
-   "published": "2026-12-24T17:18:47+00:00",
-   "summary": "President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump’s first term. After years of temporary extensions and Biden-era neglect, President Trump has once again delivered real certainty, stability, and relief for the hardworking farmers, ranchers, and rural families [&#8230;] The post WHAT THEY ",
-   "tags": [],
-   "highlight": false
   }
  ]
 }
