@@ -1,12 +1,34 @@
 {
- "asOf": "2026-12-30T16:13:47.462863+00:00",
+ "asOf": "2026-12-30T16:29:11.224202+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+   "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+   "published": "2026-12-30T16:23:27+00:00",
+   "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran envoy calls for stronger provincial cooperation with China",
    "url": "https://en.irna.ir/news/86364026/Iran-envoy-calls-for-stronger-provincial-cooperation-with-China",
    "published": "2026-12-30T16:11:32+00:00",
    "summary": "Mashhad, IRNA – Iran’s Ambassador to China, Abdolreza Rahmani Fazli, has urged the expansion of direct ties between Iranian provinces and Chinese provinces, stressing that China’s capacities extend far beyond Beijing.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+   "published": "2026-12-30T15:56:32+00:00",
+   "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
    "tags": [
     "diplomacy"
    ],
@@ -608,24 +630,6 @@
    "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
    "published": "2026-12-28T17:19:17+00:00",
    "summary": "Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act, delivering the most significant expansion of veterans’ health care since President Trump’s first term when he signed the VA MISSION Act. This landmark legislation advances President Trump’s historic transformation of veterans’ services, building on the progress of his first term and reaffirming [&#8",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Congressional Bills H.R. 8481 and H.R. 9237 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
-   "published": "2026-12-28T17:18:07+00:00",
-   "summary": "On Monday, December 28, 2026, the President signed into law: H.R. 8481, the &#8220;Kayleigh&#8217;s Law Act of 2026,&#8221; which allows victims of certain Federal sex and violent crimes to obtain permanent, lifelong no-contact injunctions against their perpetrator(s); and H.R. 9237, the &#8220;Major Richard Star Take Care of America&#8217;s Veterans Act,&#8221; which addresses the administration ",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Signs Kayleigh’s Law",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/",
-   "published": "2026-12-28T16:57:54+00:00",
-   "summary": "SAFEGUARDING VICTIMS FROM THEIR ABUSERS:&#160;Today, President Donald J. Trump signed Kayleigh’s Law Act of 2026 (the Act) into law to protect victims of serious offenses involving violence or sexual abuse from their abusers. STRENGTHENING VICTIMS’ PROTECTIONS:&#160;President Trump is ensuring victims of violent or sexual abuse have lifelong protections from their abusers.&#160; MAKING AMERICA SAF",
    "tags": [],
    "highlight": false
   }
