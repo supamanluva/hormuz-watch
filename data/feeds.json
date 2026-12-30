@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-30T23:29:09.270749+00:00",
+ "asOf": "2026-12-30T23:49:23.214024+00:00",
  "items": [
+  {
+   "source": "UN Press",
+   "title": "Appalled by Recent Deadly Attacks on Chapel and Marketplace, Secretary-General Condemns Escalating Violence by Non-State Armed Groups in Mozambique",
+   "url": "https://press.un.org/en/2026/sgsm23426.doc.htm",
+   "published": "2026-12-30T23:44:00+00:00",
+   "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+   "published": "2026-12-30T23:29:19+00:00",
+   "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Trump · Truth Social",
    "title": "Image post from December 30, 2026",
@@ -48,6 +70,15 @@
    "tags": [
     "strikes"
    ],
+   "highlight": false
+  },
+  {
+   "source": "UN Press",
+   "title": "Houthis in Yemen Must Release All Arbitrarily Detained UN, Humanitarian Personnel Immediately, Secretary-General Urges, Stressing Aid Work Is Not a Crime",
+   "url": "https://press.un.org/en/2026/sgsm23425.doc.htm",
+   "published": "2026-12-30T21:33:13+00:00",
+   "summary": "Following is UN Secretary-General António Guterres’ statement on the continued arbitrary detention of United Nations and humanitarian personnel by the Houthis in Yemen:",
+   "tags": [],
    "highlight": false
   },
   {
@@ -125,6 +156,15 @@
    "tags": [
     "strikes"
    ],
+   "highlight": false
+  },
+  {
+   "source": "UN Press",
+   "title": "General Assembly, 54th Meeting (resumed) (PM) 30 December 2026",
+   "url": "https://press.un.org/en/blog/ga12821-0",
+   "published": "2026-12-30T19:00:45+00:00",
+   "summary": "The General Assembly today adopted a 2027 regular budget of $3.39 billion, down slightly from the 2026 figure of $3.45 billion.",
+   "tags": [],
    "highlight": false
   },
   {
@@ -403,17 +443,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-   "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-   "published": "2026-12-30T07:24:08+00:00",
-   "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Europe’s silence over aggression against Iran emboldened US to attack Cuba: Envoy",
    "url": "https://en.irna.ir/news/86363215/Europe-s-silence-over-aggression-against-Iran-emboldened-US-to",
@@ -606,40 +635,6 @@
     "strikes"
    ],
    "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Attack on Cuba exposes US desperation over ‘quagmire’ of war on Iran: Security chief",
-   "url": "https://en.irna.ir/news/86362973/Attack-on-Cuba-exposes-US-desperation-over-quagmire-of-war",
-   "published": "2026-12-29T16:25:56+00:00",
-   "summary": "Tehran, IRNA – Secretary of the Supreme National Security Council Major General Mohsen Rezaei says that the illegal US attack on Cuba was based on unfounded pretexts and reflected Washington’s desperation to extricate itself from the quagmire of war on Iran.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Oil minister pledges swift reconstruction of war-damaged petrochemical complexes",
-   "url": "https://en.irna.ir/news/86362912/Oil-minister-pledges-swift-reconstruction-of-war-damaged-petrochemical",
-   "published": "2026-12-29T16:09:13+00:00",
-   "summary": "Tehran, IRNA – Oil Minister Hamid Bovard has called on the National Petrochemical Company to step up support for war-damaged complexes and help restore their production capacity as soon as possible.",
-   "tags": [
-    "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a “Hope Certificate” that will make a Deal impossible to get until that “hope” is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn’t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/44117",
-   "published": "2026-12-29T14:27:30+00:00",
-   "summary": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a “Hope Certificate” that will make a Deal impossible to get until that “hope” is GONE from thei",
-   "tags": [
-    "diplomacy",
-    "oil"
-   ],
-   "highlight": true
   }
  ]
 }
