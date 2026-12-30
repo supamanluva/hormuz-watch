@@ -1,6 +1,26 @@
 {
- "asOf": "2026-12-30T13:49:27.954405+00:00",
+ "asOf": "2026-12-30T14:14:20.987163+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+   "published": "2026-12-30T13:51:50+00:00",
+   "summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace — That is a powerful combination! Thank you for your attention to this matter. President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/44126",
+   "published": "2026-12-30T13:49:53+00:00",
+   "summary": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the stro",
+   "tags": [],
+   "highlight": true
+  },
   {
    "source": "Al Jazeera",
    "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
@@ -145,6 +165,17 @@
     "strikes",
     "shipping",
     "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
+   "url": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
+   "published": "2026-12-30T04:30:00+00:00",
+   "summary": "Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime’s offensive drone and missile program just 90 miles from American shores. Leaders condemned the murderous dictatorship, demanded a free Cuba, and applauded [&#8230;] The post La",
+   "tags": [
+    "strikes"
    ],
    "highlight": false
   },
@@ -520,15 +551,6 @@
    "highlight": true
   },
   {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 28, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44098",
-   "published": "2026-12-28T07:05:42+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
    "source": "White House",
    "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
@@ -579,24 +601,6 @@
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
    "published": "2026-12-23T23:25:06+00:00",
    "summary": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR THE SECRETARY OF AGRICULTURE THE SECRETARY OF COMMERCE THE SECRETARY OF HEALTH AND HUMAN SERVICES THE ADMINISTRATOR OF THE ENVIRONMENTAL PROTECTION AGENCY THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET SUBJECT: Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research By the authority vested in me as President [&#8230;] The ",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
-   "published": "2026-12-23T22:47:08+00:00",
-   "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy. The more than $100 billion American taxpayers spend annually on the Supplemental Nutrition Assistance Program (SNAP) to feed those in need stands as a powerful demonstration [&#8230;] The post PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL ",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Congressional Bill H.R. 11270 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
-   "published": "2026-12-23T22:37:59+00:00",
-   "summary": "On Wednesday, December 23, 2026, the President signed into law: H.R. 11270, the &#8220;Farm, Food, and National Security Act of 2026,&#8221; which further modifies the Department of Agriculture programs and extends the smaller agriculture programs that were not included in Working Families Tax Cut Act through Fiscal Year 2031, including SNAP, farm payments, crop insurance, [&#8230;] The post Congr",
    "tags": [],
    "highlight": false
   }
