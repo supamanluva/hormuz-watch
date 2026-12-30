@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-30T12:49:21.471137+00:00",
+ "asOf": "2026-12-30T13:12:43.925388+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+   "published": "2026-12-30T12:49:36+00:00",
+   "summary": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran’s land-border trade sees significant growth: Minister",
@@ -586,15 +597,6 @@
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
    "published": "2026-12-23T22:37:59+00:00",
    "summary": "On Wednesday, December 23, 2026, the President signed into law: H.R. 11270, the &#8220;Farm, Food, and National Security Act of 2026,&#8221; which further modifies the Department of Agriculture programs and extends the smaller agriculture programs that were not included in Working Families Tax Cut Act through Fiscal Year 2031, including SNAP, farm payments, crop insurance, [&#8230;] The post Congr",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
-   "published": "2026-12-23T22:11:25+00:00",
-   "summary": "In a landmark achievement for American farmers, President Donald J. Trump signed the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill since 2018 – providing long-term certainty for America’s farmers after years of temporary extensions, persistent calls for congressional action, and the Biden Administration’s failure to secure this critical legislation for [&#8230;] The post Pr",
    "tags": [],
    "highlight": false
   }
