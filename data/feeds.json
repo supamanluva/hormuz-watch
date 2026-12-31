@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T09:14:18.450651+00:00",
+ "asOf": "2026-12-31T09:29:14.316781+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran continues legal action over Minab victims in international forums, Araghchi says",
+   "url": "https://en.irna.ir/news/86364483/Iran-continues-legal-action-over-Minab-victims-in-international",
+   "published": "2026-12-31T09:25:28+00:00",
+   "summary": "Tehran, IRNA — Foreign Minister Abbas Araghchi says Iran will continue pursuing legal action in international forums over the deaths of victims of an attack on an elementary school in the southern city of Minab.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
@@ -619,15 +630,6 @@
    "tags": [
     "shipping"
    ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "White House Christmas 2026: Volunteer Decorators and Performers",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
-   "published": "2026-12-29T22:41:35+00:00",
-   "summary": "First Lady Melania Trump and President Donald J. Trump continued the beloved annual tradition of welcoming volunteers from across the nation to the White House to help bring White House Christmas 2026: America in Bloom to life through festive décor and performances. Communities nationwide are celebrating the local performers and decorators selected to represent their [&#8230;] The post White House",
-   "tags": [],
    "highlight": false
   }
  ]
