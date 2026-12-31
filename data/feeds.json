@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T12:18:03.470318+00:00",
+ "asOf": "2026-12-31T12:32:44.310802+00:00",
  "items": [
   {
    "source": "Al Jazeera",
@@ -31,6 +31,17 @@
    "summary": "The Trump administration claims to be in talks with Cuba&#039;s leaders, but won&#039;t be drawn on who.",
    "tags": [
     "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IAEA",
+   "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+   "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
+   "published": "2026-12-31T11:14:06+00:00",
+   "summary": "",
+   "tags": [
+    "nuclear"
    ],
    "highlight": false
   },
@@ -620,15 +631,6 @@
    "url": "https://www.trumpstruth.org/statuses/44124",
    "published": "2026-12-30T04:19:11+00:00",
    "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920 View image Quoted Donald J. Trump View video",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Video post from December 30, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44125",
-   "published": "2026-12-30T04:18:38+00:00",
-   "summary": "View video",
    "tags": [],
    "highlight": true
   }
