@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-30T23:49:23.214024+00:00",
+ "asOf": "2026-12-31T00:29:57.864259+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Hong Kong lights up skies with its largest-ever drone show",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+   "published": "2026-12-31T00:00:45+00:00",
+   "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+   "published": "2026-12-31T00:00:00+00:00",
+   "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
   {
    "source": "UN Press",
    "title": "Appalled by Recent Deadly Attacks on Chapel and Marketplace, Secretary-General Condemns Escalating Violence by Non-State Armed Groups in Mozambique",
@@ -398,18 +420,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "published": "2026-12-30T09:10:03+00:00",
-   "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
-   "tags": [
-    "strikes",
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Army spox vows crushing response to any US adventure in Strait of Hormuz",
    "url": "https://en.irna.ir/news/86363417/Army-spox-vows-crushing-response-to-any-US-adventure-in-Strait",
@@ -417,17 +427,6 @@
    "summary": "Tehran, IRNA — Army Spokesperson Brigadier General Mohammad Akraminia says Iran’s management of the Strait of Hormuz has increased the costs of aggression against the country for the Americans, and that any new US adventure there will undoubtedly meet a crushing response from the Armed Forces.",
    "tags": [
     "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-   "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-   "published": "2026-12-30T08:06:36+00:00",
-   "summary": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
