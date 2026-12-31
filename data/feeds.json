@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T18:14:49.637270+00:00",
+ "asOf": "2026-12-31T18:29:55.944982+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Cuba deploys military vehicle in Havana after US strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+   "published": "2026-12-31T18:16:35+00:00",
+   "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "2026 in review: Wars, elections and the year’s biggest stories",
@@ -462,18 +473,6 @@
    "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
    "tags": [
     "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "published": "2026-12-31T00:00:00+00:00",
-   "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-   "tags": [
-    "strikes",
-    "shipping"
    ],
    "highlight": false
   },
