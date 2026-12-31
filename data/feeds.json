@@ -1,6 +1,15 @@
 {
- "asOf": "2026-12-31T15:12:33.120397+00:00",
+ "asOf": "2026-12-31T15:29:02.871367+00:00",
  "items": [
+  {
+   "source": "White House",
+   "title": "President Trump Signed 7 Congressional Bills Into Law",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+   "published": "2026-12-31T15:00:50+00:00",
+   "summary": "On Wednesday, December 30, 2026, the President signed into law: H.R. 1628, the &#8220;761st Tank Battalion Congressional Gold Medal Act,&#8221; which awards a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied Forces in Europe and for the example they set as the first [&#8230;] The post President Trump Signed 7 Congress",
+   "tags": [],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "In photos: Foreign minister pays tribute to Minab martyrs",
@@ -618,19 +627,6 @@
    "tags": [
     "strikes",
     "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "IRGC reports explosions aboard two oil tankers in Strait of Hormuz",
-   "url": "https://en.irna.ir/news/86363221/IRGC-reports-explosions-aboard-two-oil-tankers-in-Strait-of-Hormuz",
-   "published": "2026-12-30T05:35:34+00:00",
-   "summary": "Tehran, IRNA – Two oil tankers violating maritime regulations have exploded and caught fire in waters east and west of the Strait of Hormuz, the Islamic Revolution Guards Corps (IRGC) Navy has announced.",
-   "tags": [
-    "strikes",
-    "shipping",
-    "oil"
    ],
    "highlight": false
   }
