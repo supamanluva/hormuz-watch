@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T10:13:02.055705+00:00",
+ "asOf": "2026-12-31T10:29:14.654582+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "What’s next for the global economy in 2027?",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "published": "2026-12-31T09:56:11+00:00",
+   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+   "tags": [
+    "oil"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran continues legal action over Minab victims in international forums, Araghchi says",
@@ -487,17 +498,6 @@
    "url": "https://en.irna.ir/news/86364026/Iran-envoy-calls-for-stronger-provincial-cooperation-with-China",
    "published": "2026-12-30T16:11:32+00:00",
    "summary": "Mashhad, IRNA – Iran’s Ambassador to China, Abdolreza Rahmani Fazli, has urged the expansion of direct ties between Iranian provinces and Chinese provinces, stressing that China’s capacities extend far beyond Beijing.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-   "published": "2026-12-30T15:56:32+00:00",
-   "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
    "tags": [
     "diplomacy"
    ],
