@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T05:49:32.941950+00:00",
+ "asOf": "2026-12-31T06:21:57.296379+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Sixth tanker catches fire east of Strait of Hormuz in 24 hours, Iranian Navy says",
+   "url": "https://en.irna.ir/news/86364250/Sixth-tanker-catches-fire-east-of-Strait-of-Hormuz-in-24-hours",
+   "published": "2026-12-31T06:05:20+00:00",
+   "summary": "Tehran, IRNA – Iran’s Navy said another tanker caught fire after striking a naval mine in a restricted area east of the Strait of Hormuz, bringing the total to six tankers involved in similar incidents in the past 24 hours.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
   {
    "source": "White House",
    "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
@@ -172,11 +183,12 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+   "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
    "published": "2026-12-31T00:00:00+00:00",
    "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
    "tags": [
+    "strikes",
     "shipping"
    ],
    "highlight": false
@@ -614,18 +626,6 @@
    "published": "2026-12-29T22:35:06+00:00",
    "summary": "The General Assembly's Fifth Commitee (Administrative and Budgetary) will meet at 1 p.m. to consider and take action on the $3.3 billion regular UN budget proposed by Secretary-General António Guterres for the Organization in 2027, as it concludes the main part of its eighty-first session.",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Security Council ISIL (Da’esh) and Al-Qaida Sanctions Committee Amends One Entry on Its Sanctions List",
-   "url": "https://press.un.org/en/2026/sc16561.doc.htm",
-   "published": "2026-12-29T22:15:59+00:00",
-   "summary": "On 29 December 2026, the Security Council Committee pursuant to resolutions 1267 (1999), 1989 (2011) and 2253 (2015) concerning ISIL (Da’esh), Al‑Qaida and associated individuals, groups, undertakings and entities enacted the amendments specified with strikethrough and underline in the entry below on its ISIL (Da’esh) and Al-Qaida Sanctions List of individuals and entities subject to the assets fr",
-   "tags": [
-    "strikes",
-    "sanctions"
-   ],
    "highlight": false
   }
  ]
