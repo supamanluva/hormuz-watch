@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-31T13:13:08.189746+00:00",
+ "asOf": "2026-12-31T13:29:08.306746+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+   "published": "2026-12-31T13:19:06+00:00",
+   "summary": "Residents in Havana&#039;s Casablanca neighbourhood say they were terrified by Monday&#039;s US bombing campaign at a nearby site.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+   "published": "2026-12-31T12:59:41+00:00",
+   "summary": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
@@ -469,28 +491,6 @@
    "summary": "The President signed into law: H.J.Res. 210, which disapproves the Environmental Protection Agency&#8217;s notice of decision that grants the California Air Resources Board&#8217;s request for authorization of amendments to its Ocean-Going Vessels At-Berth regulation; H.J.Res. 213, which disapproves the Environmental Protection Agency&#8217;s notice of decision that grants the California Air Resou",
    "tags": [
     "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "New Ukraine peace talks possible in January, Kremlin says",
-   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-   "published": "2026-12-30T20:26:15+00:00",
-   "summary": "President Vladimir Putin called President Trump to tell him he wants a &#039;comprehensive&#039; settlement, not just a pause.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-   "published": "2026-12-30T19:08:05+00:00",
-   "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
