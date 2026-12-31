@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-31T00:51:42.443262+00:00",
+ "asOf": "2026-12-31T01:14:06.590010+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+   "published": "2026-12-31T00:45:45+00:00",
+   "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+   "published": "2026-12-31T00:40:46+00:00",
+   "summary": "This is a breaking news story.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "UN Press",
    "title": "UN Interim Force in Lebanon Has Saved Countless Lives, Secretary-General Says, as Mission Concludes Mandate, Prepares for Orderly, Safe Drawdown",
@@ -405,17 +427,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-   "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-   "published": "2026-12-30T10:49:17+00:00",
-   "summary": "Iran warns that South Korea will face &#039;consequences&#039; for expanding naval operations to areas nearer its shores.",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Iran will keep Hormuz closed and break blockade: Leader’s adviser",
    "url": "https://en.irna.ir/news/86363722/Iran-will-keep-Hormuz-closed-and-break-blockade-Leader-s-adviser",
@@ -423,17 +434,6 @@
    "summary": "Tehran, IRNA – Mohammad Mokhber, an adviser to the Leader of the Islamic Revolution, says Iran’s doctrine is to maintain control of the Strait of Hormuz and break the blockade imposed against the country, stressing that Tehran will neither reopen the strategic waterway nor allow the blockade to remain in place.",
    "tags": [
     "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Amsterdam protesters condemn US military strikes on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-   "published": "2026-12-30T10:15:46+00:00",
-   "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
