@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T20:29:27.446344+00:00",
+ "asOf": "2026-12-31T20:49:15.596232+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+   "published": "2026-12-31T20:34:16+00:00",
+   "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Six more violating tankers suffer explosions, catch fire in Strait of Hormuz",
@@ -121,7 +132,7 @@
    "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
    "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
    "published": "2026-12-31T16:05:31+00:00",
-   "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+   "summary": "Ukraine&#039;s military says three people killed while Russia reports a reduction in fighting along the front line.",
    "tags": [
     "diplomacy"
    ],
@@ -523,17 +534,6 @@
    "published": "2026-12-31T00:16:17+00:00",
    "summary": "Following are UN Secretary-General António Guterres’ remarks at the wreath-laying ceremony in honour of the United Nations personnel who lost their lives in the line of duty, in New York today:",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Hong Kong lights up skies with its largest-ever drone show",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-   "published": "2026-12-31T00:00:45+00:00",
-   "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-   "tags": [
-    "strikes"
-   ],
    "highlight": false
   },
   {
