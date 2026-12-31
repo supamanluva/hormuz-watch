@@ -1,6 +1,15 @@
 {
- "asOf": "2026-12-31T03:31:10.947852+00:00",
+ "asOf": "2026-12-31T03:49:26.072519+00:00",
  "items": [
+  {
+   "source": "White House",
+   "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+   "published": "2026-12-31T03:16:33+00:00",
+   "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Section 2008(a) of the Continuing Appropriations and Extensions Act, 2027 (Public Law 119-103), amended section 506B of the Trade Act of 1974 (the &#8220;Trade Act&#8221;) (19 U.S.C. 2466b), as amended, and section 2008(b)(1) of the Continuing Appropriations and Extensions Act, 2027, amended section [&#8230;] The post To Take Certa",
+   "tags": [],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Israeli president condemns racist attacks against Arab minority",
@@ -618,15 +627,6 @@
     "sanctions"
    ],
    "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 29, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44123",
-   "published": "2026-12-29T21:48:48+00:00",
-   "summary": "View image",
-   "tags": [],
-   "highlight": true
   }
  ]
 }
