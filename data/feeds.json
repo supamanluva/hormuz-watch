@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T03:15:16.941990+00:00",
+ "asOf": "2026-12-31T03:31:10.947852+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Israeli president condemns racist attacks against Arab minority",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+   "published": "2026-12-31T03:05:58+00:00",
+   "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Trump · Truth Social",
    "title": "RT @Schoenlaw",
@@ -39,7 +50,7 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+   "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
    "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
    "published": "2026-12-31T02:33:12+00:00",
    "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
@@ -457,17 +468,6 @@
    "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
    "tags": [
     "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Which countries support US aggression towards Cuba, and why?",
-   "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-   "published": "2026-12-30T14:02:56+00:00",
-   "summary": "Latin American support for Trump&#039;s strike on Cuba is down to transactional interests, observers say.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
