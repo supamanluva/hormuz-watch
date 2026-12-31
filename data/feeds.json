@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T16:14:31.906737+00:00",
+ "asOf": "2026-12-31T16:29:03.677804+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+   "published": "2026-12-31T16:12:15+00:00",
+   "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
@@ -499,17 +510,6 @@
    "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
    "published": "2026-12-30T22:42:02+00:00",
    "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-   "published": "2026-12-30T21:48:32+00:00",
-   "summary": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
    "tags": [
     "strikes"
    ],
