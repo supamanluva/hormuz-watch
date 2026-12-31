@@ -1,6 +1,24 @@
 {
- "asOf": "2026-12-31T00:29:57.864259+00:00",
+ "asOf": "2026-12-31T00:51:42.443262+00:00",
  "items": [
+  {
+   "source": "UN Press",
+   "title": "UN Interim Force in Lebanon Has Saved Countless Lives, Secretary-General Says, as Mission Concludes Mandate, Prepares for Orderly, Safe Drawdown",
+   "url": "https://press.un.org/en/2026/sgsm23428.doc.htm",
+   "published": "2026-12-31T00:31:56+00:00",
+   "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "UN Press",
+   "title": "Secretary-General, at Wreath-Laying Ceremony Honouring UN Personnel Who Lost Their Lives in Line of Duty, Expresses Deep Gratitude to All Staff",
+   "url": "https://press.un.org/en/2026/sgsm23427.doc.htm",
+   "published": "2026-12-31T00:16:17+00:00",
+   "summary": "Following are UN Secretary-General António Guterres’ remarks at the wreath-laying ceremony in honour of the United Nations personnel who lost their lives in the line of duty, in New York today:",
+   "tags": [],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Hong Kong lights up skies with its largest-ever drone show",
@@ -611,29 +629,6 @@
    "summary": "View image",
    "tags": [],
    "highlight": true
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Aref: US attack on Cuba lays bare flawed pretext for aggression against Iran",
-   "url": "https://en.irna.ir/news/86362976/Aref-US-attack-on-Cuba-lays-bare-flawed-pretext-for-aggression",
-   "published": "2026-12-29T16:55:38+00:00",
-   "summary": "Tehran, IRNA – First Vice President Mohammad-Reza Aref has questioned those who blamed Iran for the US bombing of Tehran over its uranium enrichment program, asking whether Cuba also enriched uranium or supported the Resistance Front.",
-   "tags": [
-    "strikes",
-    "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
-   "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
-   "published": "2026-12-29T16:33:44+00:00",
-   "summary": "On December 28, at President Donald J. Trump’s direction, the U.S. military and U.S. Southern Command carried out precision strikes that destroyed the communist Cuban regime’s offensive drone and missile program — a direct threat just 90 miles from America’s shores. President Trump declared the strikes a complete success, putting the regime on notice that [&#8230;] The post What They Are Saying: P",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
   }
  ]
 }
