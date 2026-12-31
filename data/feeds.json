@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-31T07:29:35.714818+00:00",
+ "asOf": "2026-12-31T07:49:27.821107+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Who can hold the US accountable for the Havana strike?",
+   "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+   "published": "2026-12-31T07:24:23+00:00",
+   "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "published": "2026-12-31T07:14:10+00:00",
+   "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+   "tags": [
+    "oil"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
@@ -465,28 +487,6 @@
    "url": "https://en.irna.ir/news/86363932/Iran-says-it-has-dismantled-four-terrorist-cells-in-southeast",
    "published": "2026-12-30T15:22:06+00:00",
    "summary": "Tehran, IRNA – Iran’s Intelligence Ministry says it has dismantled four organized terrorist cells in the southeastern province of Sistan and Baluchestan, killing two terrorists and arresting 10 others before they could carry out attacks.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-   "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-   "published": "2026-12-30T15:08:04+00:00",
-   "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Germany questions legality of US strikes on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-   "published": "2026-12-30T15:02:12+00:00",
-   "summary": "Germany has said the US strikes on Cuba have no basis in international law.",
    "tags": [
     "strikes"
    ],
