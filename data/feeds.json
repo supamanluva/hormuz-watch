@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T14:13:52.425266+00:00",
+ "asOf": "2026-12-31T14:29:09.902213+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "In photos: Foreign minister pays tribute to Minab martyrs",
+   "url": "https://en.irna.ir/photo/86364694/In-photos-Foreign-minister-pays-tribute-to-Minab-martyrs",
+   "published": "2026-12-31T14:27:44+00:00",
+   "summary": "Foreign Minister Abbas Araghchi visited the Minab Martyrs' Cemetery to honor the memory of the martyrs of Shajareh Tayyebeh School on Thursday morning (December 31). On February 28, 2026, a US missile strike on the elementary school in Iran’s southern city, martyred 168 children and their teachers.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Trump · Truth Social",
    "title": "Image post from December 31, 2026",
@@ -620,17 +631,6 @@
     "strikes",
     "shipping",
     "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
-   "url": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
-   "published": "2026-12-30T04:30:00+00:00",
-   "summary": "Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime’s offensive drone and missile program just 90 miles from American shores. Leaders condemned the murderous dictatorship, demanded a free Cuba, and applauded [&#8230;] The post La",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   }
