@@ -1,6 +1,55 @@
 {
- "asOf": "2026-12-31T21:11:22.051129+00:00",
+ "asOf": "2026-12-31T21:29:11.157712+00:00",
  "items": [
+  {
+   "source": "White House",
+   "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+   "published": "2026-12-31T21:25:49+00:00",
+   "summary": "FORTIFYING AMERICA’S AUTOMOTIVE INDUSTRIAL BASE:&#160;Today, President Donald J. Trump signed a trade proclamation to safeguard our national security by accelerating new large-scale investment in American automotive manufacturing and strengthening domestic production capacity of automobiles and automobile parts. STRENGTHENING ECONOMIC AND NATIONAL SECURITY:&#160;President Trump has used tariffs on",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "White House",
+   "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+   "published": "2026-12-31T21:22:31+00:00",
+   "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1.&#160; The United States pioneered modern automobile manufacturing and built the world&#8217;s most formidable automotive industrial base.&#160; American automotive manufacturing has been a cornerstone of our economic strength, technological leadership, and national security.&#160; The ability to manufacture automobiles and automobi",
+   "tags": [],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "published": "2026-12-31T21:17:56+00:00",
+   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role, Lee — As with everything else you have done, you will be an outstanding Highest Level Ambassador! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/44136",
+   "published": "2026-12-31T21:05:58+00:00",
+   "summary": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very importan",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "published": "2026-12-31T20:46:16+00:00",
+   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
@@ -497,28 +546,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "published": "2026-12-31T00:45:45+00:00",
-   "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
-   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-   "published": "2026-12-31T00:40:46+00:00",
-   "summary": "Sudanese army source says there are indications Al Jazeera team was deliberately targeted in drone attack on hotel.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "UN Press",
    "title": "UN Interim Force in Lebanon Has Saved Countless Lives, Secretary-General Says, as Mission Concludes Mandate, Prepares for Orderly, Safe Drawdown",
    "url": "https://press.un.org/en/2026/sgsm23428.doc.htm",
@@ -589,37 +616,6 @@
    "url": "https://en.irna.ir/news/86364173/Araghchi-Attack-on-Minab-was-deliberate-carried-out-using-American",
    "published": "2026-12-30T20:28:43+00:00",
    "summary": "Tehran, IRNA — Stating that Minab stands as a symbol of both the suffering and the ultimate victory of the Iranian people, Foreign Minister Abbas Araghchi remarked that the blood of the children of Minab triumphed over the mighty US military and this reality serves as a testament to the very phrase uttered by the late Imam at the dawn of the Revolution: \"Blood triumphs over the sword.\"",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
-   "published": "2026-12-30T20:26:20+00:00",
-   "summary": "The President signed into law: H.J.Res. 210, which disapproves the Environmental Protection Agency&#8217;s notice of decision that grants the California Air Resources Board&#8217;s request for authorization of amendments to its Ocean-Going Vessels At-Berth regulation; H.J.Res. 213, which disapproves the Environmental Protection Agency&#8217;s notice of decision that grants the California Air Resou",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "General Assembly, 54th Meeting (resumed) (PM) 30 December 2026",
-   "url": "https://press.un.org/en/blog/ga12821-0",
-   "published": "2026-12-30T19:00:45+00:00",
-   "summary": "The General Assembly today adopted a 2027 regular budget of $3.39 billion, down slightly from the 2026 figure of $3.45 billion.",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Joint Declaration by the Shield of the Americas on Cuba",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
-   "published": "2026-12-30T18:18:17+00:00",
-   "summary": "We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to addressing threats to peace and security in the Western Hemisphere, with due [&#8230;] The post Joint Declaration by the S",
    "tags": [
     "strikes"
    ],
