@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T08:17:15.369087+00:00",
+ "asOf": "2026-12-31T08:30:51.007902+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+   "published": "2026-12-31T08:06:57+00:00",
+   "summary": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iranian Na: Seven tankers catch fire after striking mines east of Strait of Hormuz",
@@ -478,17 +489,6 @@
    "tags": [
     "strikes",
     "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-   "published": "2026-12-30T15:25:56+00:00",
-   "summary": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
