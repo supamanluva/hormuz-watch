@@ -1,6 +1,24 @@
 {
- "asOf": "2026-12-31T18:29:55.944982+00:00",
+ "asOf": "2026-12-31T18:49:16.377181+00:00",
  "items": [
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from December 31, 2026",
+   "url": "https://www.trumpstruth.org/statuses/44132",
+   "published": "2026-12-31T18:28:42+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from December 31, 2026",
+   "url": "https://www.trumpstruth.org/statuses/44133",
+   "published": "2026-12-31T18:28:20+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
   {
    "source": "Al Jazeera",
    "title": "Cuba deploys military vehicle in Havana after US strike",
@@ -604,28 +622,6 @@
    "summary": "Tehran, IRNA – Minister of Industry, Mining and Trade, Mohammad Atabak, says trade through the country’s land borders has increased significantly, indicating a recovery in both exports and imports after the war and sanctions.",
    "tags": [
     "sanctions"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Iran will keep Hormuz closed and break blockade: Leader’s adviser",
-   "url": "https://en.irna.ir/news/86363722/Iran-will-keep-Hormuz-closed-and-break-blockade-Leader-s-adviser",
-   "published": "2026-12-30T10:33:55+00:00",
-   "summary": "Tehran, IRNA – Mohammad Mokhber, an adviser to the Leader of the Islamic Revolution, says Iran’s doctrine is to maintain control of the Strait of Hormuz and break the blockade imposed against the country, stressing that Tehran will neither reopen the strategic waterway nor allow the blockade to remain in place.",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Army spox vows crushing response to any US adventure in Strait of Hormuz",
-   "url": "https://en.irna.ir/news/86363417/Army-spox-vows-crushing-response-to-any-US-adventure-in-Strait",
-   "published": "2026-12-30T08:31:54+00:00",
-   "summary": "Tehran, IRNA — Army Spokesperson Brigadier General Mohammad Akraminia says Iran’s management of the Strait of Hormuz has increased the costs of aggression against the country for the Americans, and that any new US adventure there will undoubtedly meet a crushing response from the Armed Forces.",
-   "tags": [
-    "shipping"
    ],
    "highlight": false
   }
