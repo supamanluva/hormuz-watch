@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T06:52:03.580184+00:00",
+ "asOf": "2026-12-31T07:14:07.645088+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+   "published": "2026-12-31T06:24:18+00:00",
+   "summary": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Sixth tanker catches fire east of Strait of Hormuz in 24 hours, Iranian Navy says",
@@ -478,17 +489,6 @@
    "summary": "Germany has said the US strikes on Cuba have no basis in international law.",
    "tags": [
     "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-   "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-   "published": "2026-12-30T15:00:00+00:00",
-   "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-   "tags": [
-    "nuclear"
    ],
    "highlight": false
   },
