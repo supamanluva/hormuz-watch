@@ -1,6 +1,26 @@
 {
- "asOf": "2026-12-31T13:49:24.673489+00:00",
+ "asOf": "2026-12-31T14:13:52.425266+00:00",
  "items": [
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from December 31, 2026",
+   "url": "https://www.trumpstruth.org/statuses/44131",
+   "published": "2026-12-31T14:05:36+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+   "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+   "published": "2026-12-31T13:42:20+00:00",
+   "summary": "Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
@@ -462,17 +482,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-   "published": "2026-12-30T20:40:36+00:00",
-   "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Araghchi: Attack on Minab was deliberate, carried out using American missiles and with a specific objective",
    "url": "https://en.irna.ir/news/86364173/Araghchi-Attack-on-Minab-was-deliberate-carried-out-using-American",
@@ -624,15 +633,6 @@
     "strikes"
    ],
    "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Quote post from December 30, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44124",
-   "published": "2026-12-30T04:19:11+00:00",
-   "summary": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920 View image Quoted Donald J. Trump View video",
-   "tags": [],
-   "highlight": true
   }
  ]
 }
