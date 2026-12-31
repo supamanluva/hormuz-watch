@@ -1,6 +1,51 @@
 {
- "asOf": "2026-12-31T15:49:16.710081+00:00",
+ "asOf": "2026-12-31T16:14:31.906737+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "published": "2026-12-31T16:05:31+00:00",
+   "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Araghchi responds to US threat: Iran Armed Forces are locked and loaded to confront",
+   "url": "https://en.irna.ir/news/86364753/Araghchi-responds-to-US-threat-Iran-Armed-Forces-are-locked",
+   "published": "2026-12-31T16:05:20+00:00",
+   "summary": "Tehran, IRNA – Foreign Minister Abbas Araghchi has once again warned the enemy against any military mischief, emphasizing that Iran’s Armed Forces are in full combat readiness to deal with aggressor harshly and decisively.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Two more defiant tankers catch fire in Strait of Hormuz",
+   "url": "https://en.irna.ir/news/86364729/Two-more-defiant-tankers-catch-fire-in-Strait-of-Hormuz",
+   "published": "2026-12-31T15:59:51+00:00",
+   "summary": "Tehran, IRNA – Two more offending oil tankers have caught fire after entering a restricted and unsafe area and hitting naval mines east of the Strait of Hormuz, the Navy of Islamic Republic of Iran Army reports.",
+   "tags": [
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Palestinian-American detained by Israel on hunger strike, says family",
+   "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+   "published": "2026-12-31T15:44:30+00:00",
+   "summary": "Hatem Mohtaseb&#039;s family have had no contact with him since Sunday and say they have been left in the dark.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "White House",
    "title": "President Trump Signed 7 Congressional Bills Into Law",
@@ -480,28 +525,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-   "published": "2026-12-30T21:00:10+00:00",
-   "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-   "published": "2026-12-30T20:41:40+00:00",
-   "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Araghchi: Attack on Minab was deliberate, carried out using American missiles and with a specific objective",
    "url": "https://en.irna.ir/news/86364173/Araghchi-Attack-on-Minab-was-deliberate-carried-out-using-American",
@@ -604,29 +627,6 @@
    "summary": "Tehran, IRNA — Army Spokesperson Brigadier General Mohammad Akraminia says Iran’s management of the Strait of Hormuz has increased the costs of aggression against the country for the Americans, and that any new US adventure there will undoubtedly meet a crushing response from the Armed Forces.",
    "tags": [
     "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Attack on Cuba proves US aggression has no bounds: Deputy speaker",
-   "url": "https://en.irna.ir/news/86363502/Attack-on-Cuba-proves-US-aggression-has-no-bounds-Deputy-speaker",
-   "published": "2026-12-30T08:03:35+00:00",
-   "summary": "Tehran, IRNA — Deputy Parliament Speaker Ali Nikzad has condemned the US attack on Cuba as an act of aggression in violation of international law, saying Washington has demonstrated that it recognizes no limits when it comes to violating the sovereignty of independent countries.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Europe’s silence over aggression against Iran emboldened US to attack Cuba: Envoy",
-   "url": "https://en.irna.ir/news/86363215/Europe-s-silence-over-aggression-against-Iran-emboldened-US-to",
-   "published": "2026-12-30T05:54:19+00:00",
-   "summary": "London, IRNA — Iran’s ambassador to Germany has criticized Europe’s silence in the face of the US and Israeli regime’s military aggression against Iran, saying the failure to hold the aggressor accountable has emboldened Washington to attack Cuba.",
-   "tags": [
-    "strikes",
-    "diplomacy"
    ],
    "highlight": false
   }
