@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-31T07:49:27.821107+00:00",
+ "asOf": "2026-12-31T08:17:15.369087+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iranian Na: Seven tankers catch fire after striking mines east of Strait of Hormuz",
+   "url": "https://en.irna.ir/news/86364386/Iranian-Na-Seven-tankers-catch-fire-after-striking-mines-east",
+   "published": "2026-12-31T07:58:24+00:00",
+   "summary": "Tehran, IRNA – Seven tankers caught fire after striking naval mines in a restricted area east of the Strait of Hormuz between late Tuesday night and early Wednesday, bringing the total number of tankers affected by similar incidents over the past two days to 13, Iran’s Navy says.",
+   "tags": [
+    "shipping"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Who can hold the US accountable for the Havana strike?",
@@ -616,15 +627,6 @@
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
    "published": "2026-12-29T22:41:35+00:00",
    "summary": "First Lady Melania Trump and President Donald J. Trump continued the beloved annual tradition of welcoming volunteers from across the nation to the White House to help bring White House Christmas 2026: America in Bloom to life through festive décor and performances. Communities nationwide are celebrating the local performers and decorators selected to represent their [&#8230;] The post White House",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Fifth Committee, 15th Meeting (resumed) (PM) 30 December 2026",
-   "url": "https://press.un.org/en/blog/gaab4530",
-   "published": "2026-12-29T22:35:06+00:00",
-   "summary": "The General Assembly's Fifth Commitee (Administrative and Budgetary) will meet at 1 p.m. to consider and take action on the $3.3 billion regular UN budget proposed by Secretary-General António Guterres for the Organization in 2027, as it concludes the main part of its eighty-first session.",
    "tags": [],
    "highlight": false
   }
