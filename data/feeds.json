@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-31T17:12:06.236731+00:00",
+ "asOf": "2026-12-31T17:29:10.247266+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "2026 in review: Wars, elections and the year’s biggest stories",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+   "published": "2026-12-31T17:06:28+00:00",
+   "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "What’s next for the global economy in 2027?",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "published": "2026-12-31T17:00:00+00:00",
+   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+   "tags": [
+    "oil"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
@@ -182,17 +204,6 @@
    "summary": "",
    "tags": [
     "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "What’s next for the global economy in 2027?",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "published": "2026-12-31T09:56:11+00:00",
-   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-   "tags": [
-    "oil"
    ],
    "highlight": false
   },
@@ -472,17 +483,6 @@
    "url": "https://press.un.org/en/2026/sgsm23426.doc.htm",
    "published": "2026-12-30T23:44:00+00:00",
    "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-   "published": "2026-12-30T23:29:19+00:00",
-   "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
    "tags": [
     "strikes"
    ],
