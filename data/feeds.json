@@ -1,6 +1,28 @@
 {
- "asOf": "2026-12-31T11:29:11.318866+00:00",
+ "asOf": "2026-12-31T11:49:33.692314+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+   "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+   "published": "2026-12-31T11:18:21+00:00",
+   "summary": "The Trump administration claims to be in talks with Cuba&#039;s leaders, but won&#039;t be drawn on who.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IAEA",
+   "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+   "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine",
+   "published": "2026-12-31T10:34:04+00:00",
+   "summary": "",
+   "tags": [
+    "nuclear"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "What’s next for the global economy in 2027?",
@@ -482,17 +504,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-   "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-   "published": "2026-12-30T16:23:27+00:00",
-   "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Iran envoy calls for stronger provincial cooperation with China",
    "url": "https://en.irna.ir/news/86364026/Iran-envoy-calls-for-stronger-provincial-cooperation-with-China",
@@ -620,17 +631,6 @@
    "summary": "View video",
    "tags": [],
    "highlight": true
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Iran condemns South Korea’s expanded naval mission near Hormuz as complicity in US aggression",
-   "url": "https://en.irna.ir/news/86363145/Iran-condemns-South-Korea-s-expanded-naval-mission-near-Hormuz",
-   "published": "2026-12-29T22:48:43+00:00",
-   "summary": "Tehran, IRNA — Iran has condemned South Korea’s decision to expand the operational area of its Cheonghae naval unit towards the Strait of Hormuz, warning that the move violates international law and implicates Seoul in US military aggression against the Islamic Republic.",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
   }
  ]
 }
