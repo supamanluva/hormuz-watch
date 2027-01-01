@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T13:49:11.830186+00:00",
+ "asOf": "2027-01-01T14:13:22.302318+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Egyptian FM to visit Tehran to discuss bilateral ties, regional issues",
+   "url": "https://en.irna.ir/news/86365314/Egyptian-FM-to-visit-Tehran-to-discuss-bilateral-ties-regional",
+   "published": "2027-01-01T13:52:07+00:00",
+   "summary": "Tehran, IRNA — Egyptian Foreign Minister Badr Abdelatty is to visit Tehran to hold talks on bilateral relations and regional developments, according to Iran’s Foreign Ministry spokesperson.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Iran to host meeting with five regional countries: Why it matters",
@@ -105,7 +116,7 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Israeli attacks in Gaza kill 15, including two children",
+   "title": "Israeli attacks kill 16 Palestinians in deadly start to new year in Gaza",
    "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
    "published": "2027-01-01T08:36:29+00:00",
    "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
@@ -614,15 +625,6 @@
    "url": "https://press.un.org/en/2026/gaab4530.doc.htm",
    "published": "2026-12-31T02:17:49+00:00",
    "summary": "Pressured by efforts to reform the United Nations as it grapples with sustained financial constraints, the Fifth Committee (Administrative and Budgetary) today wrapped up its eighty-first session by sending the General Assembly a 2027 regular budget of $3.39 billion, down slightly from the 2026 figure of $3.45 billion.",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
-   "published": "2026-12-31T02:15:35+00:00",
-   "summary": "BANNING REMITTANCES TO SOMALIA:&#160;Today, President Donald J. Trump signed an Executive Order prohibiting money transfers to the country of Somalia from or through the United States, or from a U.S. person, wherever located, to protect U.S. national security and stop the leakage of U.S. resources abroad to terrorists. PROTECTING AMERICAN TAXPAYERS AND STOPPING SOMALI TERRORIST [&#8230;] The post ",
    "tags": [],
    "highlight": false
   }
