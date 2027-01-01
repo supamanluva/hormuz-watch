@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T10:29:09.130313+00:00",
+ "asOf": "2027-01-01T10:49:14.347406+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+   "published": "2027-01-01T10:31:00+00:00",
+   "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Washington’s strategic contradictions over Iran’s peaceful nuclear program",
@@ -480,17 +491,6 @@
    "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
    "tags": [
     "sanctions"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
-   "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
-   "published": "2026-12-31T11:18:21+00:00",
-   "summary": "The Trump administration claims to be in talks with Cuba&#039;s leaders, but won&#039;t be drawn on who.",
-   "tags": [
-    "diplomacy"
    ],
    "highlight": false
   },
