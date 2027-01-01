@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T00:56:53.247614+00:00",
+ "asOf": "2027-01-01T01:14:32.954833+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Betting on the Cuba strike: What we know",
+   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+   "published": "2027-01-01T00:58:06+00:00",
+   "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
@@ -536,17 +547,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
    "published": "2026-12-31T02:33:12+00:00",
    "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-   "published": "2026-12-31T02:25:41+00:00",
-   "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
    "tags": [
     "diplomacy"
    ],
