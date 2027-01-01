@@ -1,6 +1,29 @@
 {
- "asOf": "2027-01-01T10:49:14.347406+00:00",
+ "asOf": "2027-01-01T11:11:43.726276+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Ukraine reports six civilians killed during new year truce with Russia",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "published": "2027-01-01T10:43:59+00:00",
+   "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+   "published": "2027-01-01T10:37:01+00:00",
+   "summary": "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
+   "tags": [
+    "strikes",
+    "diplomacy"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
@@ -25,10 +48,10 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Israeli attacks in Gaza kill 14, including two children",
+   "title": "Israeli attacks in Gaza kill 15, including two children",
    "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
    "published": "2027-01-01T08:36:29+00:00",
-   "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+   "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
    "tags": [
     "strikes"
    ],
@@ -469,28 +492,6 @@
    "summary": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
    "tags": [
     "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-   "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-   "published": "2026-12-31T11:31:33+00:00",
-   "summary": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-   "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-   "published": "2026-12-31T11:29:04+00:00",
-   "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
-   "tags": [
-    "sanctions"
    ],
    "highlight": false
   },
