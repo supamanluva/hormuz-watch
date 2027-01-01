@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T02:49:22.363652+00:00",
+ "asOf": "2027-01-01T03:17:13.370762+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+   "published": "2027-01-01T02:47:11+00:00",
+   "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Trump · Truth Social",
    "title": "Video post from January 1, 2027",
@@ -512,17 +523,6 @@
    "published": "2026-12-31T03:16:33+00:00",
    "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Section 2008(a) of the Continuing Appropriations and Extensions Act, 2027 (Public Law 119-103), amended section 506B of the Trade Act of 1974 (the &#8220;Trade Act&#8221;) (19 U.S.C. 2466b), as amended, and section 2008(b)(1) of the Continuing Appropriations and Extensions Act, 2027, amended section [&#8230;] The post To Take Certa",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Israeli president condemns racist attacks against Arab minority",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-   "published": "2026-12-31T03:05:58+00:00",
-   "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-   "tags": [
-    "strikes"
-   ],
    "highlight": false
   },
   {
