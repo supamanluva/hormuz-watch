@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T01:29:15.216282+00:00",
+ "asOf": "2027-01-01T01:49:18.381303+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Nigeria recalls UN ambassador over Cuba remarks",
+   "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "published": "2027-01-01T01:34:18+00:00",
+   "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Betting on the Cuba strike: What we know",
@@ -79,7 +90,7 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
    "published": "2026-12-31T21:17:56+00:00",
    "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
@@ -539,17 +550,6 @@
    "published": "2026-12-31T02:36:36+00:00",
    "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50&#160;U.S.C. 1701 et seq.) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 et seq.), and section 301 of title 3, United&#160;States Code, it is hereby ordered: Section 1. [&#8230;] The post Addressing Threats to the United S",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-   "published": "2026-12-31T02:33:12+00:00",
-   "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-   "tags": [
-    "diplomacy"
-   ],
    "highlight": false
   },
   {
