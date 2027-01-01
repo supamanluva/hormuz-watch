@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T16:13:56.895885+00:00",
+ "asOf": "2027-01-01T16:29:23.142996+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Israel kills 18 Palestinians on New Year’s Day",
+   "url": "https://en.irna.ir/news/86365375/Israel-kills-18-Palestinians-on-New-Year-s-Day",
+   "published": "2027-01-01T16:17:04+00:00",
+   "summary": "Tehran, IRNA — Israeli attacks on the Gaza Strip on Friday, the first day of the New Year, killed at least 18 Palestinians, including seven members of a single family, the Palestinian Information Center announced.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Cuba’s Castro makes first address since US attack",
@@ -616,15 +627,6 @@
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
    "published": "2026-12-31T02:39:01+00:00",
    "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. &#160;In Proclamation 10962 of July 30, 2025 (Adjusting Imports of Copper Into the United States), I found, under section 232 of the Trade Expansion Act of 1962, as amended (19&#160;U.S.C. 1862) (section 232), that copper is being imported into the United States in [&#8230;] The post Further Strengthening Actions Taken to Adjust Im",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
-   "published": "2026-12-31T02:36:36+00:00",
-   "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50&#160;U.S.C. 1701 et seq.) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 et seq.), and section 301 of title 3, United&#160;States Code, it is hereby ordered: Section 1. [&#8230;] The post Addressing Threats to the United S",
    "tags": [],
    "highlight": false
   }
