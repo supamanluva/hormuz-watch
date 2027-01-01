@@ -1,6 +1,28 @@
 {
- "asOf": "2027-01-01T05:49:18.891027+00:00",
+ "asOf": "2027-01-01T06:22:23.492929+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Envoy to Vatican urges religious leaders to unite to end wars, achieve lasting peace",
+   "url": "https://en.irna.ir/news/86364985/Envoy-to-Vatican-urges-religious-leaders-to-unite-to-end-wars",
+   "published": "2027-01-01T06:21:31+00:00",
+   "summary": "London, IRNA – Iran’s Ambassador to the Vatican, Mohammad-Hossein Mokhtari, has stressed the need for the world to move beyond the logic of force and violence, calling for religious leaders to unite to end wars and establish lasting and just peace.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "IRGC spokesperson warns against attempts to justify attacks on civilian aircraft",
+   "url": "https://en.irna.ir/news/86364980/IRGC-spokesperson-warns-against-attempts-to-justify-attacks-on",
+   "published": "2027-01-01T05:59:52+00:00",
+   "summary": "Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has warned against Western attempts to justify attacks on civilian aircraft through false claims.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
@@ -597,26 +619,6 @@
    "published": "2026-12-31T00:31:56+00:00",
    "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Secretary-General, at Wreath-Laying Ceremony Honouring UN Personnel Who Lost Their Lives in Line of Duty, Expresses Deep Gratitude to All Staff",
-   "url": "https://press.un.org/en/2026/sgsm23427.doc.htm",
-   "published": "2026-12-31T00:16:17+00:00",
-   "summary": "Following are UN Secretary-General António Guterres’ remarks at the wreath-laying ceremony in honour of the United Nations personnel who lost their lives in the line of duty, in New York today:",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Appalled by Recent Deadly Attacks on Chapel and Marketplace, Secretary-General Condemns Escalating Violence by Non-State Armed Groups in Mozambique",
-   "url": "https://press.un.org/en/2026/sgsm23426.doc.htm",
-   "published": "2026-12-30T23:44:00+00:00",
-   "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
-   "tags": [
-    "strikes"
-   ],
    "highlight": false
   }
  ]
