@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T08:49:15.863774+00:00",
+ "asOf": "2027-01-01T09:14:48.973624+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Israeli attacks in Gaza kill 14, including two children",
+   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+   "published": "2027-01-01T08:36:29+00:00",
+   "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "From Havana: Cuba on edge amid fears of another US attack",
@@ -502,18 +513,6 @@
    "summary": "Tehran, IRNA — Foreign Minister Abbas Araghchi says Iran will continue pursuing legal action in international forums over the deaths of victims of an attack on an elementary school in the southern city of Minab.",
    "tags": [
     "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-   "published": "2026-12-31T08:39:21+00:00",
-   "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-   "tags": [
-    "strikes",
-    "oil"
    ],
    "highlight": false
   },
