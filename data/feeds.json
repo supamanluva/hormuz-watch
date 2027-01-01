@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T07:14:24.000183+00:00",
+ "asOf": "2027-01-01T07:29:35.214769+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "published": "2027-01-01T07:10:27+00:00",
+   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Envoy to Vatican urges religious leaders to unite to end wars, achieve lasting peace",
@@ -514,17 +525,6 @@
    "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
    "tags": [
     "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-   "published": "2026-12-31T07:14:10+00:00",
-   "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
-   "tags": [
-    "oil"
    ],
    "highlight": false
   },
