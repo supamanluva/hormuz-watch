@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T18:14:20.002494+00:00",
+ "asOf": "2027-01-01T18:29:44.225430+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "published": "2027-01-01T18:19:04+00:00",
+   "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "White House",
    "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
@@ -486,17 +497,6 @@
    "summary": "View image",
    "tags": [],
    "highlight": true
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Cuba deploys military vehicle in Havana after US strike",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-   "published": "2026-12-31T18:16:35+00:00",
-   "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
   },
   {
    "source": "IRNA (Iran state wire)",
