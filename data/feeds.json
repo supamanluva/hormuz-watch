@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T20:12:39.197665+00:00",
+ "asOf": "2027-01-01T20:29:01.255330+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "published": "2027-01-01T19:59:05+00:00",
+   "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Trump · Truth Social",
    "title": "Video post from January 1, 2027",
@@ -431,17 +442,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
    "published": "2026-12-31T20:46:16+00:00",
    "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-   "published": "2026-12-31T20:34:16+00:00",
-   "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
    "tags": [
     "strikes"
    ],
