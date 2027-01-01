@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T10:12:53.590215+00:00",
+ "asOf": "2027-01-01T10:29:09.130313+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Washington’s strategic contradictions over Iran’s peaceful nuclear program",
+   "url": "https://en.irna.ir/news/86365087/Washington-s-strategic-contradictions-over-Iran-s-peaceful-nuclear",
+   "published": "2027-01-01T10:26:49+00:00",
+   "summary": "Tehran, IRNA – The US president’s surprised reaction to recent remarks by the Iranian nuclear chief on the continuation of nuclear activities has once again highlighted Washington’s technical and legal shortcomings in understanding the nuclear issue, particularly regarding the nuclear fuel cycle and countries’ rights under the Non-Proliferation Treaty (NPT).",
+   "tags": [
+    "nuclear"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Israeli attacks in Gaza kill 14, including two children",
@@ -610,15 +621,6 @@
    "tags": [
     "diplomacy"
    ],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "UN Interim Force in Lebanon Has Saved Countless Lives, Secretary-General Says, as Mission Concludes Mandate, Prepares for Orderly, Safe Drawdown",
-   "url": "https://press.un.org/en/2026/sgsm23428.doc.htm",
-   "published": "2026-12-31T00:31:56+00:00",
-   "summary": "The following statement was issued today by the Spokesman for UN Secretary-General António Guterres:",
-   "tags": [],
    "highlight": false
   }
  ]
