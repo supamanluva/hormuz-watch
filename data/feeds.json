@@ -1,6 +1,18 @@
 {
- "asOf": "2027-01-01T12:17:54.908222+00:00",
+ "asOf": "2027-01-01T12:33:26.832059+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Two supertankers explode east of the Hormuz Strait, north of Ghanam Island",
+   "url": "https://en.irna.ir/news/86365279/Two-supertankers-explode-east-of-the-Hormuz-Strait-north-of",
+   "published": "2027-01-01T12:29:52+00:00",
+   "summary": "Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy has announced that two offending supertankers caught fire following two separate explosions in waters east of the Strait of Hormuz and north of Ghanam Island after striking naval mines.",
+   "tags": [
+    "strikes",
+    "shipping"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Who did New Year best? The world welcomes 2027",
@@ -611,17 +623,6 @@
    "published": "2026-12-31T02:15:35+00:00",
    "summary": "BANNING REMITTANCES TO SOMALIA:&#160;Today, President Donald J. Trump signed an Executive Order prohibiting money transfers to the country of Somalia from or through the United States, or from a U.S. person, wherever located, to protect U.S. national security and stop the leakage of U.S. resources abroad to terrorists. PROTECTING AMERICAN TAXPAYERS AND STOPPING SOMALI TERRORIST [&#8230;] The post ",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "General Assembly Adopts $3.39 Billion United Nations Budget for 2027, Revises Staff Pay Package",
-   "url": "https://press.un.org/en/2026/ga12822.doc.htm",
-   "published": "2026-12-31T01:19:23+00:00",
-   "summary": "After months of negotiations in its Fifth Committee (Administrative and Budgetary), the General Assembly today concluded the main part of its eighty-first session by adopting a United Nations programme budget for 2027 totalling $3.39 billion, down slightly from the 2026 figure of $3.45 billion.",
-   "tags": [
-    "diplomacy"
-   ],
    "highlight": false
   }
  ]
