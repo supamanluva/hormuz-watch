@@ -1,6 +1,15 @@
 {
- "asOf": "2027-01-01T18:29:44.225430+00:00",
+ "asOf": "2027-01-01T18:49:32.786801+00:00",
  "items": [
+  {
+   "source": "Trump · Truth Social",
+   "title": "Video post from January 1, 2027",
+   "url": "https://www.trumpstruth.org/statuses/44140",
+   "published": "2027-01-01T18:32:40+00:00",
+   "summary": "View video",
+   "tags": [],
+   "highlight": true
+  },
   {
    "source": "Al Jazeera",
    "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
@@ -622,15 +631,6 @@
    "summary": "RT @ Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr Reposted Schoenlaw https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr",
    "tags": [],
    "highlight": true
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
-   "published": "2026-12-31T02:42:47+00:00",
-   "summary": "STRENGTHENING AMERICA’S COPPER REFINING INDUSTRY:&#160;Today, President Donald J. Trump signed a Proclamation pursuant to Section 232 of the Trade Expansion Act of 1962 to address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States. ADDRESSING THE THREAT TO NATIONAL [&#8230;] The post Fact Sheet: Pre",
-   "tags": [],
-   "highlight": false
   }
  ]
 }
