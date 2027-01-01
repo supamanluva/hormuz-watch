@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T22:29:21.021767+00:00",
+ "asOf": "2027-01-01T22:49:18.247748+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Did Iran supply Cuba with drones? What we know about US claims",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "published": "2027-01-01T22:32:50+00:00",
+   "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "French police investigate new year explosion that injured dozens",
@@ -434,17 +445,6 @@
    "published": "2026-12-31T21:22:31+00:00",
    "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1.&#160; The United States pioneered modern automobile manufacturing and built the world&#8217;s most formidable automotive industrial base.&#160; American automotive manufacturing has been a cornerstone of our economic strength, technological leadership, and national security.&#160; The ability to manufacture automobiles and automobi",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "published": "2026-12-31T21:17:56+00:00",
-   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "tags": [
-    "strikes"
-   ],
    "highlight": false
   },
   {
