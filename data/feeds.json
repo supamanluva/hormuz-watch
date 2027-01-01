@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T15:29:17.347682+00:00",
+ "asOf": "2027-01-01T15:49:16.758447+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Cuba’s Castro makes first address since US attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+   "published": "2027-01-01T15:30:23+00:00",
+   "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba&#039;s political sphere.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
@@ -462,17 +473,6 @@
    "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
    "tags": [
     "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-   "published": "2026-12-31T16:33:09+00:00",
-   "summary": "Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
