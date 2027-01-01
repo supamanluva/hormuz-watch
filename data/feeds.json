@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T06:51:09.985134+00:00",
+ "asOf": "2027-01-01T07:14:24.000183+00:00",
  "items": [
   {
    "source": "IRNA (Iran state wire)",
@@ -78,12 +78,13 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+   "title": "Iran war live: Tehran to host talks as Trump says no attack ‘imminent’",
    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
    "published": "2027-01-01T00:00:00+00:00",
-   "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+   "summary": "Tehran is set to host six-nation regional talks as Trump says no attack on Iran is imminent.",
    "tags": [
-    "strikes"
+    "strikes",
+    "diplomacy"
    ],
    "highlight": false
   },
