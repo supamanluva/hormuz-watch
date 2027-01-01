@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T11:29:05.478498+00:00",
+ "asOf": "2027-01-01T11:49:12.146883+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Who did New Year best? The world welcomes 2027",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+   "published": "2027-01-01T11:37:19+00:00",
+   "summary": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Ukraine reports six civilians killed during new year truce with Russia",
@@ -479,17 +490,6 @@
    "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
    "published": "2026-12-31T13:19:06+00:00",
    "summary": "Residents in Havana&#039;s Casablanca neighbourhood say they were terrified by Monday&#039;s US bombing campaign at a nearby site.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-   "published": "2026-12-31T12:59:41+00:00",
-   "summary": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
    "tags": [
     "strikes"
    ],
