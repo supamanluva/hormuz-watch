@@ -1,6 +1,26 @@
 {
- "asOf": "2027-01-01T14:13:22.302318+00:00",
+ "asOf": "2027-01-01T14:29:12.348521+00:00",
  "items": [
+  {
+   "source": "Trump · Truth Social",
+   "title": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/44139",
+   "published": "2027-01-01T14:26:05+00:00",
+   "summary": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on",
+   "tags": [],
+   "highlight": true
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+   "published": "2027-01-01T14:16:47+00:00",
+   "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Egyptian FM to visit Tehran to discuss bilateral ties, regional issues",
@@ -116,7 +136,7 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Israeli attacks kill 16 Palestinians in deadly start to new year in Gaza",
+   "title": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
    "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
    "published": "2027-01-01T08:36:29+00:00",
    "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
@@ -457,17 +477,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "published": "2026-12-31T16:05:31+00:00",
-   "summary": "Ukraine&#039;s military says three people killed while Russia reports a reduction in fighting along the front line.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Araghchi responds to US threat: Iran Armed Forces are locked and loaded to confront",
    "url": "https://en.irna.ir/news/86364753/Araghchi-responds-to-US-threat-Iran-Armed-Forces-are-locked",
@@ -616,15 +625,6 @@
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
    "published": "2026-12-31T02:36:36+00:00",
    "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50&#160;U.S.C. 1701 et seq.) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 et seq.), and section 301 of title 3, United&#160;States Code, it is hereby ordered: Section 1. [&#8230;] The post Addressing Threats to the United S",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "UN Press",
-   "title": "Continuing UN Reform amid Ongoing Financial Constraints, Fifth Committee Approves $3.39 Billion Budget for 2027",
-   "url": "https://press.un.org/en/2026/gaab4530.doc.htm",
-   "published": "2026-12-31T02:17:49+00:00",
-   "summary": "Pressured by efforts to reform the United Nations as it grapples with sustained financial constraints, the Fifth Committee (Administrative and Budgetary) today wrapped up its eighty-first session by sending the General Assembly a 2027 regular budget of $3.39 billion, down slightly from the 2026 figure of $3.45 billion.",
    "tags": [],
    "highlight": false
   }
