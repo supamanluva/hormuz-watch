@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T13:12:23.377637+00:00",
+ "asOf": "2027-01-01T13:29:14.776779+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Iran to host meeting with five regional countries: Why it matters",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "published": "2027-01-01T13:20:02+00:00",
+   "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
@@ -465,17 +476,6 @@
    "tags": [
     "shipping",
     "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Palestinian-American detained by Israel on hunger strike, says family",
-   "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-   "published": "2026-12-31T15:44:30+00:00",
-   "summary": "Hatem Mohtaseb&#039;s family have had no contact with him since Sunday and say they have been left in the dark.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
