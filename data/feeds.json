@@ -1,6 +1,28 @@
 {
- "asOf": "2027-01-01T17:29:05.167782+00:00",
+ "asOf": "2027-01-01T17:49:12.596581+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Cuba relying on China to develop drones, US intel assessment claims: Report",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+   "published": "2027-01-01T17:42:13+00:00",
+   "summary": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "published": "2027-01-01T17:06:40+00:00",
+   "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Israel kills 18 Palestinians on New Year’s Day",
@@ -462,28 +484,6 @@
    "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
    "tags": [
     "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "2026 in review: Wars, elections and the year’s biggest stories",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-   "published": "2026-12-31T17:06:28+00:00",
-   "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "What’s next for the global economy in 2027?",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "published": "2026-12-31T17:00:00+00:00",
-   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-   "tags": [
-    "oil"
    ],
    "highlight": false
   },
