@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T08:30:43.740938+00:00",
+ "asOf": "2027-01-01T08:49:15.863774+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "From Havana: Cuba on edge amid fears of another US attack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+   "published": "2027-01-01T08:12:45+00:00",
+   "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Iran to host foreign ministers of five nations for regional security talks",
@@ -503,17 +514,6 @@
    "tags": [
     "strikes",
     "oil"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-   "published": "2026-12-31T08:06:57+00:00",
-   "summary": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
