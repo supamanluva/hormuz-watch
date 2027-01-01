@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-01T15:13:23.630637+00:00",
+ "asOf": "2027-01-01T15:29:17.347682+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+   "published": "2027-01-01T14:57:25+00:00",
+   "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Trump · Truth Social",
    "title": "HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP",
@@ -460,17 +471,6 @@
    "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
    "published": "2026-12-31T16:33:09+00:00",
    "summary": "Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-   "published": "2026-12-31T16:12:15+00:00",
-   "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
    "tags": [
     "strikes"
    ],
