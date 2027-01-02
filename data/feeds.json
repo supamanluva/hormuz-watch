@@ -1,6 +1,19 @@
 {
- "asOf": "2027-01-02T06:50:16.996475+00:00",
+ "asOf": "2027-01-02T07:12:15.379212+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran bans oil tanker docking in Persian Gulf, Sea of Oman after US-Israeli attacks",
+   "url": "https://en.irna.ir/news/86365852/Iran-bans-oil-tanker-docking-in-Persian-Gulf-Sea-of-Oman-after",
+   "published": "2027-01-02T07:01:10+00:00",
+   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) has banned oil tankers from docking at oil terminals in the Persian Gulf and the Sea of Oman, effective Saturday.",
+   "tags": [
+    "strikes",
+    "shipping",
+    "oil"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran’s Fordow nuclear site targeted in US-Israeli attack",
@@ -232,10 +245,10 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "title": "Iran fires missiles in response to new joint US-Israeli attack",
    "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
    "published": "2027-01-01T23:14:56+00:00",
-   "summary": "US President Donald Trump says &#039;the long wait is over&#039; as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+   "summary": "Tehran has vowed &#039;crushing&#039; response as it attacks Israel as well as US defence sites in the Gulf countries.",
    "tags": [
     "strikes"
    ],
@@ -629,17 +642,6 @@
    "published": "2026-12-31T15:00:50+00:00",
    "summary": "On Wednesday, December 30, 2026, the President signed into law: H.R. 1628, the &#8220;761st Tank Battalion Congressional Gold Medal Act,&#8221; which awards a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied Forces in Europe and for the example they set as the first [&#8230;] The post President Trump Signed 7 Congress",
    "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "In photos: Foreign minister pays tribute to Minab martyrs",
-   "url": "https://en.irna.ir/photo/86364694/In-photos-Foreign-minister-pays-tribute-to-Minab-martyrs",
-   "published": "2026-12-31T14:27:44+00:00",
-   "summary": "Foreign Minister Abbas Araghchi visited the Minab Martyrs' Cemetery to honor the memory of the martyrs of Shajareh Tayyebeh School on Thursday morning (December 31). On February 28, 2026, a US missile strike on the elementary school in Iran’s southern city, martyred 168 children and their teachers.",
-   "tags": [
-    "strikes"
-   ],
    "highlight": false
   }
  ]
