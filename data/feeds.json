@@ -1,6 +1,29 @@
 {
- "asOf": "2027-01-02T09:29:25.728086+00:00",
+ "asOf": "2027-01-02T09:49:40.780147+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+   "published": "2027-01-02T09:48:13+00:00",
+   "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "published": "2027-01-02T09:43:48+00:00",
+   "summary": "President Joseph Aoun urges people &#039;not to embroil Lebanon&#039; into other peoples&#039; wars as US and Israel attack Iran again.",
+   "tags": [
+    "strikes",
+    "oil"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "IRGC inflicts heavy damage on enemies’ targets in response to US-Israeli attacks",
@@ -421,30 +444,6 @@
    "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
    "tags": [
     "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-   "published": "2027-01-01T23:37:25+00:00",
-   "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-   "tags": [
-    "strikes",
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-   "published": "2027-01-01T23:32:57+00:00",
-   "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
-   "tags": [
-    "strikes",
-    "sanctions"
    ],
    "highlight": false
   },
