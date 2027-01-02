@@ -1,6 +1,39 @@
 {
- "asOf": "2027-01-02T15:30:01.449731+00:00",
+ "asOf": "2027-01-02T15:49:10.846587+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+   "published": "2027-01-02T15:32:11+00:00",
+   "summary": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+   "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+   "published": "2027-01-02T15:14:25+00:00",
+   "summary": "Qatar’s foreign ministry says attack on school for students with learning difficulties &#039;violation of international law&#039;.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Falling Iranian missile debris kills several across the Middle East",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+   "published": "2027-01-02T15:08:54+00:00",
+   "summary": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "IRGC chief vows ‘firm response’ to attacks on refineries, petrochemical facilities",
@@ -402,17 +435,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
-   "published": "2027-01-02T08:32:40+00:00",
-   "summary": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "IRGC Navy warns of strikes against loading facilities of violating vessels",
    "url": "https://en.irna.ir/news/86365999/IRGC-Navy-warns-of-strikes-against-loading-facilities-of-violating",
@@ -450,28 +472,6 @@
    "url": "https://en.irna.ir/news/86366008/IRGC-confirms-attacks-on-numerous-US-military-facilities-in-region",
    "published": "2027-01-02T08:13:35+00:00",
    "summary": "Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) announced in a statement that it struck several US military installations in the region as well as radar and satellite communication sites at Jabal al-Marj in Oman and long-range Martello radars on Ghanam Island.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "US-Israeli strikes hit cities across Iran as casualties mount",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-   "published": "2027-01-02T08:13:06+00:00",
-   "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-   "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
-   "published": "2027-01-02T08:01:11+00:00",
-   "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
    "tags": [
     "strikes"
    ],
