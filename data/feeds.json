@@ -1,6 +1,28 @@
 {
- "asOf": "2027-01-02T14:50:14.575170+00:00",
+ "asOf": "2027-01-02T15:11:36.388480+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "IRGC chief vows ‘firm response’ to attacks on refineries, petrochemical facilities",
+   "url": "https://en.irna.ir/news/86366696/IRGC-chief-vows-firm-response-to-attacks-on-refineries-petrochemical",
+   "published": "2027-01-02T14:57:18+00:00",
+   "summary": "Tehran, IRNA – Commander of the Islamic Revolution Guards Corps (IRGC) has pledged to render a harsh response to the enemies’ “grave and fatal mistake” in targeting Iranian refineries and petrochemical facilities.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+   "published": "2027-01-02T14:43:40+00:00",
+   "summary": "Trump said the renewed strikes &quot;dwarfed&quot; the strikes on Iran that began the conflict in February.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Iraq’s US embassy targeted in Iranian drone attacks",
@@ -456,17 +478,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
-   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
-   "published": "2027-01-02T07:40:24+00:00",
-   "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a &#039;crushing&#039; response.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Iran’s Army: Drone strike hits Al Minhad Airbase in UAE",
    "url": "https://en.irna.ir/news/86365953/Iran-s-Army-Drone-strike-hits-Al-Minhad-Airbase-in-UAE",
@@ -621,17 +632,6 @@
    "highlight": true
   },
   {
-   "source": "IRNA (Iran state wire)",
-   "title": "Egyptian FM to visit Tehran to discuss bilateral ties, regional issues",
-   "url": "https://en.irna.ir/news/86365314/Egyptian-FM-to-visit-Tehran-to-discuss-bilateral-ties-regional",
-   "published": "2027-01-01T13:52:07+00:00",
-   "summary": "Tehran, IRNA — Egyptian Foreign Minister Badr Abdelatty is to visit Tehran to hold talks on bilateral relations and regional developments, according to Iran’s Foreign Ministry spokesperson.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
    "source": "Trump · Truth Social",
    "title": "Video post from January 1, 2027",
    "url": "https://www.trumpstruth.org/statuses/44138",
@@ -650,11 +650,11 @@
    "highlight": true
   },
   {
-   "source": "White House",
-   "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
-   "published": "2026-12-31T22:00:24+00:00",
-   "summary": "MEMORANDUM FOR THE ATTORNEY GENERAL THE SECRETARY OF STATE THE DIRECTOR OF NATIONAL INTELLIGENCE THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY SUBJECT:&#160;&#160;&#160;&#160;&#160;&#160; Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime By the authorit",
+   "source": "UN Press",
+   "title": "Daily Press Briefing by the Office of the Spokesperson for the Secretary-General",
+   "url": "https://press.un.org/en/2026/db261231.doc.htm",
+   "published": "2026-12-31T22:04:55+00:00",
+   "summary": "The UN Interim Force in Lebanon, established in 1978, concludes its mandate today and will begin an orderly and safe drawdown and withdrawal tomorrow, to be completed within one year. During this time it will carry out priority functions requested by the Security Council in resolutions 2790 (2025) and 2844 (2026).",
    "tags": [],
    "highlight": false
   }
