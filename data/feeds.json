@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-02T12:49:40.965626+00:00",
+ "asOf": "2027-01-02T13:11:58.987446+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+   "published": "2027-01-02T12:36:43+00:00",
+   "summary": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
+   "tags": [
+    "diplomacy"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Photos: Aftermath of US-Israeli strikes on Iran",
@@ -477,17 +488,6 @@
     "strikes",
     "diplomacy",
     "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-   "published": "2027-01-02T02:47:19+00:00",
-   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
