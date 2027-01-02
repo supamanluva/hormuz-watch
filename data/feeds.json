@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-02T02:49:15.717467+00:00",
+ "asOf": "2027-01-02T03:14:10.004861+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "published": "2027-01-02T02:47:19+00:00",
+   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
@@ -375,17 +386,6 @@
    "summary": "Tehran, IRNA – The US president’s surprised reaction to recent remarks by the Iranian nuclear chief on the continuation of nuclear activities has once again highlighted Washington’s technical and legal shortcomings in understanding the nuclear issue, particularly regarding the nuclear fuel cycle and countries’ rights under the Non-Proliferation Treaty (NPT).",
    "tags": [
     "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
-   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-   "published": "2027-01-01T08:36:29+00:00",
-   "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
