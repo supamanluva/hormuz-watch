@@ -1,6 +1,28 @@
 {
- "asOf": "2027-01-02T13:11:58.987446+00:00",
+ "asOf": "2027-01-02T13:29:16.456071+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran’s military chief vows all US, Israeli assets and interests will be hit in ‘lethal strikes’",
+   "url": "https://en.irna.ir/news/86366512/Iran-s-military-chief-vows-all-US-Israeli-assets-and-interests",
+   "published": "2027-01-02T13:13:23+00:00",
+   "summary": "Tehran, IRNA – Chief of the General Staff of the Armed Forces Major General Ali Abdollahi has assured the Iranian nation of a devastating and regretful response to the enemies, pledging that all the interests and assets of \"the criminal United States and the despicable Zionist regime\" will be targeted with intense and lethal strikes.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Enemies’ adventurism will turn ‘into extra-regional war’: Leader advisor",
+   "url": "https://en.irna.ir/news/86366517/Enemies-adventurism-will-turn-into-extra-regional-war-Leader",
+   "published": "2027-01-02T12:54:28+00:00",
+   "summary": "Tehran, IRNA – Amid renewed US-Israeli attacks on Iran, a senior advisor to the Leader of the Islamic Revolution on international affairs has warned the aggressors that their “despicable adventurism” will escalate “a regional war into an extra-regional war.”",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
@@ -612,17 +634,6 @@
    "highlight": false
   },
   {
-   "source": "IRNA (Iran state wire)",
-   "title": "IRGC spokesperson warns against attempts to justify attacks on civilian aircraft",
-   "url": "https://en.irna.ir/news/86364980/IRGC-spokesperson-warns-against-attempts-to-justify-attacks-on",
-   "published": "2027-01-01T05:59:52+00:00",
-   "summary": "Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has warned against Western attempts to justify attacks on civilian aircraft through false claims.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "Trump · Truth Social",
    "title": "Video post from January 1, 2027",
    "url": "https://www.trumpstruth.org/statuses/44138",
@@ -646,15 +657,6 @@
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
    "published": "2026-12-31T22:00:24+00:00",
    "summary": "MEMORANDUM FOR THE ATTORNEY GENERAL THE SECRETARY OF STATE THE DIRECTOR OF NATIONAL INTELLIGENCE THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY SUBJECT:&#160;&#160;&#160;&#160;&#160;&#160; Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime By the authorit",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
-   "published": "2026-12-31T21:36:33+00:00",
-   "summary": "ADVANCING AMERICA’S ECONOMIC AND NATIONAL SECURITY:&#160;Today, President Donald J. Trump signed a proclamation that will increase tariffs on Canadian passenger vehicles and core automobile parts imported from Canada in response to actions taken by Canada that undermine the national security of the American automotive industry. ADDRESSING CANADA’S RETALIATORY TARIFFS:&#160;President Trump is takin",
    "tags": [],
    "highlight": false
   }
