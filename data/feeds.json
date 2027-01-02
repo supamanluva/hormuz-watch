@@ -1,6 +1,39 @@
 {
- "asOf": "2027-01-02T01:29:04.078803+00:00",
+ "asOf": "2027-01-02T01:49:12.494312+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "published": "2027-01-02T01:30:16+00:00",
+   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T01:29:08+00:00",
+   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP",
+   "url": "https://www.trumpstruth.org/statuses/44143",
+   "published": "2027-01-02T01:23:54+00:00",
+   "summary": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewis",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": true
+  },
   {
    "source": "Al Jazeera",
    "title": "Explosions reported in Tel Aviv and Jerusalem",
@@ -14,10 +47,10 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+   "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
    "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
    "published": "2027-01-02T00:00:00+00:00",
-   "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+   "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
    "tags": [
     "strikes"
    ],
@@ -357,28 +390,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "From Havana: Cuba on edge amid fears of another US attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-   "published": "2027-01-01T08:12:45+00:00",
-   "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Iran to host foreign ministers of five nations for regional security talks",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-   "published": "2027-01-01T08:07:19+00:00",
-   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-   "tags": [
-    "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Envoy to Vatican urges religious leaders to unite to end wars, achieve lasting peace",
    "url": "https://en.irna.ir/news/86364985/Envoy-to-Vatican-urges-religious-leaders-to-unite-to-end-wars",
@@ -623,17 +634,6 @@
    "url": "https://en.irna.ir/news/86364386/Iranian-Na-Seven-tankers-catch-fire-after-striking-mines-east",
    "published": "2026-12-31T07:58:24+00:00",
    "summary": "Tehran, IRNA – Seven tankers caught fire after striking naval mines in a restricted area east of the Strait of Hormuz between late Tuesday night and early Wednesday, bringing the total number of tankers affected by similar incidents over the past two days to 13, Iran’s Navy says.",
-   "tags": [
-    "shipping"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "IRNA (Iran state wire)",
-   "title": "Sixth tanker catches fire east of Strait of Hormuz in 24 hours, Iranian Navy says",
-   "url": "https://en.irna.ir/news/86364250/Sixth-tanker-catches-fire-east-of-Strait-of-Hormuz-in-24-hours",
-   "published": "2026-12-31T06:05:20+00:00",
-   "summary": "Tehran, IRNA – Iran’s Navy said another tanker caught fire after striking a naval mine in a restricted area east of the Strait of Hormuz, bringing the total to six tankers involved in similar incidents in the past 24 hours.",
    "tags": [
     "shipping"
    ],
