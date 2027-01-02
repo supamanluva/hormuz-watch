@@ -1,6 +1,39 @@
 {
- "asOf": "2027-01-02T14:29:00.850180+00:00",
+ "asOf": "2027-01-02T14:50:14.575170+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+   "published": "2027-01-02T14:35:18+00:00",
+   "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+   "published": "2027-01-02T14:25:09+00:00",
+   "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+   "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T14:25:03+00:00",
+   "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
@@ -457,28 +490,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-   "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
-   "published": "2027-01-02T07:00:26+00:00",
-   "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Trump wants all of Latin America to do as he says",
-   "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-   "published": "2027-01-02T06:55:13+00:00",
-   "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "IRNA (Iran state wire)",
    "title": "Iran’s Fordow nuclear site targeted in US-Israeli attack",
    "url": "https://en.irna.ir/news/86365825/Iran-s-Fordow-nuclear-site-targeted-in-US-Israeli-attack",
@@ -487,17 +498,6 @@
    "tags": [
     "strikes",
     "nuclear"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-   "published": "2027-01-02T06:01:19+00:00",
-   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
