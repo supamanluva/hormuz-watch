@@ -1,6 +1,39 @@
 {
- "asOf": "2027-01-02T11:49:52.962873+00:00",
+ "asOf": "2027-01-02T12:16:39.423322+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+   "published": "2027-01-02T12:08:01+00:00",
+   "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Iran’s top security official vows retaliation",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "published": "2027-01-02T11:38:43+00:00",
+   "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "World reacts to renewed US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "published": "2027-01-02T11:19:59+00:00",
+   "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iranian Army: US bases in Kuwait, Saudi Arabia struck with drones",
@@ -448,28 +481,6 @@
    "highlight": false
   },
   {
-   "source": "Al Jazeera",
-   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-   "published": "2027-01-02T01:30:16+00:00",
-   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-   "published": "2027-01-02T01:29:08+00:00",
-   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "Trump · Truth Social",
    "title": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP",
    "url": "https://www.trumpstruth.org/statuses/44143",
@@ -479,17 +490,6 @@
     "strikes"
    ],
    "highlight": true
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Explosions reported in Tel Aviv and Jerusalem",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-   "published": "2027-01-02T00:24:43+00:00",
-   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
   },
   {
    "source": "Trump · Truth Social",
