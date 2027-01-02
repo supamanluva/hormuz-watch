@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-02T03:30:29.814908+00:00",
+ "asOf": "2027-01-02T03:49:36.561194+00:00",
  "items": [
   {
    "source": "Al Jazeera",
@@ -58,12 +58,13 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+   "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
    "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
    "published": "2027-01-02T00:00:00+00:00",
-   "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+   "summary": "Trump says there is a &quot;50-50&quot; chance Iran&#039;s supreme leader and IRGC chief were killed in a US strike, ruling out talks.",
    "tags": [
-    "strikes"
+    "strikes",
+    "diplomacy"
    ],
    "highlight": false
   },
