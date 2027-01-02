@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-02T10:11:17.212843+00:00",
+ "asOf": "2027-01-02T10:29:17.964232+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran will respond to enemy without geographical restrictions: IRGC",
+   "url": "https://en.irna.ir/news/86366224/Iran-will-respond-to-enemy-without-geographical-restrictions",
+   "published": "2027-01-02T10:27:38+00:00",
+   "summary": "Tehran, IRNA -- The Islamic Revolution Guards Corps (IRGC) says the first wave of its attacks in response to the latest US-Israeli aggression has stretched from the shores of the Arabian Sea to the coast of the Mediterranean, stressing that it would respond to the enemy without any geographical restrictions, acting on orders from the Commander-in-Chief of the Armed Forces.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "As US, Israel resume strikes on Iran, what happens next?",
@@ -17,7 +28,7 @@
    "title": "IRGC Navy: Shajareh Tayyebeh School in Minab targeted again in US-Israeli attacks",
    "url": "https://en.irna.ir/news/86366205/IRGC-Navy-Shajareh-Tayyebeh-School-in-Minab-targeted-again-in",
    "published": "2027-01-02T09:59:55+00:00",
-   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has announced that the “US-Israeli enemy” was once again targeted the Shajareh Tayyebeh school in Minab by two projectiles.",
+   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has announced that the “US-Israeli enemy” once again targeted the Shajareh Tayyebeh school in Minab with two projectiles.",
    "tags": [
     "strikes"
    ],
@@ -51,7 +62,7 @@
    "title": "IRGC inflicts heavy damage on enemies’ targets in response to US-Israeli attacks",
    "url": "https://en.irna.ir/news/86366094/IRGC-inflicts-heavy-damage-on-enemies-targets-in-response-to",
    "published": "2027-01-02T09:19:50+00:00",
-   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has launched heavy and devastating missile and drone strikes against US-Israeli targets, causing heavy damage to enemy’s facilities, equipment and vessels.",
+   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has launched heavy and devastating missile and drone strikes against US-Israeli targets, causing heavy damage to the enemy’s facilities, equipment, and vessels.",
    "tags": [
     "strikes",
     "shipping"
@@ -63,7 +74,7 @@
    "title": "Three university centers targeted in US-Israeli attacks: Iranian official",
    "url": "https://en.irna.ir/news/86366124/Three-university-centers-targeted-in-US-Israeli-attacks-Iranian",
    "published": "2027-01-02T09:13:13+00:00",
-   "summary": "Tehran, IRNA – Iran’s Ministry of Science, Research and Technology says several university and research centers across the country have been targeted in the latest US-Israeli attacks, including Shiraz University, Isfahan University of Technology, and university facilities in Chabahar.",
+   "summary": "Tehran, IRNA — Iran’s Ministry of Science, Research and Technology says several universities and research centers across the country have been targeted in the latest US-Israeli attacks, including Shiraz University, Isfahan University of Technology, and university facilities in Chabahar.",
    "tags": [
     "strikes"
    ],
@@ -640,15 +651,6 @@
    "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1.&#160; The United States pioneered modern automobile manufacturing and built the world&#8217;s most formidable automotive industrial base.&#160; American automotive manufacturing has been a cornerstone of our economic strength, technological leadership, and national security.&#160; The ability to manufacture automobiles and automobi",
    "tags": [],
    "highlight": false
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role, Lee — As with everything else you have done, you will be an outstanding Highest Level Ambassador! President DONALD J. TRUMP",
-   "url": "https://www.trumpstruth.org/statuses/44136",
-   "published": "2026-12-31T21:05:58+00:00",
-   "summary": "I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very importan",
-   "tags": [],
-   "highlight": true
   }
  ]
 }
