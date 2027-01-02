@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-02T12:16:39.423322+00:00",
+ "asOf": "2027-01-02T12:30:34.039596+00:00",
  "items": [
   {
    "source": "Al Jazeera",
@@ -7,6 +7,17 @@
    "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
    "published": "2027-01-02T12:08:01+00:00",
    "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Pezeshkian condoles martyrdom of Ali Bagheri Kani in US-Israeli attacks",
+   "url": "https://en.irna.ir/news/86366414/Pezeshkian-condoles-martyrdom-of-Ali-Bagheri-Kani-in-US-Israeli",
+   "published": "2027-01-02T11:56:25+00:00",
+   "summary": "Tehran, IRNA – President Masoud Pezeshkian has condoled the martyrdom of Ali Bagheri Kani, deputy secretary of the Supreme National Security Council (SNSC) and a former deputy foreign minister, in renewed US-Israeli attacks against Iran.",
    "tags": [
     "strikes"
    ],
@@ -644,15 +655,6 @@
    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
    "published": "2026-12-31T21:36:33+00:00",
    "summary": "ADVANCING AMERICA’S ECONOMIC AND NATIONAL SECURITY:&#160;Today, President Donald J. Trump signed a proclamation that will increase tariffs on Canadian passenger vehicles and core automobile parts imported from Canada in response to actions taken by Canada that undermine the national security of the American automotive industry. ADDRESSING CANADA’S RETALIATORY TARIFFS:&#160;President Trump is takin",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
-   "published": "2026-12-31T21:30:00+00:00",
-   "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION It is important that this proclamation be signed in that our Trade Deficit with Canada is 90 Billion Dollars, and rising. Many companies are coming back into our Country because of the TARIFFS. They&#8217;re building in Ohio, Michigan, Alabama, Georgia, South Carolina, North Carolina, [&#8230;] The post Strengthening Actions Taken to ",
    "tags": [],
    "highlight": false
   }
