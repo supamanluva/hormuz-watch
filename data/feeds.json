@@ -1,12 +1,23 @@
 {
- "asOf": "2027-01-02T07:29:20.325200+00:00",
+ "asOf": "2027-01-02T07:49:41.847850+00:00",
  "items": [
   {
    "source": "IRNA (Iran state wire)",
-   "title": "IRGC: Oil tanker docking to be banned in Persian Gulf, Sea of Oman",
+   "title": "Iran’s Army: Drone strike hits Al Minhad Airbase in UAE",
+   "url": "https://en.irna.ir/news/86365953/Iran-s-Army-Drone-strike-hits-Al-Minhad-Airbase-in-UAE",
+   "published": "2027-01-02T07:35:55+00:00",
+   "summary": "Tehran, IRNA – The Iranian Army says it has launched fresh drone strikes against US-Israeli military bases, targeting radar systems and facilities at the Al Minhad Airbase in the United Arab Emirates.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "IRGC bans oil tanker docking in Persian Gulf, Sea of Oman",
    "url": "https://en.irna.ir/news/86365852/Iran-bans-oil-tanker-docking-in-Persian-Gulf-Sea-of-Oman-after",
    "published": "2027-01-02T07:01:10+00:00",
-   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) has announced that oil tankers will be banned from docking at oil terminals in the Persian Gulf and the Sea of Oman from 5 p.m. Tehran time on Saturday.",
+   "summary": "Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) has announced that oil tankers will be banned from docking at oil terminals in the Persian Gulf and the Sea of Oman from 5 p.m. Tehran time on Saturday.",
    "tags": [
     "shipping",
     "oil"
@@ -632,15 +643,6 @@
     "shipping",
     "oil"
    ],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "President Trump Signed 7 Congressional Bills Into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
-   "published": "2026-12-31T15:00:50+00:00",
-   "summary": "On Wednesday, December 30, 2026, the President signed into law: H.R. 1628, the &#8220;761st Tank Battalion Congressional Gold Medal Act,&#8221; which awards a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied Forces in Europe and for the example they set as the first [&#8230;] The post President Trump Signed 7 Congress",
-   "tags": [],
    "highlight": false
   }
  ]
