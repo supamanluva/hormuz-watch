@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-02T00:28:42.436114+00:00",
+ "asOf": "2027-01-02T00:51:28.057041+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "published": "2027-01-02T00:24:43+00:00",
+   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "Al Jazeera",
    "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
@@ -364,17 +375,6 @@
    "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
    "tags": [
     "diplomacy"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-   "published": "2027-01-01T07:10:27+00:00",
-   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-   "tags": [
-    "strikes"
    ],
    "highlight": false
   },
