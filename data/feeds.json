@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-02T10:29:17.964232+00:00",
+ "asOf": "2027-01-02T10:49:18.940004+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran will firmly defend its sovereignty, territorial integrity: FM Araghchi",
+   "url": "https://en.irna.ir/news/86366273/Iran-will-firmly-defend-its-sovereignty-territorial-integrity",
+   "published": "2027-01-02T10:44:29+00:00",
+   "summary": "Tehran, IRNA – Foreign Minister Abbas Araghchi has stressed that the Islamic Republic’s Armed Forces will firmly defend Iran’s sovereignty, security and territorial integrity following the latest US-Israeli military attacks against the country.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran will respond to enemy without geographical restrictions: IRGC",
@@ -640,15 +651,6 @@
    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
    "published": "2026-12-31T21:25:49+00:00",
    "summary": "FORTIFYING AMERICA’S AUTOMOTIVE INDUSTRIAL BASE:&#160;Today, President Donald J. Trump signed a trade proclamation to safeguard our national security by accelerating new large-scale investment in American automotive manufacturing and strengthening domestic production capacity of automobiles and automobile parts. STRENGTHENING ECONOMIC AND NATIONAL SECURITY:&#160;President Trump has used tariffs on",
-   "tags": [],
-   "highlight": false
-  },
-  {
-   "source": "White House",
-   "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
-   "published": "2026-12-31T21:22:31+00:00",
-   "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1.&#160; The United States pioneered modern automobile manufacturing and built the world&#8217;s most formidable automotive industrial base.&#160; American automotive manufacturing has been a cornerstone of our economic strength, technological leadership, and national security.&#160; The ability to manufacture automobiles and automobi",
    "tags": [],
    "highlight": false
   }
