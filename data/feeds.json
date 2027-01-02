@@ -1,6 +1,17 @@
 {
- "asOf": "2027-01-02T05:29:15.493505+00:00",
+ "asOf": "2027-01-02T05:49:26.746585+00:00",
  "items": [
+  {
+   "source": "IRNA (Iran state wire)",
+   "title": "Iran will defend itself against US attacks with full force: Araghchi",
+   "url": "https://en.irna.ir/news/86365752/Iran-will-defend-itself-against-US-attacks-with-full-force-Araghchi",
+   "published": "2027-01-02T05:33:58+00:00",
+   "summary": "Tehran, IRNA – Foreign Minister Abbas Araghchi says Iran will use all its capabilities to protect itself, stressing that the US-Israeli aggression will achieve no objectives.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "Iran calls for emergency UNSC meeting over US-Israeli attacks",
@@ -14,7 +25,7 @@
   },
   {
    "source": "IRNA (Iran state wire)",
-   "title": "IRGC pounds US, Zionist bases launching attacks on Iran",
+   "title": "IRGC pounds US, Israeli bases launching attacks on Iran",
    "url": "https://en.irna.ir/news/86365732/IRGC-pounds-US-Zionist-bases-launching-attacks-on-Iran",
    "published": "2027-01-02T05:17:21+00:00",
    "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Aerospace Force has pounded the bases from which the United States and the Zionist regime launched their aggression against Iran, employing ballistic missiles and a massive barrage of drones.",
@@ -25,10 +36,10 @@
   },
   {
    "source": "IRNA (Iran state wire)",
-   "title": "Iran slams US-Zionist regime brutal crimes as flagrant violation of UN Charter, intl law",
+   "title": "Iran slams US-Israeli regime brutal crimes as flagrant violation of UN Charter, int’l law",
    "url": "https://en.irna.ir/news/86365696/Iran-slams-US-Zionist-regime-brutal-crimes-as-flagrant-violation",
    "published": "2027-01-02T04:53:30+00:00",
-   "summary": "Tehran, IRNA – The Islamic Republic of Iran has strongly condemned the US-Zionist regime attack on the country in the early hours of Saturday, January 2, describing it as brutal crimes and a flagrant violation of the UN Charter and a crime against peace and humanity.",
+   "summary": "Tehran, IRNA – The Islamic Republic of Iran has strongly condemned the US-Israeli regime’s attack on the country in the early hours of Saturday, January 2, describing it as a brutal crime and a flagrant violation of the UN Charter and a crime against peace and humanity.",
    "tags": [
     "strikes"
    ],
@@ -126,13 +137,12 @@
   },
   {
    "source": "Al Jazeera",
-   "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+   "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
    "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
    "published": "2027-01-02T00:00:00+00:00",
-   "summary": "Trump says there is a &quot;50-50&quot; chance Iran&#039;s supreme leader and IRGC chief were killed in a US strike, ruling out talks.",
+   "summary": "The US and Israel have launched air attacks on Iran, prompting Iranian retaliation against targets across region.",
    "tags": [
-    "strikes",
-    "diplomacy"
+    "strikes"
    ],
    "highlight": false
   },
@@ -629,17 +639,6 @@
    "summary": "View image",
    "tags": [],
    "highlight": true
-  },
-  {
-   "source": "IAEA",
-   "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
-   "url": "http://www.iaea.org/newscenter/pressreleases/update-382-iaea-director-general-statement-on-situation-in-ukraine-0",
-   "published": "2026-12-31T11:14:06+00:00",
-   "summary": "",
-   "tags": [
-    "nuclear"
-   ],
-   "highlight": false
   }
  ]
 }
