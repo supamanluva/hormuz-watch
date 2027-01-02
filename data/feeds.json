@@ -1,16 +1,26 @@
 {
- "asOf": "2027-01-02T07:12:15.379212+00:00",
+ "asOf": "2027-01-02T07:29:20.325200+00:00",
  "items": [
   {
    "source": "IRNA (Iran state wire)",
-   "title": "Iran bans oil tanker docking in Persian Gulf, Sea of Oman after US-Israeli attacks",
+   "title": "IRGC: Oil tanker docking to be banned in Persian Gulf, Sea of Oman",
    "url": "https://en.irna.ir/news/86365852/Iran-bans-oil-tanker-docking-in-Persian-Gulf-Sea-of-Oman-after",
    "published": "2027-01-02T07:01:10+00:00",
-   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) has banned oil tankers from docking at oil terminals in the Persian Gulf and the Sea of Oman, effective Saturday.",
+   "summary": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) has announced that oil tankers will be banned from docking at oil terminals in the Persian Gulf and the Sea of Oman from 5 p.m. Tehran time on Saturday.",
    "tags": [
-    "strikes",
     "shipping",
     "oil"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump wants all of Latin America to do as he says",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+   "published": "2027-01-02T06:55:13+00:00",
+   "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+   "tags": [
+    "strikes"
    ],
    "highlight": false
   },
@@ -419,17 +429,6 @@
    "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
    "published": "2027-01-01T13:20:02+00:00",
    "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-   "published": "2027-01-01T12:54:02+00:00",
-   "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
    "tags": [
     "strikes"
    ],
