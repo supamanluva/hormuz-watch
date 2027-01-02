@@ -1,6 +1,28 @@
 {
- "asOf": "2027-01-02T08:29:11.887930+00:00",
+ "asOf": "2027-01-02T08:49:29.888213+00:00",
  "items": [
+  {
+   "source": "Al Jazeera",
+   "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+   "published": "2027-01-02T08:37:02+00:00",
+   "summary": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+   "published": "2027-01-02T08:32:40+00:00",
+   "summary": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+   "tags": [
+    "strikes"
+   ],
+   "highlight": false
+  },
   {
    "source": "IRNA (Iran state wire)",
    "title": "IRGC Navy warns of strikes against loading facilities of violating vessels",
@@ -12,6 +34,15 @@
     "shipping"
    ],
    "highlight": false
+  },
+  {
+   "source": "Trump · Truth Social",
+   "title": "Image post from January 2, 2027",
+   "url": "https://www.trumpstruth.org/statuses/44144",
+   "published": "2027-01-02T08:23:27+00:00",
+   "summary": "View image",
+   "tags": [],
+   "highlight": true
   },
   {
    "source": "IRNA (Iran state wire)",
@@ -416,33 +447,11 @@
    "highlight": true
   },
   {
-   "source": "Al Jazeera",
-   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-   "published": "2027-01-01T18:19:04+00:00",
-   "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
    "source": "White House",
    "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
    "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
    "published": "2027-01-01T17:47:47+00:00",
    "summary": "A&#160;new national poll&#160;finds broad bipartisan support for President Donald J. Trump&#8217;s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American homeland. The poll found: The findings underscore the importance of President Trump&#8217;s decisive leadership in confronting threats in our own hemisphere. The United States will not sit idly by ",
-   "tags": [
-    "strikes"
-   ],
-   "highlight": false
-  },
-  {
-   "source": "Al Jazeera",
-   "title": "Cuba relying on China to develop drones, US intel assessment claims",
-   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-   "published": "2027-01-01T17:42:13+00:00",
-   "summary": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
    "tags": [
     "strikes"
    ],
@@ -635,15 +644,6 @@
    "url": "https://www.trumpstruth.org/statuses/44135",
    "published": "2026-12-31T19:19:09+00:00",
    "summary": "The United States is winning like never before! President DONALD J. TRUMP View image",
-   "tags": [],
-   "highlight": true
-  },
-  {
-   "source": "Trump · Truth Social",
-   "title": "Image post from December 31, 2026",
-   "url": "https://www.trumpstruth.org/statuses/44132",
-   "published": "2026-12-31T18:28:42+00:00",
-   "summary": "View image",
    "tags": [],
    "highlight": true
   }
